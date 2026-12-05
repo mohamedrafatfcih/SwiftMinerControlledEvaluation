@@ -1,0 +1,60 @@
+{
+  "case": "draft_addReturnType_clear_positive",
+  "case_sha256": "7c99ff318acbff8ffc813ebef5a0917d74b6cec430394170bf54621aca9607b6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addReturnType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addReturnType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addReturnType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 32,
+          "path": "Sources/addReturnType/Feature.swift",
+          "start_utf8": 25
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addReturnType"
+}

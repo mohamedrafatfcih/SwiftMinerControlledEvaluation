@@ -1,0 +1,61 @@
+{
+  "case": "draft_removeStatement_clear_positive",
+  "case_sha256": "9ece5e3e5c452277e9afd8ab28f8b754abb7f8a58751aaeb4ec850ed5560812a",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStatement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStatement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStatement"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 63,
+          "path": "Sources/removeStatement/Feature.swift",
+          "start_utf8": 37
+        }
+      }
+    ]
+  },
+  "review_note": "The near case adds one standalone print call to the existing loop, so it also fits the broader statement definition.",
+  "status": "draft",
+  "target": "removeStatement"
+}

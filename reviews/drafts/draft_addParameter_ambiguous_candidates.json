@@ -1,0 +1,60 @@
+{
+  "case": "draft_addParameter_ambiguous_candidates",
+  "case_sha256": "2519b968765ec096f85901ce4ff0808d9d16d4977fb6401ef1ba58c0587a78f2",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 51,
+          "path": "Sources/addParameter/Feature.swift",
+          "start_utf8": 32
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addParameter"
+}

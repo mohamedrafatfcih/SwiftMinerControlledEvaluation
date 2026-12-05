@@ -1,0 +1,143 @@
+{
+  "case": "draft_removeStatement_realistic_variant",
+  "case_sha256": "cd4dc67672386fbe8d7abf7200ca17f03e11b1e3121b16b2a19c097e73076839",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStatement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStatement"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStatement"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 121,
+          "path": "Sources/removeStatement/Features/Coast/Feature.swift",
+          "start_utf8": 95
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 199,
+          "path": "Sources/removeStatement/Features/Coast/Feature.swift",
+          "start_utf8": 136
+        },
+        "before": {
+          "end_utf8": 201,
+          "path": "Sources/removeStatement/Features/Coast/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 172,
+          "path": "Sources/removeStatement/Features/Coast/Feature.swift",
+          "start_utf8": 109
+        },
+        "before": {
+          "end_utf8": 201,
+          "path": "Sources/removeStatement/Features/Coast/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ]
+  },
+  "review_note": "The near case adds one standalone print call to the existing loop, so it also fits the broader statement definition.",
+  "status": "draft",
+  "target": "removeStatement"
+}

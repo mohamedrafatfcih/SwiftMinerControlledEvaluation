@@ -1,0 +1,65 @@
+{
+  "case": "draft_classRename_ambiguous_candidates",
+  "case_sha256": "f289591ab740e11364da20a7d1e327ad6e132fa86fd31d2eacf2eba34fbd03ce",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 27,
+          "path": "Sources/classRename/Feature.swift",
+          "start_utf8": 12
+        },
+        "before": {
+          "end_utf8": 25,
+          "path": "Sources/classRename/Feature.swift",
+          "start_utf8": 12
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "classRename"
+}

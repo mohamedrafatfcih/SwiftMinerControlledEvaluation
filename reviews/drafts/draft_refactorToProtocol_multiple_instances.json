@@ -1,0 +1,184 @@
+{
+  "case": "draft_refactorToProtocol_multiple_instances",
+  "case_sha256": "048ad2f5ea6c565f2aeff59274da85ce7b50ba410a50560f541e01e8d0eb6a41",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 55,
+          "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+          "start_utf8": 0
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 94,
+          "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+          "start_utf8": 76
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 53,
+          "path": "Sources/refactorToProtocol/Receiving/Feature.swift",
+          "start_utf8": 0
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 90,
+          "path": "Sources/refactorToProtocol/Receiving/Feature.swift",
+          "start_utf8": 73
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 134,
+          "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+          "start_utf8": 59
+        },
+        "before": {
+          "end_utf8": 123,
+          "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+          "start_utf8": 59
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 208,
+          "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+          "start_utf8": 133
+        },
+        "before": {
+          "end_utf8": 123,
+          "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+          "start_utf8": 59
+        }
+      }
+    ]
+  },
+  "review_note": "The near-miss changes an implicit result literal without a surviving written return statement.",
+  "status": "draft",
+  "target": "refactorToProtocol"
+}

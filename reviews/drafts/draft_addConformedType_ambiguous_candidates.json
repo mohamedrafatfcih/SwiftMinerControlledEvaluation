@@ -1,0 +1,60 @@
+{
+  "case": "draft_addConformedType_ambiguous_candidates",
+  "case_sha256": "7367b34e1d60b0b4219df68a186691c60c4ecbfa813fe3c6ac40594dbc6a7f9f",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addConformedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addConformedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addConformedType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 40,
+          "path": "Sources/addConformedType/Feature.swift",
+          "start_utf8": 30
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addConformedType"
+}

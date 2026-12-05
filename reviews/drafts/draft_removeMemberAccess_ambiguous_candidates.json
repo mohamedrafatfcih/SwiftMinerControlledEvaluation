@@ -1,0 +1,61 @@
+{
+  "case": "draft_removeMemberAccess_ambiguous_candidates",
+  "case_sha256": "aa973a8a0675c2a164efa502aa3b7c94ce22028b3195baea4ed089a5ad3c5584",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 50,
+          "path": "Sources/removeMemberAccess/Feature.swift",
+          "start_utf8": 44
+        }
+      }
+    ]
+  },
+  "review_note": "The near member replacement is nested in an added as Any cast.",
+  "status": "draft",
+  "target": "removeMemberAccess"
+}

@@ -1,0 +1,172 @@
+{
+  "case": "draft_removeInitializer_near_miss",
+  "case_sha256": "989d4eb149371353e4af876513bdf7db75a8dccc209f476d92852cdcd1766f3b",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 101,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 99
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 216,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 153
+        },
+        "before": {
+          "end_utf8": 218,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 153
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 218,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 155
+        },
+        "before": {
+          "end_utf8": 218,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 153
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeInitializer"
+}

@@ -1,0 +1,131 @@
+{
+  "case": "draft_removeGetterAccessor_negative_control",
+  "case_sha256": "ffdc3fa52e5398179820b4a742b770203ed8dd7ad310890823cc584256f75312",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "mixed/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "mixed/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    }
+  },
+  "evidence": {
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 203,
+          "path": "Sources/removeGetterAccessor/Feature.swift",
+          "start_utf8": 141
+        },
+        "before": {
+          "end_utf8": 202,
+          "path": "Sources/removeGetterAccessor/Feature.swift",
+          "start_utf8": 141
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 239,
+          "path": "Sources/removeGetterAccessor/Feature.swift",
+          "start_utf8": 177
+        },
+        "before": {
+          "end_utf8": 202,
+          "path": "Sources/removeGetterAccessor/Feature.swift",
+          "start_utf8": 141
+        }
+      }
+    ]
+  },
+  "review_note": "The near case keeps the explicit getter and changes its implementation.",
+  "status": "draft",
+  "target": "removeGetterAccessor"
+}

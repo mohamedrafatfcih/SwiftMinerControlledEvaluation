@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeSubscript_ambiguous_candidates",
+  "case_sha256": "c6c12c6a9bbfbdde4bc3a71a6b9bfd53fd742283705ff8c6d3cdcae572bdbcc0",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeSubscript"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeSubscript"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeSubscript"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 104,
+          "path": "Sources/removeSubscript/Feature.swift",
+          "start_utf8": 48
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeSubscript"
+}

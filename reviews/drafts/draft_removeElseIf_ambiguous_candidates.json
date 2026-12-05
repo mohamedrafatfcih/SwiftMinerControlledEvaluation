@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeElseIf_ambiguous_candidates",
+  "case_sha256": "06f4b584721c6f3a87de274e9b4820407cf6e72222e69a2a799b5db596127561",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeElseIf"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeElseIf"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeElseIf"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 102,
+          "path": "Sources/removeElseIf/Feature.swift",
+          "start_utf8": 63
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeElseIf"
+}

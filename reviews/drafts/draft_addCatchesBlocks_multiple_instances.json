@@ -1,0 +1,169 @@
+{
+  "case": "draft_addCatchesBlocks_multiple_instances",
+  "case_sha256": "29d909e7fbc70914f5b30383fe291f34561089390edd2601a37d0f7325882a91",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 241,
+          "path": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 193
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 172,
+          "path": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+          "start_utf8": 125
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 277,
+          "path": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 215
+        },
+        "before": {
+          "end_utf8": 276,
+          "path": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 215
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 326,
+          "path": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 264
+        },
+        "before": {
+          "end_utf8": 276,
+          "path": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 215
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addCatchesBlocks"
+}

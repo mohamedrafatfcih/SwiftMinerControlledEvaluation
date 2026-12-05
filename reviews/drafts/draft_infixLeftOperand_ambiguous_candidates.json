@@ -1,0 +1,65 @@
+{
+  "case": "draft_infixLeftOperand_ambiguous_candidates",
+  "case_sha256": "43bec3b0719822fe5844179e926b36717e5055b7c0a120d492aecb34cf37e46b",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixLeftOperand"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixLeftOperand"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixLeftOperand"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Sources/infixLeftOperand/Feature.swift",
+          "start_utf8": 63
+        },
+        "before": {
+          "end_utf8": 64,
+          "path": "Sources/infixLeftOperand/Feature.swift",
+          "start_utf8": 63
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "infixLeftOperand"
+}

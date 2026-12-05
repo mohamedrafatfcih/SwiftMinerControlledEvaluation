@@ -1,0 +1,179 @@
+{
+  "case": "draft_changeEnumCaseRawValue_multiple_instances",
+  "case_sha256": "f1efa76fb01fe8ce68d3f3b6807b8dba69cc08bb27ff968274c1debffb51a904",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeEnumCaseRawValue"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeEnumCaseRawValue"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeEnumCaseRawValue"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeEnumCaseRawValue"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeEnumCaseRawValue"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeEnumCaseRawValue"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 100,
+          "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+          "start_utf8": 99
+        },
+        "before": {
+          "end_utf8": 100,
+          "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+          "start_utf8": 99
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 37,
+          "path": "Sources/changeEnumCaseRawValue/Receiving/Feature.swift",
+          "start_utf8": 36
+        },
+        "before": {
+          "end_utf8": 37,
+          "path": "Sources/changeEnumCaseRawValue/Receiving/Feature.swift",
+          "start_utf8": 36
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 184,
+          "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+          "start_utf8": 122
+        },
+        "before": {
+          "end_utf8": 183,
+          "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+          "start_utf8": 122
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 184,
+          "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+          "start_utf8": 122
+        },
+        "before": {
+          "end_utf8": 183,
+          "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+          "start_utf8": 122
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeEnumCaseRawValue"
+}

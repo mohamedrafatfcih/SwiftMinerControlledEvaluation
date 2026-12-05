@@ -1,0 +1,169 @@
+{
+  "case": "draft_removeProtocol_multiple_instances",
+  "case_sha256": "5a7242aa62ef841f5250fb7c343e18981f50269a488291ae99f477307137a1b9",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "before": {
+          "end_utf8": 113,
+          "path": "Sources/removeProtocol/Dispatch/Feature.swift",
+          "start_utf8": 51
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "before": {
+          "end_utf8": 111,
+          "path": "Sources/removeProtocol/Receiving/Feature.swift",
+          "start_utf8": 51
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 180,
+          "path": "Sources/removeProtocol/Dispatch/Feature.swift",
+          "start_utf8": 117
+        },
+        "before": {
+          "end_utf8": 182,
+          "path": "Sources/removeProtocol/Dispatch/Feature.swift",
+          "start_utf8": 117
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 117,
+          "path": "Sources/removeProtocol/Dispatch/Feature.swift",
+          "start_utf8": 54
+        },
+        "before": {
+          "end_utf8": 182,
+          "path": "Sources/removeProtocol/Dispatch/Feature.swift",
+          "start_utf8": 117
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeProtocol"
+}

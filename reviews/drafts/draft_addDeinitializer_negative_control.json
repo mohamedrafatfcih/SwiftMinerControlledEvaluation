@@ -1,0 +1,131 @@
+{
+  "case": "draft_addDeinitializer_negative_control",
+  "case_sha256": "763852af0d90c2f3da4f42f785d248c1af1644c949fdedbc93c02f7edebd01f6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "mixed/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "mixed/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    }
+  },
+  "evidence": {
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 178,
+          "path": "Sources/addDeinitializer/Feature.swift",
+          "start_utf8": 103
+        },
+        "before": {
+          "end_utf8": 167,
+          "path": "Sources/addDeinitializer/Feature.swift",
+          "start_utf8": 103
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 214,
+          "path": "Sources/addDeinitializer/Feature.swift",
+          "start_utf8": 139
+        },
+        "before": {
+          "end_utf8": 167,
+          "path": "Sources/addDeinitializer/Feature.swift",
+          "start_utf8": 103
+        }
+      }
+    ]
+  },
+  "review_note": "The corrected near miss only changes the stored property initializer.",
+  "status": "draft",
+  "target": "addDeinitializer"
+}

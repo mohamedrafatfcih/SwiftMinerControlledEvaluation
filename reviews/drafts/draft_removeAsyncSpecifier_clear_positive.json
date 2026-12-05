@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeAsyncSpecifier_clear_positive",
+  "case_sha256": "8f2aad56c85b102aa787a3cc0cee6a3aa13b0ddd0213f1ad0155af725725a342",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAsyncSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAsyncSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAsyncSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 26,
+          "path": "Sources/removeAsyncSpecifier/Feature.swift",
+          "start_utf8": 21
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeAsyncSpecifier"
+}

@@ -1,0 +1,65 @@
+{
+  "case": "draft_changeParameterInitializer_clear_positive",
+  "case_sha256": "9741f84387b1c7ce1a1e140f04a43ee1b5d7d929b08a335e23bcc5acbfc173a3",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 31,
+          "path": "Sources/changeParameterInitializer/Feature.swift",
+          "start_utf8": 29
+        },
+        "before": {
+          "end_utf8": 31,
+          "path": "Sources/changeParameterInitializer/Feature.swift",
+          "start_utf8": 29
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeParameterInitializer"
+}

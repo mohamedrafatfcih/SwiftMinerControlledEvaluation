@@ -1,0 +1,149 @@
+{
+  "case": "draft_moveStruct_realistic_variant",
+  "case_sha256": "05be2d3953f9481e77c086f04b6b37c9766869e9b44399d17dd910385c8e6b84",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveStruct"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveStruct"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveStruct"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 101,
+          "path": "Sources/moveStruct/Features/Coast/Components/Registry.swift",
+          "start_utf8": 53
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 101,
+          "path": "Sources/moveStruct/Features/Coast/Legacy/Origin.swift",
+          "start_utf8": 53
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 131,
+          "path": "Sources/moveStruct/Features/Coast/Components/Registry.swift",
+          "start_utf8": 56
+        },
+        "before": {
+          "end_utf8": 130,
+          "path": "Sources/moveStruct/Features/Coast/Components/Registry.swift",
+          "start_utf8": 56
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 180,
+          "path": "Sources/moveStruct/Features/Coast/Components/Registry.swift",
+          "start_utf8": 105
+        },
+        "before": {
+          "end_utf8": 130,
+          "path": "Sources/moveStruct/Features/Coast/Components/Registry.swift",
+          "start_utf8": 56
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "moveStruct"
+}

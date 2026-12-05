@@ -1,0 +1,61 @@
+{
+  "case": "draft_removeInitializerClause_ambiguous_candidates",
+  "case_sha256": "e2eb922c416fe449605a341f6021cc4577aefb1c269ee30d7d4d34506f267c33",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeInitializerClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeInitializerClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeInitializerClause"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 59,
+          "path": "Sources/removeInitializerClause/Feature.swift",
+          "start_utf8": 45
+        }
+      }
+    ]
+  },
+  "review_note": "The new definite assignment relocates the original initializer expression for the same binding.",
+  "status": "draft",
+  "target": "removeInitializerClause"
+}

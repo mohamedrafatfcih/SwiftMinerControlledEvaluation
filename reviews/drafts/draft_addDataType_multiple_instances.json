@@ -1,0 +1,170 @@
+{
+  "case": "draft_addDataType_multiple_instances",
+  "case_sha256": "a5dc37f5a2f8dcfa616d867372122535a7185b9a793d1903e3cbfe10cd5e27dc",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDataType"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDataType"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDataType"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDataType"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDataType"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDataType"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 109,
+          "path": "Sources/addDataType/Dispatch/Feature.swift",
+          "start_utf8": 104
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 45,
+          "path": "Sources/addDataType/Receiving/Feature.swift",
+          "start_utf8": 40
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 198,
+          "path": "Sources/addDataType/Dispatch/Feature.swift",
+          "start_utf8": 136
+        },
+        "before": {
+          "end_utf8": 197,
+          "path": "Sources/addDataType/Dispatch/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 203,
+          "path": "Sources/addDataType/Dispatch/Feature.swift",
+          "start_utf8": 141
+        },
+        "before": {
+          "end_utf8": 197,
+          "path": "Sources/addDataType/Dispatch/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ]
+  },
+  "review_note": "The initializer gains an Int conversion. The binding still has no explicit annotation.",
+  "status": "draft",
+  "target": "addDataType"
+}

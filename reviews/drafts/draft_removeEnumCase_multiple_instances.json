@@ -1,0 +1,169 @@
+{
+  "case": "draft_removeEnumCase_multiple_instances",
+  "case_sha256": "51c6e37bf5b14c93737220ab79aefd6da0829c6fc6409c158c341fdd65c01801",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnumCase"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnumCase"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnumCase"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnumCase"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnumCase"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "before": {
+          "end_utf8": 114,
+          "path": "Sources/removeEnumCase/Dispatch/Feature.swift",
+          "start_utf8": 103
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "before": {
+          "end_utf8": 51,
+          "path": "Sources/removeEnumCase/Receiving/Feature.swift",
+          "start_utf8": 40
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 183,
+          "path": "Sources/removeEnumCase/Dispatch/Feature.swift",
+          "start_utf8": 120
+        },
+        "before": {
+          "end_utf8": 185,
+          "path": "Sources/removeEnumCase/Dispatch/Feature.swift",
+          "start_utf8": 120
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 172,
+          "path": "Sources/removeEnumCase/Dispatch/Feature.swift",
+          "start_utf8": 109
+        },
+        "before": {
+          "end_utf8": 185,
+          "path": "Sources/removeEnumCase/Dispatch/Feature.swift",
+          "start_utf8": 120
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeEnumCase"
+}

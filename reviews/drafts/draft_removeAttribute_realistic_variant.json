@@ -1,0 +1,142 @@
+{
+  "case": "draft_removeAttribute_realistic_variant",
+  "case_sha256": "c6bf5799918d65b0bf7958f5c203187d61343eb9e5cf8b7a29e40a999b3289a8",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAttribute"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAttribute"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAttribute"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 75,
+          "path": "Sources/removeAttribute/Features/Coast/Feature.swift",
+          "start_utf8": 58
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 189,
+          "path": "Sources/removeAttribute/Features/Coast/Feature.swift",
+          "start_utf8": 127
+        },
+        "before": {
+          "end_utf8": 188,
+          "path": "Sources/removeAttribute/Features/Coast/Feature.swift",
+          "start_utf8": 127
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 171,
+          "path": "Sources/removeAttribute/Features/Coast/Feature.swift",
+          "start_utf8": 109
+        },
+        "before": {
+          "end_utf8": 188,
+          "path": "Sources/removeAttribute/Features/Coast/Feature.swift",
+          "start_utf8": 127
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeAttribute"
+}

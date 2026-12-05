@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeArguments_ambiguous_candidates",
+  "case_sha256": "aa615af2a98fa4aa519b93299f0179299359cc351d7cdea408d3bcd4272fa820",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 31,
+          "path": "Sources/removeArguments/Feature.swift",
+          "start_utf8": 28
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeArguments"
+}

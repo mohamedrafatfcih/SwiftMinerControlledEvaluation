@@ -1,0 +1,66 @@
+{
+  "case": "draft_renameParameterLabel_clear_positive",
+  "case_sha256": "0e35e7b11c58061fe2f1f89ed6bbdfc31f9a23d221b0dd5ba8831dcaa5c6e864",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameParameterLabel"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameParameterLabel"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameParameterLabel"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 27,
+          "path": "Sources/renameParameterLabel/Feature.swift",
+          "start_utf8": 17
+        },
+        "before": {
+          "end_utf8": 21,
+          "path": "Sources/renameParameterLabel/Feature.swift",
+          "start_utf8": 17
+        }
+      }
+    ]
+  },
+  "review_note": "The same event also fits nameFunctionParameter because the written visible label changes.",
+  "status": "draft",
+  "target": "renameParameterLabel"
+}

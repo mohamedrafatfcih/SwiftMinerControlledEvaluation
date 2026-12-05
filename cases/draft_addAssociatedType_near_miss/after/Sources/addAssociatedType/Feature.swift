@@ -1,4 +1,4 @@
-protocol SignalSupplier { associatedtype Key: Hashable; associatedtype Payload /* retained */ }
+protocol SignalSupplier { associatedtype Key: Hashable & Sendable }
 
 // Inventory checks happen after unloading.
 

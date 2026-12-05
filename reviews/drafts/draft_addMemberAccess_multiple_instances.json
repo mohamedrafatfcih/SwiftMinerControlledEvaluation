@@ -1,0 +1,170 @@
+{
+  "case": "draft_addMemberAccess_multiple_instances",
+  "case_sha256": "b4e0d76f6c634f1e88498999fff70b10d44f077f89136b20063becb57a162c82",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addMemberAccess"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addMemberAccess"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addMemberAccess"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addMemberAccess"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addMemberAccess"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addMemberAccess"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 113,
+          "path": "Sources/addMemberAccess/Dispatch/Feature.swift",
+          "start_utf8": 107
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 50,
+          "path": "Sources/addMemberAccess/Receiving/Feature.swift",
+          "start_utf8": 44
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 189,
+          "path": "Sources/addMemberAccess/Dispatch/Feature.swift",
+          "start_utf8": 114
+        },
+        "before": {
+          "end_utf8": 178,
+          "path": "Sources/addMemberAccess/Dispatch/Feature.swift",
+          "start_utf8": 114
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 195,
+          "path": "Sources/addMemberAccess/Dispatch/Feature.swift",
+          "start_utf8": 120
+        },
+        "before": {
+          "end_utf8": 178,
+          "path": "Sources/addMemberAccess/Dispatch/Feature.swift",
+          "start_utf8": 114
+        }
+      }
+    ]
+  },
+  "review_note": "The member access itself accounts for the changed call argument in the clear positive.",
+  "status": "draft",
+  "target": "addMemberAccess"
+}

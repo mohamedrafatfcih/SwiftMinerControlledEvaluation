@@ -1,0 +1,169 @@
+{
+  "case": "draft_removeArguments_multiple_instances",
+  "case_sha256": "6bf3d0ad7fccd0a165a5ddddcc1c98fc1c254ff19c023d490935ed8e47ccf41e",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeArguments"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "before": {
+          "end_utf8": 94,
+          "path": "Sources/removeArguments/Dispatch/Feature.swift",
+          "start_utf8": 91
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "before": {
+          "end_utf8": 31,
+          "path": "Sources/removeArguments/Receiving/Feature.swift",
+          "start_utf8": 28
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 176,
+          "path": "Sources/removeArguments/Dispatch/Feature.swift",
+          "start_utf8": 101
+        },
+        "before": {
+          "end_utf8": 165,
+          "path": "Sources/removeArguments/Dispatch/Feature.swift",
+          "start_utf8": 101
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 173,
+          "path": "Sources/removeArguments/Dispatch/Feature.swift",
+          "start_utf8": 98
+        },
+        "before": {
+          "end_utf8": 165,
+          "path": "Sources/removeArguments/Dispatch/Feature.swift",
+          "start_utf8": 101
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeArguments"
+}

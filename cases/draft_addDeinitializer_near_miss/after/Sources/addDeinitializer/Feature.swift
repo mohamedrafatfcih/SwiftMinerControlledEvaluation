@@ -1,4 +1,4 @@
-final class SignalLease { var signalRemaining = 3; deinit { print(signalRemaining) } }
+final class SignalLease { var signalRemaining = 3 }
 
 // Inventory checks happen after unloading.
 

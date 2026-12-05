@@ -1,0 +1,72 @@
+{
+  "case": "draft_extractSupertype_ambiguous_candidates",
+  "case_sha256": "72f12fe51b7fff22679bba25bd576cdd7d13b670ee9b6455869025fefaecb7f6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 18,
+          "path": "Sources/extractSupertype/Feature.swift",
+          "start_utf8": 6
+        },
+        "before": {
+          "end_utf8": 20,
+          "path": "Sources/extractSupertype/Feature.swift",
+          "start_utf8": 6
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 117,
+          "path": "Sources/extractSupertype/Feature.swift",
+          "start_utf8": 79
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "extractSupertype"
+}

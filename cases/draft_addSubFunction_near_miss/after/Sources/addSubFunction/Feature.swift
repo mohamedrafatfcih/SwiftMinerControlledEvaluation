@@ -1,4 +1,4 @@
-func signalRollup(_ count: Int) { func signalPreview(_ n: Int) { print(n + 4) }; signalPreview(count); print(count) }
+func signalRollup(_ count: Int) { print(count + 1) }
 
 // Coordinates are measured at the inner rail.
 

@@ -1,0 +1,65 @@
+{
+  "case": "draft_changeParameterDataType_clear_positive",
+  "case_sha256": "5bb672d883803d030aca18024b671df26341d45dce7711497267905312f745ff",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterDataType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterDataType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterDataType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 29,
+          "path": "Sources/changeParameterDataType/Feature.swift",
+          "start_utf8": 23
+        },
+        "before": {
+          "end_utf8": 26,
+          "path": "Sources/changeParameterDataType/Feature.swift",
+          "start_utf8": 23
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeParameterDataType"
+}

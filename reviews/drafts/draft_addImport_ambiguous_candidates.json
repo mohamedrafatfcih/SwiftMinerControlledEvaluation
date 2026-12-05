@@ -1,0 +1,60 @@
+{
+  "case": "draft_addImport_ambiguous_candidates",
+  "case_sha256": "4bc5923c38ab6d188514b8f663b0d51a12f1fcc1baf2ee30d68286a5e7b21dd7",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addImport"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addImport"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addImport"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 68,
+          "path": "Sources/addImport/Feature.swift",
+          "start_utf8": 51
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addImport"
+}

@@ -1,0 +1,68 @@
+{
+  "case": "draft_removeAccessors_clear_positive",
+  "case_sha256": "a03761894beeb2be2ce154ed38d2498744d0d3929e72ac4f9c202ee3a4ef1ee6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 93,
+          "path": "Sources/removeAccessors/Feature.swift",
+          "start_utf8": 64
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 99,
+          "path": "Sources/removeAccessors/Feature.swift",
+          "start_utf8": 96
+        }
+      }
+    ]
+  },
+  "review_note": "The near-miss changes an argument inside the surviving observer. There is no separate accessor edit.",
+  "status": "draft",
+  "target": "removeAccessors"
+}

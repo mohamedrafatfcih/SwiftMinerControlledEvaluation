@@ -1,0 +1,159 @@
+{
+  "case": "draft_replaceConditions_realistic_variant",
+  "case_sha256": "089c8fa59dcebcc8a47c745e5bc12585f7334191f7cdd2b13eac670a9f33e9d1",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceConditions"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceConditions"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceConditions"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 112,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 108
+        },
+        "before": {
+          "end_utf8": 110,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 109
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 126,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 124
+        },
+        "before": {
+          "end_utf8": 123,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 122
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 214,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 152
+        },
+        "before": {
+          "end_utf8": 213,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 152
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 217,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 155
+        },
+        "before": {
+          "end_utf8": 213,
+          "path": "Sources/replaceConditions/Features/Coast/Feature.swift",
+          "start_utf8": 152
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "replaceConditions"
+}

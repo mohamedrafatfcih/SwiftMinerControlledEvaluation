@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeAssociatedType_clear_positive",
+  "case_sha256": "4668f4ea32d80a1210d8fc7998899cb0c322d07b9b741032dd672c3d2f2f2ad3",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 78,
+          "path": "Sources/removeAssociatedType/Feature.swift",
+          "start_utf8": 54
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeAssociatedType"
+}

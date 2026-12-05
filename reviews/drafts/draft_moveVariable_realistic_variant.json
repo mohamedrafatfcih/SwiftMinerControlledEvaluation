@@ -1,0 +1,149 @@
+{
+  "case": "draft_moveVariable_realistic_variant",
+  "case_sha256": "b6b5b62a5cf4d9723f5f12c6ba53221bfb33525ce4e64ef0bd9a0b0f7b23c56d",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 46,
+          "path": "Sources/moveVariable/Features/Coast/Feature.swift",
+          "start_utf8": 23
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 74,
+          "path": "Sources/moveVariable/Features/Coast/Feature.swift",
+          "start_utf8": 50
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 152,
+          "path": "Sources/moveVariable/Features/Coast/Feature.swift",
+          "start_utf8": 77
+        },
+        "before": {
+          "end_utf8": 141,
+          "path": "Sources/moveVariable/Features/Coast/Feature.swift",
+          "start_utf8": 77
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 152,
+          "path": "Sources/moveVariable/Features/Coast/Feature.swift",
+          "start_utf8": 77
+        },
+        "before": {
+          "end_utf8": 141,
+          "path": "Sources/moveVariable/Features/Coast/Feature.swift",
+          "start_utf8": 77
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "moveVariable"
+}

@@ -1,0 +1,78 @@
+{
+  "case": "draft_replaceArguments_ambiguous_candidates",
+  "case_sha256": "c494ff73ed64baee51e22334cc304def8a81194c7d53bad4917c64e40dfdfc9b",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 28,
+          "path": "Sources/replaceArguments/Feature.swift",
+          "start_utf8": 27
+        },
+        "before": {
+          "end_utf8": 28,
+          "path": "Sources/replaceArguments/Feature.swift",
+          "start_utf8": 27
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 44,
+          "path": "Sources/replaceArguments/Feature.swift",
+          "start_utf8": 41
+        },
+        "before": {
+          "end_utf8": 44,
+          "path": "Sources/replaceArguments/Feature.swift",
+          "start_utf8": 41
+        }
+      }
+    ]
+  },
+  "review_note": "One call site has two replaced argument values.",
+  "status": "draft",
+  "target": "replaceArguments"
+}

@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeFunction_clear_positive",
+  "case_sha256": "a4a8936963d5f459bca0bef1c418cd3c08cdb95fa8c47cd99849380b67b682bb",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeFunction"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 103,
+          "path": "Sources/removeFunction/Feature.swift",
+          "start_utf8": 49
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeFunction"
+}

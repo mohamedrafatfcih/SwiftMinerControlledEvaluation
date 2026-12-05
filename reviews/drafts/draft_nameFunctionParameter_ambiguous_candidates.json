@@ -1,0 +1,65 @@
+{
+  "case": "draft_nameFunctionParameter_ambiguous_candidates",
+  "case_sha256": "1d2fbb135f36c7d2c61ee4048a8e3857dfd589f570659cf4be44c64f189cb475",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "nameFunctionParameter"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "nameFunctionParameter"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "nameFunctionParameter"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 19,
+          "path": "Sources/nameFunctionParameter/Feature.swift",
+          "start_utf8": 17
+        },
+        "before": {
+          "end_utf8": 18,
+          "path": "Sources/nameFunctionParameter/Feature.swift",
+          "start_utf8": 17
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "nameFunctionParameter"
+}

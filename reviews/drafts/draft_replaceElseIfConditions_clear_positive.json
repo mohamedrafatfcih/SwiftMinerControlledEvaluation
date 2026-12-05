@@ -1,0 +1,65 @@
+{
+  "case": "draft_replaceElseIfConditions_clear_positive",
+  "case_sha256": "05362052eb18f72204c153cbe69b90c77b5b453a18ba2004b26becf55df51f2e",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 81,
+          "path": "Sources/replaceElseIfConditions/Feature.swift",
+          "start_utf8": 80
+        },
+        "before": {
+          "end_utf8": 81,
+          "path": "Sources/replaceElseIfConditions/Feature.swift",
+          "start_utf8": 80
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "replaceElseIfConditions"
+}

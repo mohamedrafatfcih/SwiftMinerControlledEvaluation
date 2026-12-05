@@ -1,0 +1,183 @@
+{
+  "case": "draft_moveProtocol_multiple_instances",
+  "case_sha256": "d9789b2dd8c76c8bbaca079fc95e0f863c323ae1dd72544ef7c4770e8607cc2e",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveProtocol"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveProtocol"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveProtocol"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveProtocol"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 109,
+          "path": "Sources/moveProtocol/Dispatch/Components/Registry.swift",
+          "start_utf8": 53
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 113,
+          "path": "Sources/moveProtocol/Dispatch/Legacy/Origin.swift",
+          "start_utf8": 57
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 111,
+          "path": "Sources/moveProtocol/Receiving/Components/Registry.swift",
+          "start_utf8": 57
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 109,
+          "path": "Sources/moveProtocol/Receiving/Legacy/Origin.swift",
+          "start_utf8": 55
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 135,
+          "path": "Sources/moveProtocol/Dispatch/Components/Registry.swift",
+          "start_utf8": 60
+        },
+        "before": {
+          "end_utf8": 124,
+          "path": "Sources/moveProtocol/Dispatch/Components/Registry.swift",
+          "start_utf8": 60
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 192,
+          "path": "Sources/moveProtocol/Dispatch/Components/Registry.swift",
+          "start_utf8": 117
+        },
+        "before": {
+          "end_utf8": 124,
+          "path": "Sources/moveProtocol/Dispatch/Components/Registry.swift",
+          "start_utf8": 60
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "moveProtocol"
+}

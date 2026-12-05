@@ -1,0 +1,79 @@
+{
+  "case": "draft_addSubFunction_ambiguous_candidates",
+  "case_sha256": "390b8aa5f51e7b2172e445e52027d2fbf66e73a611733625bf5b89a11f7c0d98",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addSubFunction"
+        },
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addSubFunction"
+        },
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addSubFunction"
+        },
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 105,
+          "path": "Sources/addSubFunction/Feature.swift",
+          "start_utf8": 35
+        }
+      }
+    ]
+  },
+  "review_note": "The positive includes a separate new call after the new local function.",
+  "status": "draft",
+  "target": "addSubFunction"
+}

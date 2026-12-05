@@ -1,0 +1,60 @@
+{
+  "case": "draft_refactorToProtocolExtension_ambiguous_candidates",
+  "case_sha256": "25777f37bc0021584fde76d61f3ef6ad219ef0ac81d32774a92de36577026c37",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 89,
+          "path": "Sources/refactorToProtocolExtension/Feature.swift",
+          "start_utf8": 57
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "refactorToProtocolExtension"
+}

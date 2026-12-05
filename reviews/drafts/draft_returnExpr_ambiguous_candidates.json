@@ -1,0 +1,65 @@
+{
+  "case": "draft_returnExpr_ambiguous_candidates",
+  "case_sha256": "a1366573e4287cad3757ccd9cdbf2a6d36b4e94984a1534751a7a86ad1ff38cc",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "returnExpr"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "returnExpr"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "returnExpr"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 37,
+          "path": "Sources/returnExpr/Feature.swift",
+          "start_utf8": 35
+        },
+        "before": {
+          "end_utf8": 36,
+          "path": "Sources/returnExpr/Feature.swift",
+          "start_utf8": 35
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "returnExpr"
+}

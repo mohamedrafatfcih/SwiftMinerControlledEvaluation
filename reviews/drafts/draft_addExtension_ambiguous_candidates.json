@@ -1,0 +1,60 @@
+{
+  "case": "draft_addExtension_ambiguous_candidates",
+  "case_sha256": "db51ca29c15c7b9dc36e39ba6247f1629d110a88849a652bedf97a0bce7bff86",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addExtension"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addExtension"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addExtension"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 109,
+          "path": "Sources/addExtension/Feature.swift",
+          "start_utf8": 51
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addExtension"
+}

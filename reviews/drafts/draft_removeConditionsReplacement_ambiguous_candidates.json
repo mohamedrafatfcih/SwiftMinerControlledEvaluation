@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeConditionsReplacement_ambiguous_candidates",
+  "case_sha256": "280e3aea1a6f17776f5d9495eae93ee0932564fe3f55a45095adb8071a82c32a",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeConditionsReplacement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeConditionsReplacement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeConditionsReplacement"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 64,
+          "path": "Sources/removeConditionsReplacement/Feature.swift",
+          "start_utf8": 53
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeConditionsReplacement"
+}

@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeReturnType_ambiguous_candidates",
+  "case_sha256": "857f8566c8c8e204f28ba4227aa06bfcc2d2358dc9129702b5932d543f21a1c4",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeReturnType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeReturnType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeReturnType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 33,
+          "path": "Sources/removeReturnType/Feature.swift",
+          "start_utf8": 26
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeReturnType"
+}

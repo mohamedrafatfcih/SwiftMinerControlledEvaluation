@@ -1,4 +1,4 @@
-struct SignalGauge: Equatable, Hashable { let signalLevel: Int /* reading */ }
+struct SignalGauge: Equatable { let signalLevel: Int = 1 }
 
 // Inventory checks happen after unloading.
 

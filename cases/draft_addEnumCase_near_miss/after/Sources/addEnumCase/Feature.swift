@@ -1,4 +1,4 @@
-enum SignalAlarm { case armed, sleeping, triggered /* retained */ }
+enum SignalAlarm { case armed, hibernating }
 
 // Coordinates are measured at the inner rail.
 

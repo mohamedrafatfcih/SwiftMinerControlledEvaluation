@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeWhereClause_ambiguous_candidates",
+  "case_sha256": "bf86aa4dd76320ca91aa18f160278ea756d8b497b5c40d1661a5e0496b0ed5a1",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeWhereClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeWhereClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeWhereClause"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 51,
+          "path": "Sources/removeWhereClause/Feature.swift",
+          "start_utf8": 34
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeWhereClause"
+}

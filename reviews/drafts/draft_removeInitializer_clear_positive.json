@@ -1,0 +1,67 @@
+{
+  "case": "draft_removeInitializer_clear_positive",
+  "case_sha256": "8450c6077172b4c2f74637ff40cd8ae9847928e6713ec737ee02b78d9dce5cb1",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 99,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 48
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 103,
+          "path": "Sources/removeInitializer/Feature.swift",
+          "start_utf8": 102
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeInitializer"
+}

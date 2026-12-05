@@ -1,0 +1,60 @@
+{
+  "case": "draft_addStruct_ambiguous_candidates",
+  "case_sha256": "e6520434f09d65dee44e4be98fda8a3057c3f56378e191402ebf28078c5c8be1",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addStruct"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addStruct"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addStruct"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 104,
+          "path": "Sources/addStruct/Feature.swift",
+          "start_utf8": 58
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addStruct"
+}

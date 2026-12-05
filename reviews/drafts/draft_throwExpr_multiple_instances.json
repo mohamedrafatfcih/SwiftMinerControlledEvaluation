@@ -1,0 +1,179 @@
+{
+  "case": "draft_throwExpr_multiple_instances",
+  "case_sha256": "e809ef918c6ed823a7e25fa39bfc46c544e0a64513a05698f784fa50f2ef97b4",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 142,
+          "path": "Sources/throwExpr/Dispatch/Feature.swift",
+          "start_utf8": 136
+        },
+        "before": {
+          "end_utf8": 141,
+          "path": "Sources/throwExpr/Dispatch/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 79,
+          "path": "Sources/throwExpr/Receiving/Feature.swift",
+          "start_utf8": 73
+        },
+        "before": {
+          "end_utf8": 78,
+          "path": "Sources/throwExpr/Receiving/Feature.swift",
+          "start_utf8": 73
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 209,
+          "path": "Sources/throwExpr/Dispatch/Feature.swift",
+          "start_utf8": 147
+        },
+        "before": {
+          "end_utf8": 208,
+          "path": "Sources/throwExpr/Dispatch/Feature.swift",
+          "start_utf8": 147
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 210,
+          "path": "Sources/throwExpr/Dispatch/Feature.swift",
+          "start_utf8": 148
+        },
+        "before": {
+          "end_utf8": 208,
+          "path": "Sources/throwExpr/Dispatch/Feature.swift",
+          "start_utf8": 147
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "throwExpr"
+}

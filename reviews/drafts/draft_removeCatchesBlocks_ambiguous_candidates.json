@@ -1,0 +1,61 @@
+{
+  "case": "draft_removeCatchesBlocks_ambiguous_candidates",
+  "case_sha256": "15f8f41efee849de2284aa9ec72dd30a46904760756b9344a7f535cc911f0fa3",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 163,
+          "path": "Sources/removeCatchesBlocks/Feature.swift",
+          "start_utf8": 115
+        }
+      }
+    ]
+  },
+  "review_note": "The new standalone print is one call event. The same insertion also fits the broader statement addition.",
+  "status": "draft",
+  "target": "removeCatchesBlocks"
+}

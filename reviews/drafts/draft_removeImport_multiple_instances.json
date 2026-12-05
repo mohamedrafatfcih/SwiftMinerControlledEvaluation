@@ -1,0 +1,169 @@
+{
+  "case": "draft_removeImport_multiple_instances",
+  "case_sha256": "3e0492e0ea117b04c0177f5fcafdcd1dad8907cabe953f6eea4b4d5d87827365",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeImport"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeImport"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeImport"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeImport"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeImport"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeImport"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "before": {
+          "end_utf8": 70,
+          "path": "Sources/removeImport/Dispatch/Feature.swift",
+          "start_utf8": 53
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "before": {
+          "end_utf8": 68,
+          "path": "Sources/removeImport/Receiving/Feature.swift",
+          "start_utf8": 51
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 147,
+          "path": "Sources/removeImport/Dispatch/Feature.swift",
+          "start_utf8": 72
+        },
+        "before": {
+          "end_utf8": 136,
+          "path": "Sources/removeImport/Dispatch/Feature.swift",
+          "start_utf8": 72
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 129,
+          "path": "Sources/removeImport/Dispatch/Feature.swift",
+          "start_utf8": 54
+        },
+        "before": {
+          "end_utf8": 136,
+          "path": "Sources/removeImport/Dispatch/Feature.swift",
+          "start_utf8": 72
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeImport"
+}

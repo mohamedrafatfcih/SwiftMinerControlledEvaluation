@@ -1,0 +1,60 @@
+{
+  "case": "draft_addCatchesBlocks_clear_positive",
+  "case_sha256": "af05262b8c64fd7a8b618f4053e2f36f652a8a82e173c3bf847d06725fe8f146",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 169,
+          "path": "Sources/addCatchesBlocks/Feature.swift",
+          "start_utf8": 123
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addCatchesBlocks"
+}

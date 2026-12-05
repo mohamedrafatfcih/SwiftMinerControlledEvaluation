@@ -1,0 +1,60 @@
+{
+  "case": "draft_addFunctionCall_ambiguous_candidates",
+  "case_sha256": "118b53f4816d3d47b8678827f543b334a832dbd84d7272ba8dde58b5f5b15f16",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 109,
+          "path": "Sources/addFunctionCall/Feature.swift",
+          "start_utf8": 92
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addFunctionCall"
+}

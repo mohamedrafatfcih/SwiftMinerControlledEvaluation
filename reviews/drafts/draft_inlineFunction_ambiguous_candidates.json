@@ -1,0 +1,60 @@
+{
+  "case": "draft_inlineFunction_ambiguous_candidates",
+  "case_sha256": "08560336f09ab1c6a212d519368444d2fcf94e8144bd196dfd19f31f6e0c8ab8",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "inlineFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "inlineFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "inlineFunction"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 85,
+          "path": "Sources/inlineFunction/Feature.swift",
+          "start_utf8": 17
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "inlineFunction"
+}

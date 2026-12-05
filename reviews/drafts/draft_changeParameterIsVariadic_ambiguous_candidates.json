@@ -1,0 +1,60 @@
+{
+  "case": "draft_changeParameterIsVariadic_ambiguous_candidates",
+  "case_sha256": "86a8f2d6150bdc9c61b8f27d33ed5b280ec1cab8897fb36a7b64a3da48a67329",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterIsVariadic"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterIsVariadic"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeParameterIsVariadic"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 34,
+          "path": "Sources/changeParameterIsVariadic/Feature.swift",
+          "start_utf8": 31
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeParameterIsVariadic"
+}

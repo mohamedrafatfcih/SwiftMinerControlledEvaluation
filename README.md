@@ -13,3 +13,11 @@ From the SwiftMiner repository, audit this dataset with:
 ```sh
 python3 Experiments/RefactoringContext/experiment.py audit --dataset ../SwiftMinerEvaluationCases
 ```
+
+## Labels
+
+The 38 adjudicated cases retain their original records in `reviews/adjudicated/`. Each of the other 924 cases has a source-anchored label file at `reviews/drafts/<id>.json`. These drafts record the intended target events and other identified events for each isolated, mixed, and context-only comparison. Each condition has an explicit event list, including an empty list for event-free controls.
+
+Each event links to an `evidence` entry containing before or after spans. Spans use a Swift path and zero-based UTF-8 byte offsets with an exclusive end. Several related event labels can share a changed source region. The labels carry the case hash so a source edit can be detected before review.
+
+Draft labels still need full condition-level review and detector evidence mapping before official scoring. The runner's audit counts current drafts and adjudicated reviews separately.

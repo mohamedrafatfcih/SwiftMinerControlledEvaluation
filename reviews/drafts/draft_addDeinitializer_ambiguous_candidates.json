@@ -1,0 +1,61 @@
+{
+  "case": "draft_addDeinitializer_ambiguous_candidates",
+  "case_sha256": "9e9446e774d86185f8f979c30f6d3b728f9b5025c3f7e8755a98706c1bf94b8a",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDeinitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDeinitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addDeinitializer"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 87,
+          "path": "Sources/addDeinitializer/Feature.swift",
+          "start_utf8": 51
+        }
+      }
+    ]
+  },
+  "review_note": "The corrected near miss only changes the stored property initializer.",
+  "status": "draft",
+  "target": "addDeinitializer"
+}

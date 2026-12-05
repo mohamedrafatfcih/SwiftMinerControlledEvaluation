@@ -1,0 +1,179 @@
+{
+  "case": "draft_functionRename_multiple_instances",
+  "case_sha256": "86095d0ebff61db13370f165f08f22316893acd5e9893839068ecc8760759866",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 84,
+          "path": "Sources/functionRename/Dispatch/Feature.swift",
+          "start_utf8": 67
+        },
+        "before": {
+          "end_utf8": 79,
+          "path": "Sources/functionRename/Dispatch/Feature.swift",
+          "start_utf8": 67
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 21,
+          "path": "Sources/functionRename/Receiving/Feature.swift",
+          "start_utf8": 5
+        },
+        "before": {
+          "end_utf8": 16,
+          "path": "Sources/functionRename/Receiving/Feature.swift",
+          "start_utf8": 5
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 211,
+          "path": "Sources/functionRename/Dispatch/Feature.swift",
+          "start_utf8": 136
+        },
+        "before": {
+          "end_utf8": 200,
+          "path": "Sources/functionRename/Dispatch/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 216,
+          "path": "Sources/functionRename/Dispatch/Feature.swift",
+          "start_utf8": 141
+        },
+        "before": {
+          "end_utf8": 200,
+          "path": "Sources/functionRename/Dispatch/Feature.swift",
+          "start_utf8": 136
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "functionRename"
+}

@@ -1,0 +1,184 @@
+{
+  "case": "draft_changeDirectory_multiple_instances",
+  "case_sha256": "584d51dd41e108434ee56f6dbc232acd20567f5a7a58bcb4f19a7fb1809b59af",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeDirectory"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeDirectory"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeDirectory"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeDirectory"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeDirectory"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeDirectory"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 151,
+          "path": "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+          "start_utf8": 57
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 151,
+          "path": "Sources/changeDirectory/Dispatch/Legacy/Origin.swift",
+          "start_utf8": 57
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 148,
+          "path": "Sources/changeDirectory/Receiving/Components/Registry.swift",
+          "start_utf8": 57
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 146,
+          "path": "Sources/changeDirectory/Receiving/Legacy/Origin.swift",
+          "start_utf8": 55
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 135,
+          "path": "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+          "start_utf8": 60
+        },
+        "before": {
+          "end_utf8": 124,
+          "path": "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+          "start_utf8": 60
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 230,
+          "path": "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+          "start_utf8": 155
+        },
+        "before": {
+          "end_utf8": 124,
+          "path": "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+          "start_utf8": 60
+        }
+      }
+    ]
+  },
+  "review_note": "The struct and enum move together between one directory pair.",
+  "status": "draft",
+  "target": "changeDirectory"
+}

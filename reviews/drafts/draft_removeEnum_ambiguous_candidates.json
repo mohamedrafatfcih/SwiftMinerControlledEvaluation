@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeEnum_ambiguous_candidates",
+  "case_sha256": "d3d4058741f7ea6e90ce3d7742646c010f2ad1081cfaedb7a0040ffb48afa593",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 89,
+          "path": "Sources/removeEnum/Feature.swift",
+          "start_utf8": 49
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeEnum"
+}

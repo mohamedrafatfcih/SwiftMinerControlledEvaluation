@@ -1,0 +1,117 @@
+{
+  "case": "draft_extractInitializer_clear_positive",
+  "case_sha256": "1ef766d0b7f57f08fe47ae64368e64b8bdaa866fdaf07b1dc143355b8df77ad6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 42,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 41
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 80,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 76
+        },
+        "before": {
+          "end_utf8": 87,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 65
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 89,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 88
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 116,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 102
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 243,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 144
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 268,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 263
+        },
+        "before": {
+          "end_utf8": 198,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 187
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 275,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 270
+        },
+        "before": {
+          "end_utf8": 228,
+          "path": "Sources/extractInitializer/Feature.swift",
+          "start_utf8": 200
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "extractInitializer"
+}

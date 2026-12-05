@@ -1,0 +1,78 @@
+{
+  "case": "draft_renameParameter_ambiguous_candidates",
+  "case_sha256": "68c5de28559efbc9a510470580307181f1637b8875f895a482367c13ca88a9b2",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameParameter"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameParameter"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameParameter"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 27,
+          "path": "Sources/renameParameter/Feature.swift",
+          "start_utf8": 19
+        },
+        "before": {
+          "end_utf8": 25,
+          "path": "Sources/renameParameter/Feature.swift",
+          "start_utf8": 19
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 53,
+          "path": "Sources/renameParameter/Feature.swift",
+          "start_utf8": 45
+        },
+        "before": {
+          "end_utf8": 49,
+          "path": "Sources/renameParameter/Feature.swift",
+          "start_utf8": 43
+        }
+      }
+    ]
+  },
+  "review_note": "The near case wraps the same print argument in an uppercased method invocation.",
+  "status": "draft",
+  "target": "renameParameter"
+}

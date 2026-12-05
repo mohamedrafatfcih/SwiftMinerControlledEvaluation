@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeDataType_ambiguous_candidates",
+  "case_sha256": "f7cbf52ab60a439d7c170c4e34b89452cbe2f6c996b361d3e1de914e9ace3438",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeDataType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeDataType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeDataType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 45,
+          "path": "Sources/removeDataType/Feature.swift",
+          "start_utf8": 40
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeDataType"
+}

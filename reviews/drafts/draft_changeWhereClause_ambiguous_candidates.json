@@ -1,0 +1,65 @@
+{
+  "case": "draft_changeWhereClause_ambiguous_candidates",
+  "case_sha256": "3efc747e084df736a24fc9bb5a7b4eb61fb680ebf417d992556080eff536b5d2",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeWhereClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeWhereClause"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeWhereClause"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 51,
+          "path": "Sources/changeWhereClause/Feature.swift",
+          "start_utf8": 43
+        },
+        "before": {
+          "end_utf8": 52,
+          "path": "Sources/changeWhereClause/Feature.swift",
+          "start_utf8": 43
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeWhereClause"
+}

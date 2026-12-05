@@ -1,0 +1,170 @@
+{
+  "case": "draft_removeCatchesBlocks_multiple_instances",
+  "case_sha256": "e71ffa71b42e9da31baf8952e3b3c877953a5060304d59117bdd10c58ed8cffa",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "before": {
+          "end_utf8": 241,
+          "path": "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 193
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "before": {
+          "end_utf8": 172,
+          "path": "Sources/removeCatchesBlocks/Receiving/Feature.swift",
+          "start_utf8": 125
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 339,
+          "path": "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 264
+        },
+        "before": {
+          "end_utf8": 328,
+          "path": "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 264
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 290,
+          "path": "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 215
+        },
+        "before": {
+          "end_utf8": 328,
+          "path": "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+          "start_utf8": 264
+        }
+      }
+    ]
+  },
+  "review_note": "The new standalone print is one call event. The same insertion also fits the broader statement addition.",
+  "status": "draft",
+  "target": "removeCatchesBlocks"
+}

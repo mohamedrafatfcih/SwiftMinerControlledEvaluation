@@ -1,0 +1,160 @@
+{
+  "case": "draft_renameAssociatedType_realistic_variant",
+  "case_sha256": "fcc48a5117ee56409d2ffc7983f9d3a2f31e6e49e1a26a491e089c686a2f5604",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameAssociatedType"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameAssociatedType"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 43,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 38
+        },
+        "before": {
+          "end_utf8": 41,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 38
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 82,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 77
+        },
+        "before": {
+          "end_utf8": 78,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 75
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 157,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 82
+        },
+        "before": {
+          "end_utf8": 146,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 82
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 161,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 86
+        },
+        "before": {
+          "end_utf8": 146,
+          "path": "Sources/renameAssociatedType/Features/Coast/Feature.swift",
+          "start_utf8": 82
+        }
+      }
+    ]
+  },
+  "review_note": "The surviving return annotation updates its reference to the renamed associated type.",
+  "status": "draft",
+  "target": "renameAssociatedType"
+}

@@ -1,0 +1,60 @@
+{
+  "case": "draft_extractFunction_ambiguous_candidates",
+  "case_sha256": "5af1b0a35b5c43f72b300057cac261d3e8e552d576f6d95b22983d17e660a18d",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractFunction"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 82,
+          "path": "Sources/extractFunction/Feature.swift",
+          "start_utf8": 16
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "extractFunction"
+}

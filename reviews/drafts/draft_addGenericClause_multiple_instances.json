@@ -1,0 +1,220 @@
+{
+  "case": "draft_addGenericClause_multiple_instances",
+  "case_sha256": "49738b8dfde1331dcbc5bf68fca48952733376d428d5ea53777e34b0ca963cc1",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 83,
+          "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+          "start_utf8": 80
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 99,
+          "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+          "start_utf8": 84
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 20,
+          "path": "Sources/addGenericClause/Receiving/Feature.swift",
+          "start_utf8": 17
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 36,
+          "path": "Sources/addGenericClause/Receiving/Feature.swift",
+          "start_utf8": 21
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 180,
+          "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+          "start_utf8": 105
+        },
+        "before": {
+          "end_utf8": 179,
+          "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+          "start_utf8": 105
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 198,
+          "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+          "start_utf8": 123
+        },
+        "before": {
+          "end_utf8": 179,
+          "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+          "start_utf8": 105
+        }
+      }
+    ]
+  },
+  "review_note": "The new generic parameter list accompanies a new value parameter in the signature.",
+  "status": "draft",
+  "target": "addGenericClause"
+}

@@ -1,0 +1,149 @@
+{
+  "case": "draft_moveAndInlineFunction_realistic_variant",
+  "case_sha256": "c8fe3c91354498f393097341dfc860d35b6367dba00606d698b611c42dbbfc6a",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveAndInlineFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveAndInlineFunction"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveAndInlineFunction"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 156,
+          "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+          "start_utf8": 40
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 126,
+          "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+          "start_utf8": 106
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 286,
+          "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+          "start_utf8": 223
+        },
+        "before": {
+          "end_utf8": 288,
+          "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+          "start_utf8": 223
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 191,
+          "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+          "start_utf8": 128
+        },
+        "before": {
+          "end_utf8": 288,
+          "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+          "start_utf8": 223
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "moveAndInlineFunction"
+}

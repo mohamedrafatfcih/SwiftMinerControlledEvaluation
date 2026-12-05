@@ -1,0 +1,86 @@
+{
+  "case": "draft_addVariable_clear_positive",
+  "case_sha256": "b9a49fbb3550d60497af9de36452891a2d58a70df7991f340f7f5bcf2811211a",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addVariable"
+        },
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addVariable"
+        },
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addVariable"
+        },
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 44,
+          "path": "Sources/addVariable/Feature.swift",
+          "start_utf8": 23
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 68,
+          "path": "Sources/addVariable/Feature.swift",
+          "start_utf8": 54
+        }
+      }
+    ]
+  },
+  "review_note": "The clear positive also changes the argument of the surviving print call to an expression using the new binding.",
+  "status": "draft",
+  "target": "addVariable"
+}

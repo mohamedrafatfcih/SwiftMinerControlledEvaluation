@@ -1,0 +1,149 @@
+{
+  "case": "draft_moveEnum_realistic_variant",
+  "case_sha256": "56a0211eca709f6e43bca84d0dbbd2ad783d680ed3deb3dd27de8b45cc844d71",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveEnum"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveEnum"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "moveEnum"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 89,
+          "path": "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+          "start_utf8": 53
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 89,
+          "path": "Sources/moveEnum/Features/Coast/Legacy/Origin.swift",
+          "start_utf8": 53
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 131,
+          "path": "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+          "start_utf8": 56
+        },
+        "before": {
+          "end_utf8": 120,
+          "path": "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+          "start_utf8": 56
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 168,
+          "path": "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+          "start_utf8": 93
+        },
+        "before": {
+          "end_utf8": 120,
+          "path": "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+          "start_utf8": 56
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "moveEnum"
+}

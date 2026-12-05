@@ -1,0 +1,60 @@
+{
+  "case": "draft_addModifier_ambiguous_candidates",
+  "case_sha256": "7728973ef7ad9a3ad9180dcd3b2977bc8ec6650d7f56135533baa3e45abb5601",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addModifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addModifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addModifier"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 7,
+          "path": "Sources/addModifier/Feature.swift",
+          "start_utf8": 0
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addModifier"
+}

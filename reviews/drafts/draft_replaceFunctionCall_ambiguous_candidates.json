@@ -1,0 +1,77 @@
+{
+  "case": "draft_replaceFunctionCall_ambiguous_candidates",
+  "case_sha256": "0993770dea17a6ccf4e5a26af67b6c23c6027e3b3ff532b534be242e6a5a63fe",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceFunctionCall"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 90,
+          "path": "Sources/replaceFunctionCall/Feature.swift",
+          "start_utf8": 79
+        },
+        "before": {
+          "end_utf8": 91,
+          "path": "Sources/replaceFunctionCall/Feature.swift",
+          "start_utf8": 79
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 99,
+          "path": "Sources/replaceFunctionCall/Feature.swift",
+          "start_utf8": 91
+        },
+        "before": {
+          "end_utf8": 93,
+          "path": "Sources/replaceFunctionCall/Feature.swift",
+          "start_utf8": 92
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "replaceFunctionCall"
+}

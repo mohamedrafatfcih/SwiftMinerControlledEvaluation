@@ -1,0 +1,60 @@
+{
+  "case": "draft_refactorToTypeExtension_clear_positive",
+  "case_sha256": "41153eafeed82dc4e5ef043cd053135072ab806e56af310b3f5bd112590c7bbc",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToTypeExtension"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToTypeExtension"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToTypeExtension"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 34,
+          "path": "Sources/refactorToTypeExtension/Feature.swift",
+          "start_utf8": 7
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "refactorToTypeExtension"
+}

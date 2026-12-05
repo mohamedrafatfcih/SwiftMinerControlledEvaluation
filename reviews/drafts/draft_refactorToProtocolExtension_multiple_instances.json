@@ -1,0 +1,169 @@
+{
+  "case": "draft_refactorToProtocolExtension_multiple_instances",
+  "case_sha256": "7d4a1ad7f1fdcf8ee5b04ab4c74270fbb5812466d0ee6f35ec34c2d3f6b26f50",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 92,
+          "path": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+          "start_utf8": 59
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 89,
+          "path": "Sources/refactorToProtocolExtension/Receiving/Feature.swift",
+          "start_utf8": 57
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 188,
+          "path": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+          "start_utf8": 126
+        },
+        "before": {
+          "end_utf8": 187,
+          "path": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+          "start_utf8": 126
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 222,
+          "path": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+          "start_utf8": 160
+        },
+        "before": {
+          "end_utf8": 187,
+          "path": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+          "start_utf8": 126
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "refactorToProtocolExtension"
+}

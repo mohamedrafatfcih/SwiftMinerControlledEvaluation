@@ -1,0 +1,180 @@
+{
+  "case": "draft_tryExpr_multiple_instances",
+  "case_sha256": "b278be73000f0669546244a9e394a27bd75b7ca5914abf8b239baec565689102",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "tryExpr"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "tryExpr"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "tryExpr"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "tryExpr"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "tryExpr"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "tryExpr"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 179,
+          "path": "Sources/tryExpr/Dispatch/Feature.swift",
+          "start_utf8": 173
+        },
+        "before": {
+          "end_utf8": 177,
+          "path": "Sources/tryExpr/Dispatch/Feature.swift",
+          "start_utf8": 173
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 116,
+          "path": "Sources/tryExpr/Receiving/Feature.swift",
+          "start_utf8": 110
+        },
+        "before": {
+          "end_utf8": 114,
+          "path": "Sources/tryExpr/Receiving/Feature.swift",
+          "start_utf8": 110
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 252,
+          "path": "Sources/tryExpr/Dispatch/Feature.swift",
+          "start_utf8": 189
+        },
+        "before": {
+          "end_utf8": 254,
+          "path": "Sources/tryExpr/Dispatch/Feature.swift",
+          "start_utf8": 189
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 254,
+          "path": "Sources/tryExpr/Dispatch/Feature.swift",
+          "start_utf8": 191
+        },
+        "before": {
+          "end_utf8": 254,
+          "path": "Sources/tryExpr/Dispatch/Feature.swift",
+          "start_utf8": 189
+        }
+      }
+    ]
+  },
+  "review_note": "The corrected near miss adds the optional try marker and preserves the operand.",
+  "status": "draft",
+  "target": "tryExpr"
+}

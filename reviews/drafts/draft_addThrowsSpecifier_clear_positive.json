@@ -1,0 +1,60 @@
+{
+  "case": "draft_addThrowsSpecifier_clear_positive",
+  "case_sha256": "c9c222d6555bd91d8f5c5ba2c61a45413da3da4eae5fea0493ac0c47545f5265",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addThrowsSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addThrowsSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addThrowsSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 26,
+          "path": "Sources/addThrowsSpecifier/Feature.swift",
+          "start_utf8": 20
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addThrowsSpecifier"
+}

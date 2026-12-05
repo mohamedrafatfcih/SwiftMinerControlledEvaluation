@@ -1,0 +1,179 @@
+{
+  "case": "draft_changeReturnType_multiple_instances",
+  "case_sha256": "96ba6f284badace69583b684cedbefb69f48bf0fc8d0c72344deb4334c76f8c1",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeReturnType"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeReturnType"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeReturnType"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeReturnType"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeReturnType"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeReturnType"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 94,
+          "path": "Sources/changeReturnType/Dispatch/Feature.swift",
+          "start_utf8": 88
+        },
+        "before": {
+          "end_utf8": 91,
+          "path": "Sources/changeReturnType/Dispatch/Feature.swift",
+          "start_utf8": 88
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 31,
+          "path": "Sources/changeReturnType/Receiving/Feature.swift",
+          "start_utf8": 25
+        },
+        "before": {
+          "end_utf8": 28,
+          "path": "Sources/changeReturnType/Receiving/Feature.swift",
+          "start_utf8": 25
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 177,
+          "path": "Sources/changeReturnType/Dispatch/Feature.swift",
+          "start_utf8": 102
+        },
+        "before": {
+          "end_utf8": 176,
+          "path": "Sources/changeReturnType/Dispatch/Feature.swift",
+          "start_utf8": 102
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 180,
+          "path": "Sources/changeReturnType/Dispatch/Feature.swift",
+          "start_utf8": 105
+        },
+        "before": {
+          "end_utf8": 176,
+          "path": "Sources/changeReturnType/Dispatch/Feature.swift",
+          "start_utf8": 102
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeReturnType"
+}

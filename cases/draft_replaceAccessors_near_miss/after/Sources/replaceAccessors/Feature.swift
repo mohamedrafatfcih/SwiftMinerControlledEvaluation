@@ -1,4 +1,4 @@
-struct SignalReading { var signalGauge = 4; var signalValue = 1{ willSet { print(newValue * 2) } } }
+struct SignalReading { var signalGauge = 4; var signalValue = 2{ willSet { print(newValue) } } }
 
 // Inventory checks happen after unloading.
 

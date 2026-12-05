@@ -1,0 +1,65 @@
+{
+  "case": "draft_protocolRename_ambiguous_candidates",
+  "case_sha256": "b9b297295a2c75b153a4d20849555c2a347fbdcc9ab5a36e2489caf3bbfb66e8",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 21,
+          "path": "Sources/protocolRename/Feature.swift",
+          "start_utf8": 9
+        },
+        "before": {
+          "end_utf8": 23,
+          "path": "Sources/protocolRename/Feature.swift",
+          "start_utf8": 9
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "protocolRename"
+}

@@ -1,0 +1,68 @@
+{
+  "case": "draft_addGetterAccessor_ambiguous_candidates",
+  "case_sha256": "255b62eb2859736cd74087a83d1f238339ebfe13b8daff457f37b0a3e92b1d8c",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGetterAccessor"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGetterAccessor"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addGetterAccessor"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 75,
+          "path": "Sources/addGetterAccessor/Feature.swift",
+          "start_utf8": 70
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 90,
+          "path": "Sources/addGetterAccessor/Feature.swift",
+          "start_utf8": 89
+        }
+      }
+    ]
+  },
+  "review_note": "The clear positive makes the implicit getter explicit. The near miss only changes the implicit getter body.",
+  "status": "draft",
+  "target": "addGetterAccessor"
+}

@@ -1,0 +1,65 @@
+{
+  "case": "draft_infixRightOperand_ambiguous_candidates",
+  "case_sha256": "832326003a79a767b7dfa4499d530921b0d4edb83cffd7afec05a8f572e0eb9e",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 68,
+          "path": "Sources/infixRightOperand/Feature.swift",
+          "start_utf8": 67
+        },
+        "before": {
+          "end_utf8": 68,
+          "path": "Sources/infixRightOperand/Feature.swift",
+          "start_utf8": 67
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "infixRightOperand"
+}

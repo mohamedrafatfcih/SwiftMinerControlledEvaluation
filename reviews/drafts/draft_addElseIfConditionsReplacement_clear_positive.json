@@ -1,0 +1,60 @@
+{
+  "case": "draft_addElseIfConditionsReplacement_clear_positive",
+  "case_sha256": "085fa2f5da21439ee01d7b33f95c477b219bab16ae7689b53484a95c2241d4e9",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 95,
+          "path": "Sources/addElseIfConditionsReplacement/Feature.swift",
+          "start_utf8": 83
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addElseIfConditionsReplacement"
+}

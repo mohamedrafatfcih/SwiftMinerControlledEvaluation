@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeElse_ambiguous_candidates",
+  "case_sha256": "a5c4fe2d029136bc55cad2831b937fedf255f870f67304deb7f50b56ce6f6293",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeElse"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeElse"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeElse"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 88,
+          "path": "Sources/removeElse/Feature.swift",
+          "start_utf8": 63
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeElse"
+}

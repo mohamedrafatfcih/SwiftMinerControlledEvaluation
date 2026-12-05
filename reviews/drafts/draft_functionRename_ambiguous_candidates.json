@@ -1,0 +1,65 @@
+{
+  "case": "draft_functionRename_ambiguous_candidates",
+  "case_sha256": "ca6194abbe38322688d53014e116e1bcc608049c93679aa1d4ec91da820eb002",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "functionRename"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 21,
+          "path": "Sources/functionRename/Feature.swift",
+          "start_utf8": 5
+        },
+        "before": {
+          "end_utf8": 16,
+          "path": "Sources/functionRename/Feature.swift",
+          "start_utf8": 5
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "functionRename"
+}

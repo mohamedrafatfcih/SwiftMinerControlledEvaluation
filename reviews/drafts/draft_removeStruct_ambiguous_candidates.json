@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeStruct_ambiguous_candidates",
+  "case_sha256": "69ff7194858f0c5148e666a6d0dce8d1baec342ddf9641f66f1806d6812c9ee6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStruct"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStruct"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeStruct"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 94,
+          "path": "Sources/removeStruct/Feature.swift",
+          "start_utf8": 49
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeStruct"
+}

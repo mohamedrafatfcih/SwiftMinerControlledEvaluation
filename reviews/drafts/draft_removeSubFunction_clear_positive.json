@@ -1,0 +1,61 @@
+{
+  "case": "draft_removeSubFunction_clear_positive",
+  "case_sha256": "8efc5ac628b16fc15fd1fe8491fcea492d6a5e77f27208eb3bb602e8755dd115",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeSubFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeSubFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeSubFunction"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 102,
+          "path": "Sources/removeSubFunction/Feature.swift",
+          "start_utf8": 34
+        }
+      }
+    ]
+  },
+  "review_note": "The clear case deletes the sole invocation along with its deleted local declaration.",
+  "status": "draft",
+  "target": "removeSubFunction"
+}

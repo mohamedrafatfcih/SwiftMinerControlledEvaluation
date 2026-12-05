@@ -1,0 +1,78 @@
+{
+  "case": "draft_renameAssociatedType_ambiguous_candidates",
+  "case_sha256": "c5fb675f71591dc1070cfad6dacea86ae0d1aef6b7a7225f81041639d5e3c786",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "renameAssociatedType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 44,
+          "path": "Sources/renameAssociatedType/Feature.swift",
+          "start_utf8": 39
+        },
+        "before": {
+          "end_utf8": 42,
+          "path": "Sources/renameAssociatedType/Feature.swift",
+          "start_utf8": 39
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 84,
+          "path": "Sources/renameAssociatedType/Feature.swift",
+          "start_utf8": 79
+        },
+        "before": {
+          "end_utf8": 80,
+          "path": "Sources/renameAssociatedType/Feature.swift",
+          "start_utf8": 77
+        }
+      }
+    ]
+  },
+  "review_note": "The surviving return annotation updates its reference to the renamed associated type.",
+  "status": "draft",
+  "target": "renameAssociatedType"
+}

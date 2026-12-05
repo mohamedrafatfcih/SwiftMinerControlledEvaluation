@@ -1,0 +1,179 @@
+{
+  "case": "draft_changeSwitchCaseWhereClause_multiple_instances",
+  "case_sha256": "95a00b9fd8f68e7846a44976a18801bb22a92d6c99bb9f28d27b860a1dda5fa8",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseWhereClause"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseWhereClause"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseWhereClause"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseWhereClause"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseWhereClause"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseWhereClause"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 153,
+          "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+          "start_utf8": 150
+        },
+        "before": {
+          "end_utf8": 152,
+          "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+          "start_utf8": 151
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 90,
+          "path": "Sources/changeSwitchCaseWhereClause/Receiving/Feature.swift",
+          "start_utf8": 87
+        },
+        "before": {
+          "end_utf8": 89,
+          "path": "Sources/changeSwitchCaseWhereClause/Receiving/Feature.swift",
+          "start_utf8": 88
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 252,
+          "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+          "start_utf8": 189
+        },
+        "before": {
+          "end_utf8": 254,
+          "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+          "start_utf8": 189
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 253,
+          "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+          "start_utf8": 190
+        },
+        "before": {
+          "end_utf8": 254,
+          "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+          "start_utf8": 189
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeSwitchCaseWhereClause"
+}

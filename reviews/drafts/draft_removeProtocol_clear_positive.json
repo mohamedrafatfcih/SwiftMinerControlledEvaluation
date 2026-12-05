@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeProtocol_clear_positive",
+  "case_sha256": "253262533d0f3f661d69c083bb1c6a8ce991f8dbdc4a0d6f8e7786a2d8f72e2f",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeProtocol"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 107,
+          "path": "Sources/removeProtocol/Feature.swift",
+          "start_utf8": 49
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeProtocol"
+}

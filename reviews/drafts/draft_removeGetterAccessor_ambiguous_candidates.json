@@ -1,0 +1,68 @@
+{
+  "case": "draft_removeGetterAccessor_ambiguous_candidates",
+  "case_sha256": "faaef103c8dd5a95371f243957a2c78595698d541db0742b07c4c346eb871a76",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeGetterAccessor"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeGetterAccessor"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeGetterAccessor"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 75,
+          "path": "Sources/removeGetterAccessor/Feature.swift",
+          "start_utf8": 70
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 90,
+          "path": "Sources/removeGetterAccessor/Feature.swift",
+          "start_utf8": 89
+        }
+      }
+    ]
+  },
+  "review_note": "The near case keeps the explicit getter and changes its implementation.",
+  "status": "draft",
+  "target": "removeGetterAccessor"
+}

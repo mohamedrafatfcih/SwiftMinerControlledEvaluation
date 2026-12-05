@@ -1,0 +1,190 @@
+{
+  "case": "draft_extractSubtype_multiple_instances",
+  "case_sha256": "06037a6937d898fbe8d12802b0866a24fb2018561f12c1996622576c8eea5274",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 101,
+          "path": "Sources/extractSubtype/Dispatch/Feature.swift",
+          "start_utf8": 6
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 133,
+          "path": "Sources/extractSubtype/Dispatch/Feature.swift",
+          "start_utf8": 88
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 98,
+          "path": "Sources/extractSubtype/Receiving/Feature.swift",
+          "start_utf8": 6
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 128,
+          "path": "Sources/extractSubtype/Receiving/Feature.swift",
+          "start_utf8": 86
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 132,
+          "path": "Sources/extractSubtype/Receiving/Feature.swift",
+          "start_utf8": 131
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 199,
+          "path": "Sources/extractSubtype/Dispatch/Feature.swift",
+          "start_utf8": 137
+        },
+        "before": {
+          "end_utf8": 198,
+          "path": "Sources/extractSubtype/Dispatch/Feature.swift",
+          "start_utf8": 137
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 63,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 62,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 245,
+          "path": "Sources/extractSubtype/Dispatch/Feature.swift",
+          "start_utf8": 183
+        },
+        "before": {
+          "end_utf8": 198,
+          "path": "Sources/extractSubtype/Dispatch/Feature.swift",
+          "start_utf8": 137
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "extractSubtype"
+}

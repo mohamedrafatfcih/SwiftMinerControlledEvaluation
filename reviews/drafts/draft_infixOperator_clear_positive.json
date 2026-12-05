@@ -1,0 +1,65 @@
+{
+  "case": "draft_infixOperator_clear_positive",
+  "case_sha256": "097711d87c224283948dc24a995de00416738d545812b2da259282be722156ea",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixOperator"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixOperator"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "infixOperator"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 65,
+          "path": "Sources/infixOperator/Feature.swift",
+          "start_utf8": 64
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Sources/infixOperator/Feature.swift",
+          "start_utf8": 64
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "infixOperator"
+}

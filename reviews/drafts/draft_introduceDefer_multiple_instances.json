@@ -1,0 +1,183 @@
+{
+  "case": "draft_introduceDefer_multiple_instances",
+  "case_sha256": "a2ebc4f44f1179b780d8ae93c1e53e3c6e8f156f7b94e6ddb6da9c4aa684859a",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 123,
+          "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+          "start_utf8": 105
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 127,
+          "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+          "start_utf8": 118
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 60,
+          "path": "Sources/introduceDefer/Receiving/Feature.swift",
+          "start_utf8": 42
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 65,
+          "path": "Sources/introduceDefer/Receiving/Feature.swift",
+          "start_utf8": 56
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 197,
+          "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+          "start_utf8": 134
+        },
+        "before": {
+          "end_utf8": 199,
+          "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+          "start_utf8": 134
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 207,
+          "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+          "start_utf8": 144
+        },
+        "before": {
+          "end_utf8": 199,
+          "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+          "start_utf8": 134
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "introduceDefer"
+}

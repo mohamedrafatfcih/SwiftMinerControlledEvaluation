@@ -1,0 +1,68 @@
+{
+  "case": "draft_refactorToProtocol_clear_positive",
+  "case_sha256": "ca13a95816c5d794c2a1cabf129869bc894b3b9eaa309ffaa2223b7b8908ecba",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToProtocol"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 51,
+          "path": "Sources/refactorToProtocol/Feature.swift",
+          "start_utf8": 0
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 86,
+          "path": "Sources/refactorToProtocol/Feature.swift",
+          "start_utf8": 70
+        }
+      }
+    ]
+  },
+  "review_note": "The near-miss changes an implicit result literal without a surviving written return statement.",
+  "status": "draft",
+  "target": "refactorToProtocol"
+}

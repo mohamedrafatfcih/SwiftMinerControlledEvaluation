@@ -1,0 +1,250 @@
+{
+  "case": "draft_refactorToEnumCasesWithParameters_multiple_instances",
+  "case_sha256": "1b87b1ba774eaaa50e9a0ab946372753785053db6cf5d6e983f96b976c11a519",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 46,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 33
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 78,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 77
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 109,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 93
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 113,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 112
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 121,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 114
+        },
+        "before": {
+          "end_utf8": 130,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 119
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 139,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 138
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 45,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 32
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 76,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 75
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 106,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 90
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 110,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 109
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 118,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 111
+        },
+        "before": {
+          "end_utf8": 127,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 116
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 136,
+          "path": "Sources/refactorToEnumCasesWithParameters/Receiving/Feature.swift",
+          "start_utf8": 135
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 207,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 144
+        },
+        "before": {
+          "end_utf8": 209,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 144
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 197,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 134
+        },
+        "before": {
+          "end_utf8": 209,
+          "path": "Sources/refactorToEnumCasesWithParameters/Dispatch/Feature.swift",
+          "start_utf8": 144
+        }
+      }
+    ]
+  },
+  "review_note": "The near-miss changes a dictionary key in an implicit result, which has no direct rubric event.",
+  "status": "draft",
+  "target": "refactorToEnumCasesWithParameters"
+}

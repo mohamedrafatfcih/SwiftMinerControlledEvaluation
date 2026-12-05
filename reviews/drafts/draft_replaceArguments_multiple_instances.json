@@ -1,0 +1,204 @@
+{
+  "case": "draft_replaceArguments_multiple_instances",
+  "case_sha256": "2e247bfc2adcf555a5096bfec68b1cf6d45430d470b599958724f3d31495c495",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 91,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 90
+        },
+        "before": {
+          "end_utf8": 91,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 90
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 107,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 104
+        },
+        "before": {
+          "end_utf8": 107,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 104
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 28,
+          "path": "Sources/replaceArguments/Receiving/Feature.swift",
+          "start_utf8": 27
+        },
+        "before": {
+          "end_utf8": 28,
+          "path": "Sources/replaceArguments/Receiving/Feature.swift",
+          "start_utf8": 27
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 44,
+          "path": "Sources/replaceArguments/Receiving/Feature.swift",
+          "start_utf8": 41
+        },
+        "before": {
+          "end_utf8": 44,
+          "path": "Sources/replaceArguments/Receiving/Feature.swift",
+          "start_utf8": 41
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 177,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 114
+        },
+        "before": {
+          "end_utf8": 179,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 114
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 177,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 114
+        },
+        "before": {
+          "end_utf8": 179,
+          "path": "Sources/replaceArguments/Dispatch/Feature.swift",
+          "start_utf8": 114
+        }
+      }
+    ]
+  },
+  "review_note": "One call site has two replaced argument values.",
+  "status": "draft",
+  "target": "replaceArguments"
+}

@@ -1,0 +1,177 @@
+{
+  "case": "draft_removeAccessors_multiple_instances",
+  "case_sha256": "bf4e3344fa179f3ffce2572e4aa09f35ff23c84ab170f213099f21fab12a429f",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeAccessors"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "before": {
+          "end_utf8": 167,
+          "path": "Sources/removeAccessors/Dispatch/Feature.swift",
+          "start_utf8": 132
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "before": {
+          "end_utf8": 97,
+          "path": "Sources/removeAccessors/Receiving/Feature.swift",
+          "start_utf8": 67
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 103,
+          "path": "Sources/removeAccessors/Receiving/Feature.swift",
+          "start_utf8": 100
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 248,
+          "path": "Sources/removeAccessors/Dispatch/Feature.swift",
+          "start_utf8": 173
+        },
+        "before": {
+          "end_utf8": 247,
+          "path": "Sources/removeAccessors/Dispatch/Feature.swift",
+          "start_utf8": 173
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 212,
+          "path": "Sources/removeAccessors/Dispatch/Feature.swift",
+          "start_utf8": 137
+        },
+        "before": {
+          "end_utf8": 247,
+          "path": "Sources/removeAccessors/Dispatch/Feature.swift",
+          "start_utf8": 173
+        }
+      }
+    ]
+  },
+  "review_note": "The near-miss changes an argument inside the surviving observer. There is no separate accessor edit.",
+  "status": "draft",
+  "target": "removeAccessors"
+}

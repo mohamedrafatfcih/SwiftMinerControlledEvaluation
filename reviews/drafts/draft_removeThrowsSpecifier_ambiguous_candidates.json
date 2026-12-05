@@ -1,0 +1,60 @@
+{
+  "case": "draft_removeThrowsSpecifier_ambiguous_candidates",
+  "case_sha256": "c34edfa0b9907e61b1bcf5894c839381b5e22757323ebc50d1ae18698383ce30",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeThrowsSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeThrowsSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeThrowsSpecifier"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 27,
+          "path": "Sources/removeThrowsSpecifier/Feature.swift",
+          "start_utf8": 21
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "removeThrowsSpecifier"
+}

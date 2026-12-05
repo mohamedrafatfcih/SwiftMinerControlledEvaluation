@@ -1,0 +1,65 @@
+{
+  "case": "draft_throwExpr_clear_positive",
+  "case_sha256": "563a78e4c461712d2d3d8f6690deeeea06aa4ce46ee3dfbfa0ce758664eec53d",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "throwExpr"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 78,
+          "path": "Sources/throwExpr/Feature.swift",
+          "start_utf8": 72
+        },
+        "before": {
+          "end_utf8": 77,
+          "path": "Sources/throwExpr/Feature.swift",
+          "start_utf8": 72
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "throwExpr"
+}

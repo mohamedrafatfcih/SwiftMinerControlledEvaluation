@@ -1,0 +1,60 @@
+{
+  "case": "draft_addElseIf_ambiguous_candidates",
+  "case_sha256": "e5a7949f19d05e9adc4a42b7267c47d4ba44c3fa5c5575bb5a8a2295d5716bdc",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addElseIf"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addElseIf"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "addElseIf"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 102,
+          "path": "Sources/addElseIf/Feature.swift",
+          "start_utf8": 63
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "addElseIf"
+}

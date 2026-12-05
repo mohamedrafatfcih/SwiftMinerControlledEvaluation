@@ -1,0 +1,77 @@
+{
+  "case": "draft_replaceConditions_ambiguous_candidates",
+  "case_sha256": "a1b145ec46ed11acb67c885e790c60c6c1dd276e0c8f601fb8234e0a551795f2",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceConditions"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceConditions"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceConditions"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 55,
+          "path": "Sources/replaceConditions/Feature.swift",
+          "start_utf8": 51
+        },
+        "before": {
+          "end_utf8": 53,
+          "path": "Sources/replaceConditions/Feature.swift",
+          "start_utf8": 52
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 69,
+          "path": "Sources/replaceConditions/Feature.swift",
+          "start_utf8": 67
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Sources/replaceConditions/Feature.swift",
+          "start_utf8": 65
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "replaceConditions"
+}

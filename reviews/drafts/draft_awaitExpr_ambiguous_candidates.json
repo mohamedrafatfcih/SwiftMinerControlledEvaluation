@@ -1,0 +1,66 @@
+{
+  "case": "draft_awaitExpr_ambiguous_candidates",
+  "case_sha256": "c774ea69e0f1d7872e9f2d0a7c1036f064da672112313b2696e73372f5dc2e38",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "awaitExpr"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "awaitExpr"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "awaitExpr"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 92,
+          "path": "Sources/awaitExpr/Feature.swift",
+          "start_utf8": 85
+        },
+        "before": {
+          "end_utf8": 92,
+          "path": "Sources/awaitExpr/Feature.swift",
+          "start_utf8": 85
+        }
+      }
+    ]
+  },
+  "review_note": "The changed callee is the entire operand change under the surviving await.",
+  "status": "draft",
+  "target": "awaitExpr"
+}

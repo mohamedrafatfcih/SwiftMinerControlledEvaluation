@@ -1,0 +1,143 @@
+{
+  "case": "draft_removeCatchesBlocks_realistic_variant",
+  "case_sha256": "736f79c10aa70ea865dc62523d7bf12177703fc9ff90f8317297795b91af7a6e",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "removeCatchesBlocks"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 231,
+          "path": "Sources/removeCatchesBlocks/Features/Coast/Feature.swift",
+          "start_utf8": 185
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 317,
+          "path": "Sources/removeCatchesBlocks/Features/Coast/Feature.swift",
+          "start_utf8": 254
+        },
+        "before": {
+          "end_utf8": 319,
+          "path": "Sources/removeCatchesBlocks/Features/Coast/Feature.swift",
+          "start_utf8": 254
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 64,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 66,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 270,
+          "path": "Sources/removeCatchesBlocks/Features/Coast/Feature.swift",
+          "start_utf8": 207
+        },
+        "before": {
+          "end_utf8": 319,
+          "path": "Sources/removeCatchesBlocks/Features/Coast/Feature.swift",
+          "start_utf8": 254
+        }
+      }
+    ]
+  },
+  "review_note": "The new standalone print is one call event. The same insertion also fits the broader statement addition.",
+  "status": "draft",
+  "target": "removeCatchesBlocks"
+}

@@ -1,0 +1,67 @@
+{
+  "case": "draft_introduceDefer_ambiguous_candidates",
+  "case_sha256": "4e0377b4ea660ebb732b4299f04edc566a28477c4681776c1802a58d093c03ef",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "introduceDefer"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 60,
+          "path": "Sources/introduceDefer/Feature.swift",
+          "start_utf8": 42
+        }
+      },
+      {
+        "before": {
+          "end_utf8": 64,
+          "path": "Sources/introduceDefer/Feature.swift",
+          "start_utf8": 55
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "introduceDefer"
+}

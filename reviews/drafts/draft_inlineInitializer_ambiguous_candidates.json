@@ -1,0 +1,91 @@
+{
+  "case": "draft_inlineInitializer_ambiguous_candidates",
+  "case_sha256": "73f57348c10432729373919d0daf08e49ab5da786f0c3a98cae8b6b34ba33f5d",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "inlineInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "inlineInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "inlineInitializer"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 133,
+          "path": "Sources/inlineInitializer/Feature.swift",
+          "start_utf8": 52
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 207,
+          "path": "Sources/inlineInitializer/Feature.swift",
+          "start_utf8": 158
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 240,
+          "path": "Sources/inlineInitializer/Feature.swift",
+          "start_utf8": 229
+        },
+        "before": {
+          "end_utf8": 268,
+          "path": "Sources/inlineInitializer/Feature.swift",
+          "start_utf8": 265
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 246,
+          "path": "Sources/inlineInitializer/Feature.swift",
+          "start_utf8": 242
+        },
+        "before": {
+          "end_utf8": 285,
+          "path": "Sources/inlineInitializer/Feature.swift",
+          "start_utf8": 270
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "inlineInitializer"
+}

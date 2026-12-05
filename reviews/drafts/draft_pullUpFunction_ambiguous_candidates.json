@@ -1,0 +1,67 @@
+{
+  "case": "draft_pullUpFunction_ambiguous_candidates",
+  "case_sha256": "d873576c1408c0f6428c88522d4a5d10977a93f6839c4f3bc1e83f209fbec7a6",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "before": {
+          "end_utf8": 39,
+          "path": "Sources/pullUpFunction/Feature.swift",
+          "start_utf8": 6
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 111,
+          "path": "Sources/pullUpFunction/Feature.swift",
+          "start_utf8": 78
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "pullUpFunction"
+}

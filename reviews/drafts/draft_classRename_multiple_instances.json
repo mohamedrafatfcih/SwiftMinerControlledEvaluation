@@ -1,0 +1,179 @@
+{
+  "case": "draft_classRename_multiple_instances",
+  "case_sha256": "735635edc23ac0bad130b8a0d17675e17acec31403e2f247a6ebd26e9c716f51",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "classRename"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 90,
+          "path": "Sources/classRename/Dispatch/Feature.swift",
+          "start_utf8": 74
+        },
+        "before": {
+          "end_utf8": 88,
+          "path": "Sources/classRename/Dispatch/Feature.swift",
+          "start_utf8": 74
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 27,
+          "path": "Sources/classRename/Receiving/Feature.swift",
+          "start_utf8": 12
+        },
+        "before": {
+          "end_utf8": 25,
+          "path": "Sources/classRename/Receiving/Feature.swift",
+          "start_utf8": 12
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 186,
+          "path": "Sources/classRename/Dispatch/Feature.swift",
+          "start_utf8": 111
+        },
+        "before": {
+          "end_utf8": 185,
+          "path": "Sources/classRename/Dispatch/Feature.swift",
+          "start_utf8": 111
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 75,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 188,
+          "path": "Sources/classRename/Dispatch/Feature.swift",
+          "start_utf8": 113
+        },
+        "before": {
+          "end_utf8": 185,
+          "path": "Sources/classRename/Dispatch/Feature.swift",
+          "start_utf8": 111
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "classRename"
+}

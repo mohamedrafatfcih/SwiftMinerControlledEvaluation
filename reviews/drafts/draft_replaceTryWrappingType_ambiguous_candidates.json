@@ -1,0 +1,65 @@
+{
+  "case": "draft_replaceTryWrappingType_ambiguous_candidates",
+  "case_sha256": "251fd7b352f97540e20e3ab7f5ea1880644f07ef32eb37681396b36ebb8ce51f",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceTryWrappingType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceTryWrappingType"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceTryWrappingType"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 51,
+          "path": "Sources/replaceTryWrappingType/Feature.swift",
+          "start_utf8": 50
+        },
+        "before": {
+          "end_utf8": 51,
+          "path": "Sources/replaceTryWrappingType/Feature.swift",
+          "start_utf8": 50
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "replaceTryWrappingType"
+}

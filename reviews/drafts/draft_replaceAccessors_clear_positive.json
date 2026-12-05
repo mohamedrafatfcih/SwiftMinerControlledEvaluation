@@ -1,0 +1,78 @@
+{
+  "case": "draft_replaceAccessors_clear_positive",
+  "case_sha256": "bf37b3c914f75eca95dc4a3c44481e4b3169c71c169c7cd871c69a57ee236f15",
+  "conditions": {
+    "control/ordinary/different_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "control/ordinary/same_file": {
+      "events": [],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/different_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "expected_target_count": 1
+    },
+    "mixed/ordinary/same_file": {
+      "events": [
+        {
+          "evidence": "base/case",
+          "instance": 1,
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "expected_target_count": 1
+    }
+  },
+  "evidence": {
+    "base/case": [
+      {
+        "after": {
+          "end_utf8": 71,
+          "path": "Sources/replaceAccessors/Feature.swift",
+          "start_utf8": 65
+        },
+        "before": {
+          "end_utf8": 72,
+          "path": "Sources/replaceAccessors/Feature.swift",
+          "start_utf8": 65
+        }
+      },
+      {
+        "after": {
+          "end_utf8": 88,
+          "path": "Sources/replaceAccessors/Feature.swift",
+          "start_utf8": 80
+        },
+        "before": {
+          "end_utf8": 89,
+          "path": "Sources/replaceAccessors/Feature.swift",
+          "start_utf8": 81
+        }
+      }
+    ]
+  },
+  "review_note": "The corrected near miss changes the stored initializer and preserves the observer.",
+  "status": "draft",
+  "target": "replaceAccessors"
+}

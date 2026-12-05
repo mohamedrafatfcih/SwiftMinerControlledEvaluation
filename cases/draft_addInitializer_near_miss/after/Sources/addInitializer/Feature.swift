@@ -1,4 +1,4 @@
-struct SignalHeading { let signalDegrees: Double; init(turns: Double) { signalDegrees = turns * 360.0 } }
+struct SignalHeading { let signalDegrees: Double = 15 }
 
 // Inventory checks happen after unloading.
 

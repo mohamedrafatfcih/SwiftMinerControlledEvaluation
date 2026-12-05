@@ -1,0 +1,169 @@
+{
+  "case": "draft_changeSwitchCaseAttribute_multiple_instances",
+  "case_sha256": "cc0fcb9320ad476de88a631164ce4bcc0f361b43d32c37d410622eff05b5effe",
+  "conditions": {
+    "control/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "control/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "control/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 0
+    },
+    "isolated": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseAttribute"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseAttribute"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/different_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseAttribute"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseAttribute"
+        },
+        {
+          "evidence": "mixed/refactoring/different_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    },
+    "mixed/refactoring/same_file": {
+      "events": [
+        {
+          "evidence": "base/Receiving",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseAttribute"
+        },
+        {
+          "evidence": "base/Dispatch",
+          "instance": 1,
+          "origin": "base",
+          "type": "changeSwitchCaseAttribute"
+        },
+        {
+          "evidence": "mixed/refactoring/same_file",
+          "instance": 1,
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "expected_target_count": 2
+    }
+  },
+  "evidence": {
+    "base/Dispatch": [
+      {
+        "after": {
+          "end_utf8": 238,
+          "path": "Sources/changeSwitchCaseAttribute/Dispatch/Feature.swift",
+          "start_utf8": 230
+        }
+      }
+    ],
+    "base/Receiving": [
+      {
+        "after": {
+          "end_utf8": 165,
+          "path": "Sources/changeSwitchCaseAttribute/Receiving/Feature.swift",
+          "start_utf8": 157
+        }
+      }
+    ],
+    "control/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "control/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 334,
+          "path": "Sources/changeSwitchCaseAttribute/Dispatch/Feature.swift",
+          "start_utf8": 259
+        },
+        "before": {
+          "end_utf8": 323,
+          "path": "Sources/changeSwitchCaseAttribute/Dispatch/Feature.swift",
+          "start_utf8": 259
+        }
+      }
+    ],
+    "mixed/refactoring/different_file": [
+      {
+        "after": {
+          "end_utf8": 76,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        },
+        "before": {
+          "end_utf8": 65,
+          "path": "Context/refactoring.swift",
+          "start_utf8": 1
+        }
+      }
+    ],
+    "mixed/refactoring/same_file": [
+      {
+        "after": {
+          "end_utf8": 343,
+          "path": "Sources/changeSwitchCaseAttribute/Dispatch/Feature.swift",
+          "start_utf8": 268
+        },
+        "before": {
+          "end_utf8": 323,
+          "path": "Sources/changeSwitchCaseAttribute/Dispatch/Feature.swift",
+          "start_utf8": 259
+        }
+      }
+    ]
+  },
+  "status": "draft",
+  "target": "changeSwitchCaseAttribute"
+}
