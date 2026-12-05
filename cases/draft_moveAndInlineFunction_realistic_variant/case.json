@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/moveAndInlineFunction/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bc9aac47d1799560",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/moveAndInlineFunction/Features/Coast/CoastSettings.swift",
+      "Sources/moveAndInlineFunction/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/moveAndInlineFunction/Features/Coast/CoastSettings.swift",
+      "Sources/moveAndInlineFunction/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_moveAndInlineFunction_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "moveAndInlineFunction"
+}

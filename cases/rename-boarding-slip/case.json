@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Travel/Slip.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "rename-boarding-slip",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Travel/Slip.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Travel/Slip.swift"
+    ]
+  },
+  "id": "rename-boarding-slip",
+  "scenario": "clear_positive",
+  "target": "structRename"
+}

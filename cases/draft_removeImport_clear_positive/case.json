@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeImport/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-6768704b8de3395d",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeImport/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeImport/Feature.swift"
+    ]
+  },
+  "id": "draft_removeImport_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeImport"
+}

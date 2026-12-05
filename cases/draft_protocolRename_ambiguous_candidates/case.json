@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/protocolRename/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-80583f6c2c6d97c5",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/protocolRename/Comparison/Feature.swift",
+      "Sources/protocolRename/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/protocolRename/Comparison/Feature.swift",
+      "Sources/protocolRename/Feature.swift"
+    ]
+  },
+  "id": "draft_protocolRename_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "protocolRename"
+}

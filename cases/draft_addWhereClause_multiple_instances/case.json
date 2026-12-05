@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/addWhereClause/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-5f3aff444f79aad7",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/addWhereClause/Dispatch/Feature.swift",
+      "Sources/addWhereClause/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/addWhereClause/Dispatch/Feature.swift",
+      "Sources/addWhereClause/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_addWhereClause_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "addWhereClause"
+}

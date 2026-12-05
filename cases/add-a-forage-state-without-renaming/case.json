@@ -1,0 +1,40 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Field/Forage.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Field/Forage.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "add-a-forage-state-without-renaming",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Field/Forage.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Field/Forage.swift"
+    ]
+  },
+  "id": "add-a-forage-state-without-renaming",
+  "scenario": "near_miss",
+  "target": "renameEnumCase"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bd589501178f19fb",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+      "Sources/changeSwitchCaseWhereClause/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeSwitchCaseWhereClause/Dispatch/Feature.swift",
+      "Sources/changeSwitchCaseWhereClause/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_changeSwitchCaseWhereClause_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "changeSwitchCaseWhereClause"
+}

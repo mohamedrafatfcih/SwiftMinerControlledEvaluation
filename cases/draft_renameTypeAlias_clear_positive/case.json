@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/renameTypeAlias/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-e0659e5c8561b51a",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/renameTypeAlias/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/renameTypeAlias/Feature.swift"
+    ]
+  },
+  "id": "draft_renameTypeAlias_clear_positive",
+  "scenario": "clear_positive",
+  "target": "renameTypeAlias"
+}

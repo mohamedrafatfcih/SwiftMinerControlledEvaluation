@@ -1,0 +1,40 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceMemberAccess/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Sources/replaceMemberAccess/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-06da9daf959a3958",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/replaceMemberAccess/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/replaceMemberAccess/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceMemberAccess_negative_control",
+  "scenario": "negative_control",
+  "target": "replaceMemberAccess"
+}

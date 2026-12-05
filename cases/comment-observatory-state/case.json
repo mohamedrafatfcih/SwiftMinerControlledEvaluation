@@ -1,0 +1,40 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sky/Dome.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Sky/Dome.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "comment-observatory-state",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sky/Dome.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sky/Dome.swift"
+    ]
+  },
+  "id": "comment-observatory-state",
+  "scenario": "negative_control",
+  "target": "renameEnumCase"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-06d3ee3076f83b24",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+      "Sources/removeCatchesBlocks/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeCatchesBlocks/Dispatch/Feature.swift",
+      "Sources/removeCatchesBlocks/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeCatchesBlocks_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeCatchesBlocks"
+}

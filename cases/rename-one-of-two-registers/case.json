@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Shop/Registers.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "rename-one-of-two-registers",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Shop/Registers.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Shop/Registers.swift"
+    ]
+  },
+  "id": "rename-one-of-two-registers",
+  "scenario": "ambiguous_candidates",
+  "target": "structRename"
+}

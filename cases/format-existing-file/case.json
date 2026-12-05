@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "format-existing-file",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Stable/Index.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Stable/Index.swift"
+    ]
+  },
+  "id": "format-existing-file",
+  "scenario": "negative_control",
+  "target": "addFile"
+}

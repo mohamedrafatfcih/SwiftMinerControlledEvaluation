@@ -1,0 +1,40 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeGenericClause/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeGenericClause/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-ea2d2e2833a51084",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/changeGenericClause/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/changeGenericClause/Feature.swift"
+    ]
+  },
+  "id": "draft_changeGenericClause_negative_control",
+  "scenario": "negative_control",
+  "target": "changeGenericClause"
+}

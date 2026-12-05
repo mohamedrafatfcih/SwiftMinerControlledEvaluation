@@ -1,0 +1,24 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "delete-one-of-two-gauges",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Survey/SouthGauge.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Survey/NorthGauge.swift",
+      "Survey/SouthGauge.swift"
+    ]
+  },
+  "id": "delete-one-of-two-gauges",
+  "scenario": "ambiguous_candidates",
+  "target": "removeFile"
+}

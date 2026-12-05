@@ -1,0 +1,40 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeParameterIsVariadic/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeParameterIsVariadic/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-b01a857009165c78",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/changeParameterIsVariadic/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/changeParameterIsVariadic/Feature.swift"
+    ]
+  },
+  "id": "draft_changeParameterIsVariadic_negative_control",
+  "scenario": "negative_control",
+  "target": "changeParameterIsVariadic"
+}

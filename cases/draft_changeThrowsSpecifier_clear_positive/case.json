@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeThrowsSpecifier/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d0461935463dc20b",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeThrowsSpecifier/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeThrowsSpecifier/Feature.swift"
+    ]
+  },
+  "id": "draft_changeThrowsSpecifier_clear_positive",
+  "scenario": "clear_positive",
+  "target": "changeThrowsSpecifier"
+}

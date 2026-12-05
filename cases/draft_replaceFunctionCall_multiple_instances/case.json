@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/replaceFunctionCall/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-412e2dc82010d4e4",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/replaceFunctionCall/Dispatch/Feature.swift",
+      "Sources/replaceFunctionCall/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/replaceFunctionCall/Dispatch/Feature.swift",
+      "Sources/replaceFunctionCall/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceFunctionCall_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "replaceFunctionCall"
+}

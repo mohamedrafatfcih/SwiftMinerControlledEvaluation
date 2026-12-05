@@ -1,0 +1,34 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-966f2e610a513fbe",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+      "Sources/changeDirectory/Dispatch/Legacy/Origin.swift",
+      "Sources/changeDirectory/Receiving/Components/Registry.swift",
+      "Sources/changeDirectory/Receiving/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeDirectory/Dispatch/Components/Registry.swift",
+      "Sources/changeDirectory/Dispatch/Legacy/Origin.swift",
+      "Sources/changeDirectory/Receiving/Components/Registry.swift",
+      "Sources/changeDirectory/Receiving/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_changeDirectory_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "changeDirectory"
+}

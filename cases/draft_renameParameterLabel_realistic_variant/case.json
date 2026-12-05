@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/renameParameterLabel/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-2509406742f593dc",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/renameParameterLabel/Features/Coast/CoastSettings.swift",
+      "Sources/renameParameterLabel/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/renameParameterLabel/Features/Coast/CoastSettings.swift",
+      "Sources/renameParameterLabel/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_renameParameterLabel_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "renameParameterLabel"
+}

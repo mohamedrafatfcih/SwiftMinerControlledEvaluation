@@ -1,0 +1,23 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "move-receipt-file-across-directories",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sales/Printing/ReceiptLine.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "OldSales/ReceiptLine.swift"
+    ]
+  },
+  "id": "move-receipt-file-across-directories",
+  "scenario": "realistic_variant",
+  "target": "fileRename"
+}

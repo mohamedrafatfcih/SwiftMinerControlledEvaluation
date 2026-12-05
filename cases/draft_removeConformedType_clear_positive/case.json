@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeConformedType/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-249d501ad1870fc4",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeConformedType/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeConformedType/Feature.swift"
+    ]
+  },
+  "id": "draft_removeConformedType_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeConformedType"
+}

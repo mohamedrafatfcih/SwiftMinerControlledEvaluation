@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/infixRightOperand/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-f909ff7de43c5692",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/infixRightOperand/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/infixRightOperand/Feature.swift"
+    ]
+  },
+  "id": "draft_infixRightOperand_clear_positive",
+  "scenario": "clear_positive",
+  "target": "infixRightOperand"
+}

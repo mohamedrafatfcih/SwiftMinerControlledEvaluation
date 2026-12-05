@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/extractSubtype/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-c78da249f9c3e61d",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/extractSubtype/Comparison/Feature.swift",
+      "Sources/extractSubtype/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/extractSubtype/Comparison/Feature.swift",
+      "Sources/extractSubtype/Feature.swift"
+    ]
+  },
+  "id": "draft_extractSubtype_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "extractSubtype"
+}

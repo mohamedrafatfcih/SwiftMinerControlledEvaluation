@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/extractInitializer/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-279a2e94a282e37f",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/extractInitializer/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/extractInitializer/Feature.swift"
+    ]
+  },
+  "id": "draft_extractInitializer_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "extractInitializer"
+}

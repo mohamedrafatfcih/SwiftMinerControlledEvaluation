@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addElseIf/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-da21e0b2dac2c3dd",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addElseIf/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addElseIf/Feature.swift"
+    ]
+  },
+  "id": "draft_addElseIf_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addElseIf"
+}

@@ -1,0 +1,31 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "copy-file-at-a-new-path",
+  "files": {
+    "after": [
+      "Archive/Station.swift",
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Weather/Station.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Weather/Station.swift"
+    ]
+  },
+  "id": "copy-file-at-a-new-path",
+  "scenario": "near_miss",
+  "target": "fileRename"
+}

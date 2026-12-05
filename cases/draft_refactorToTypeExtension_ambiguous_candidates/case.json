@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/refactorToTypeExtension/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-ed88edccdbdac6c2",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/refactorToTypeExtension/Comparison/Feature.swift",
+      "Sources/refactorToTypeExtension/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/refactorToTypeExtension/Comparison/Feature.swift",
+      "Sources/refactorToTypeExtension/Feature.swift"
+    ]
+  },
+  "id": "draft_refactorToTypeExtension_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "refactorToTypeExtension"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeParameter/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-373fc46a89ac7fe7",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeParameter/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeParameter/Feature.swift"
+    ]
+  },
+  "id": "draft_removeParameter_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeParameter"
+}

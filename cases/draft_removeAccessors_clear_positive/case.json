@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeAccessors/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-898d55d3ac74319d",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeAccessors/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeAccessors/Feature.swift"
+    ]
+  },
+  "id": "draft_removeAccessors_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeAccessors"
+}

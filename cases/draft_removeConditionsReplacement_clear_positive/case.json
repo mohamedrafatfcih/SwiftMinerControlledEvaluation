@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeConditionsReplacement/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d2ebc8de27db9ba3",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeConditionsReplacement/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeConditionsReplacement/Feature.swift"
+    ]
+  },
+  "id": "draft_removeConditionsReplacement_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeConditionsReplacement"
+}

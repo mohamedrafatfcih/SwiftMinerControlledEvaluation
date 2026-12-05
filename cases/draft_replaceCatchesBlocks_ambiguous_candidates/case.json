@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceCatchesBlocks/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-10c323f7cd8aecc3",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceCatchesBlocks/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceCatchesBlocks/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceCatchesBlocks_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceCatchesBlocks"
+}

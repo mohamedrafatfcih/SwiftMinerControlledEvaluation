@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/makeParameterNameOptional/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-5153332fcc1b529b",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/makeParameterNameOptional/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/makeParameterNameOptional/Feature.swift"
+    ]
+  },
+  "id": "draft_makeParameterNameOptional_clear_positive",
+  "scenario": "clear_positive",
+  "target": "makeParameterNameOptional"
+}

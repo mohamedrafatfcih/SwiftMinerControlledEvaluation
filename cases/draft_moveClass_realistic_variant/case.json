@@ -1,0 +1,32 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/moveClass/Features/Coast/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d17cc9f95119a52d",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/moveClass/Features/Coast/CoastSettings.swift",
+      "Sources/moveClass/Features/Coast/Components/Registry.swift",
+      "Sources/moveClass/Features/Coast/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/moveClass/Features/Coast/CoastSettings.swift",
+      "Sources/moveClass/Features/Coast/Components/Registry.swift",
+      "Sources/moveClass/Features/Coast/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveClass_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "moveClass"
+}

@@ -1,0 +1,5 @@
+func primaryBook(_ seat: Int) { print(seat) }
+
+func alternateBook(_ seat: Int) { print(seat) }
+
+// Coordinates are measured at the inner rail.

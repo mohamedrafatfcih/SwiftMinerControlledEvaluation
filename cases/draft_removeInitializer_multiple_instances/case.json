@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeInitializer/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-13ab6288678db23b",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeInitializer/Dispatch/Feature.swift",
+      "Sources/removeInitializer/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeInitializer/Dispatch/Feature.swift",
+      "Sources/removeInitializer/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeInitializer_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeInitializer"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/replaceCatchesBlocks/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-10c323f7cd8aecc3",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/replaceCatchesBlocks/Features/Coast/CoastSettings.swift",
+      "Sources/replaceCatchesBlocks/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/replaceCatchesBlocks/Features/Coast/CoastSettings.swift",
+      "Sources/replaceCatchesBlocks/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceCatchesBlocks_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "replaceCatchesBlocks"
+}

@@ -1,0 +1,2 @@
+# Preserve the exact source bytes used by reviewed case hashes.
+*.swift -text

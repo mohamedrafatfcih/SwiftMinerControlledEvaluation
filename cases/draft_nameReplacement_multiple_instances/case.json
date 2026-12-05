@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/nameReplacement/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-18c5d244db4c1e8b",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/nameReplacement/Dispatch/Feature.swift",
+      "Sources/nameReplacement/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/nameReplacement/Dispatch/Feature.swift",
+      "Sources/nameReplacement/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_nameReplacement_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "nameReplacement"
+}

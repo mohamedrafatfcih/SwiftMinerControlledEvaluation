@@ -1,0 +1,23 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "rename-cabin-source-file",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Lodge/CabinPlacard.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Lodge/FrontDesk.swift"
+    ]
+  },
+  "id": "rename-cabin-source-file",
+  "scenario": "clear_positive",
+  "target": "fileRename"
+}

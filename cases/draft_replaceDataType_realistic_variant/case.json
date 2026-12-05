@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/replaceDataType/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-68cc67878771f5a6",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/replaceDataType/Features/Coast/CoastSettings.swift",
+      "Sources/replaceDataType/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/replaceDataType/Features/Coast/CoastSettings.swift",
+      "Sources/replaceDataType/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceDataType_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "replaceDataType"
+}

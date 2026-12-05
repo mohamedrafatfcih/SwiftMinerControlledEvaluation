@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeSwitchCase/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-4b35aeb7df939f03",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeSwitchCase/Dispatch/Feature.swift",
+      "Sources/removeSwitchCase/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeSwitchCase/Dispatch/Feature.swift",
+      "Sources/removeSwitchCase/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeSwitchCase_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeSwitchCase"
+}

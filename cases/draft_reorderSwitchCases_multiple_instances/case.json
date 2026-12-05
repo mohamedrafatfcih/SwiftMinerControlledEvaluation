@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/reorderSwitchCases/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-cc300045b79ef1d8",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/reorderSwitchCases/Dispatch/Feature.swift",
+      "Sources/reorderSwitchCases/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/reorderSwitchCases/Dispatch/Feature.swift",
+      "Sources/reorderSwitchCases/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_reorderSwitchCases_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "reorderSwitchCases"
+}

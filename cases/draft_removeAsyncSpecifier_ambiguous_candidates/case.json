@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeAsyncSpecifier/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-5bcfea11f4af5eb5",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeAsyncSpecifier/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeAsyncSpecifier/Feature.swift"
+    ]
+  },
+  "id": "draft_removeAsyncSpecifier_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "removeAsyncSpecifier"
+}

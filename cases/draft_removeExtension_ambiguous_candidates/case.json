@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeExtension/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-141fa998d153a8dd",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeExtension/Comparison/Feature.swift",
+      "Sources/removeExtension/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeExtension/Comparison/Feature.swift",
+      "Sources/removeExtension/Feature.swift"
+    ]
+  },
+  "id": "draft_removeExtension_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "removeExtension"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addEnum/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-e845a0f62a0bf8a2",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addEnum/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addEnum/Feature.swift"
+    ]
+  },
+  "id": "draft_addEnum_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addEnum"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-36241da89b5b8548",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+      "Sources/changeEnumCaseRawValue/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeEnumCaseRawValue/Dispatch/Feature.swift",
+      "Sources/changeEnumCaseRawValue/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_changeEnumCaseRawValue_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "changeEnumCaseRawValue"
+}

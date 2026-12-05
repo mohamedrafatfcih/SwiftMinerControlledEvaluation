@@ -1,0 +1,4 @@
+protocol HarborAnnounceable {}
+struct HarborMessenger: HarborAnnounceable { func harborSay() { print("arriving") } }
+
+// Coordinates are measured at the inner rail.

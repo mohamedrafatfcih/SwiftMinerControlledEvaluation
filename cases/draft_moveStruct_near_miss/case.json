@@ -1,0 +1,42 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveStruct/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Sources/moveStruct/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-999acc604b9a91fe",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/moveStruct/Components/Registry.swift",
+      "Sources/moveStruct/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/moveStruct/Components/Registry.swift",
+      "Sources/moveStruct/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveStruct_near_miss",
+  "scenario": "near_miss",
+  "target": "moveStruct"
+}

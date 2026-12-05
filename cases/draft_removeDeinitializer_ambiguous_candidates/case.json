@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeDeinitializer/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-17dec410d5293710",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeDeinitializer/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeDeinitializer/Feature.swift"
+    ]
+  },
+  "id": "draft_removeDeinitializer_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "removeDeinitializer"
+}

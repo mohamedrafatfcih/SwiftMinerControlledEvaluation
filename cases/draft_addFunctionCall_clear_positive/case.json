@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addFunctionCall/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-7d79dabc95fda52c",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addFunctionCall/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addFunctionCall/Feature.swift"
+    ]
+  },
+  "id": "draft_addFunctionCall_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addFunctionCall"
+}

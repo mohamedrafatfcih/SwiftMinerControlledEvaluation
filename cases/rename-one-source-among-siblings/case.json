@@ -1,0 +1,25 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "rename-one-source-among-siblings",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Survey/NorthGauge.swift",
+      "Survey/SouthGauge.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Survey/SouthGauge.swift",
+      "Survey/UpperGauge.swift"
+    ]
+  },
+  "id": "rename-one-source-among-siblings",
+  "scenario": "ambiguous_candidates",
+  "target": "fileRename"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addInitializerClause/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-1bdddca7aa9653f5",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addInitializerClause/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addInitializerClause/Feature.swift"
+    ]
+  },
+  "id": "draft_addInitializerClause_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addInitializerClause"
+}

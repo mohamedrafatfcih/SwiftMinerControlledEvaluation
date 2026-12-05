@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/extractSupertype/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-4e1e2ec03079efb2",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/extractSupertype/Dispatch/Feature.swift",
+      "Sources/extractSupertype/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/extractSupertype/Dispatch/Feature.swift",
+      "Sources/extractSupertype/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_extractSupertype_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "extractSupertype"
+}

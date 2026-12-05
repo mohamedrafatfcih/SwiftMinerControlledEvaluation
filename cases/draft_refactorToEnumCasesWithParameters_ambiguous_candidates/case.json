@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-566f918a7ade14c3",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/refactorToEnumCasesWithParameters/Comparison/Feature.swift",
+      "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/refactorToEnumCasesWithParameters/Comparison/Feature.swift",
+      "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+    ]
+  },
+  "id": "draft_refactorToEnumCasesWithParameters_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "refactorToEnumCasesWithParameters"
+}

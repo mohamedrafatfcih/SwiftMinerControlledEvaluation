@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/pushDownVariable/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-ec85fbbb3992b4c4",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/pushDownVariable/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/pushDownVariable/Feature.swift"
+    ]
+  },
+  "id": "draft_pushDownVariable_clear_positive",
+  "scenario": "clear_positive",
+  "target": "pushDownVariable"
+}

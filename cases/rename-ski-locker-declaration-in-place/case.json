@@ -1,0 +1,26 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Alpine/Locker.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Alpine/Locker.swift",
+      "placement": "same_file"
+    }
+  ],
+  "family": "ski-locker-in-place",
+  "files": {
+    "after": [
+      "Alpine/Locker.swift"
+    ],
+    "before": [
+      "Alpine/Locker.swift"
+    ]
+  },
+  "id": "rename-ski-locker-declaration-in-place",
+  "scenario": "near_miss",
+  "target": "fileRename"
+}

@@ -1,0 +1,31 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeAsyncSpecifier/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bf7ccb75863bf62f",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeAsyncSpecifier/Dispatch/Feature.swift",
+      "Sources/changeAsyncSpecifier/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeAsyncSpecifier/Dispatch/Feature.swift",
+      "Sources/changeAsyncSpecifier/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_changeAsyncSpecifier_multiple_instances",
+  "scenario": "multiple_instances",
+  "syntax_note": "SwiftMiner's parser accepts reasync. The installed compiler rejects this spelling.",
+  "target": "changeAsyncSpecifier"
+}

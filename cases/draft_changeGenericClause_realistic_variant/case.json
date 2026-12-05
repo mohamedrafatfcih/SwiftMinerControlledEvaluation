@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeGenericClause/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-ea2d2e2833a51084",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeGenericClause/Features/Coast/CoastSettings.swift",
+      "Sources/changeGenericClause/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeGenericClause/Features/Coast/CoastSettings.swift",
+      "Sources/changeGenericClause/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_changeGenericClause_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "changeGenericClause"
+}

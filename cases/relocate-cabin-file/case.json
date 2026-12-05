@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "relocate-cabin-file",
+  "files": {
+    "after": [
+      "Camp/CabinPlacard.swift",
+      "Context/ordinary.swift",
+      "Context/refactoring.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Lodge/Placard.swift"
+    ]
+  },
+  "id": "relocate-cabin-file",
+  "scenario": "near_miss",
+  "target": "removeFile"
+}

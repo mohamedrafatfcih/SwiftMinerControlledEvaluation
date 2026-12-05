@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/safeUnwrapOptional/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-1b432cce27056160",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/safeUnwrapOptional/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/safeUnwrapOptional/Feature.swift"
+    ]
+  },
+  "id": "draft_safeUnwrapOptional_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "safeUnwrapOptional"
+}

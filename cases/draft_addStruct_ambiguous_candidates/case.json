@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addStruct/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-a8237768e81293e2",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addStruct/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addStruct/Feature.swift"
+    ]
+  },
+  "id": "draft_addStruct_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "addStruct"
+}

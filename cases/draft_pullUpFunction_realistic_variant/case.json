@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/pullUpFunction/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-f9774d82f3ed8101",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/pullUpFunction/Features/Coast/CoastSettings.swift",
+      "Sources/pullUpFunction/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/pullUpFunction/Features/Coast/CoastSettings.swift",
+      "Sources/pullUpFunction/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_pullUpFunction_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "pullUpFunction"
+}

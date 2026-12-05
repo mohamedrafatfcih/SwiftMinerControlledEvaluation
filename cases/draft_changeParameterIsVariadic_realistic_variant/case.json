@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeParameterIsVariadic/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-b01a857009165c78",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeParameterIsVariadic/Features/Coast/CoastSettings.swift",
+      "Sources/changeParameterIsVariadic/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeParameterIsVariadic/Features/Coast/CoastSettings.swift",
+      "Sources/changeParameterIsVariadic/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_changeParameterIsVariadic_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "changeParameterIsVariadic"
+}

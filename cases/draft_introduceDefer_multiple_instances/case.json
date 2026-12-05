@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/introduceDefer/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-1d0435017241328f",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/introduceDefer/Dispatch/Feature.swift",
+      "Sources/introduceDefer/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/introduceDefer/Dispatch/Feature.swift",
+      "Sources/introduceDefer/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_introduceDefer_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "introduceDefer"
+}

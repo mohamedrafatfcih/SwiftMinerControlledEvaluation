@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/addGenericClause/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-23ba6542c0640f27",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/addGenericClause/Dispatch/Feature.swift",
+      "Sources/addGenericClause/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/addGenericClause/Dispatch/Feature.swift",
+      "Sources/addGenericClause/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_addGenericClause_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "addGenericClause"
+}

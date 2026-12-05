@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/inlineFunction/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-cd5509693987cde0",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/inlineFunction/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/inlineFunction/Feature.swift"
+    ]
+  },
+  "id": "draft_inlineFunction_clear_positive",
+  "scenario": "clear_positive",
+  "target": "inlineFunction"
+}

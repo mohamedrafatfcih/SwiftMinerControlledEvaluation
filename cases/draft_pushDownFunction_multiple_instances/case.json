@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/pushDownFunction/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-f9774d82f3ed8101",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/pushDownFunction/Dispatch/Feature.swift",
+      "Sources/pushDownFunction/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/pushDownFunction/Dispatch/Feature.swift",
+      "Sources/pushDownFunction/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_pushDownFunction_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "pushDownFunction"
+}

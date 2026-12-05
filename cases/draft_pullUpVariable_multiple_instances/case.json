@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/pullUpVariable/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-ec85fbbb3992b4c4",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/pullUpVariable/Dispatch/Feature.swift",
+      "Sources/pullUpVariable/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/pullUpVariable/Dispatch/Feature.swift",
+      "Sources/pullUpVariable/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_pullUpVariable_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "pullUpVariable"
+}

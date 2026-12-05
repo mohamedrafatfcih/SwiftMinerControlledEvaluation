@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/infixLeftOperand/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-4b553c8fd93c2cf1",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/infixLeftOperand/Features/Coast/CoastSettings.swift",
+      "Sources/infixLeftOperand/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/infixLeftOperand/Features/Coast/CoastSettings.swift",
+      "Sources/infixLeftOperand/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_infixLeftOperand_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "infixLeftOperand"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addCatchesBlocks/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-06d3ee3076f83b24",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addCatchesBlocks/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addCatchesBlocks/Feature.swift"
+    ]
+  },
+  "id": "draft_addCatchesBlocks_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addCatchesBlocks"
+}

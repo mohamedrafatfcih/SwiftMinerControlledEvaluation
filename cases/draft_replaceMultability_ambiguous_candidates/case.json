@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceMultability/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-b89faf3aa6210264",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceMultability/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceMultability/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceMultability_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceMultability"
+}

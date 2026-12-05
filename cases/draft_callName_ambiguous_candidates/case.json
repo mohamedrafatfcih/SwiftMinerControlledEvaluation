@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/callName/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-301c40e8ceacdcd0",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/callName/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/callName/Feature.swift"
+    ]
+  },
+  "id": "draft_callName_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "callName"
+}

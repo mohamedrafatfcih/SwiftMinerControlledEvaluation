@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addSubscript/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-c12021342fcafb63",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addSubscript/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addSubscript/Feature.swift"
+    ]
+  },
+  "id": "draft_addSubscript_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addSubscript"
+}

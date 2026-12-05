@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeReturnType/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-be3c4bd616de0eab",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeReturnType/Dispatch/Feature.swift",
+      "Sources/removeReturnType/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeReturnType/Dispatch/Feature.swift",
+      "Sources/removeReturnType/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeReturnType_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeReturnType"
+}

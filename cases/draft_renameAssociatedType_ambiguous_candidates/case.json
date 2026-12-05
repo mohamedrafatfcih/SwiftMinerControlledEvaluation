@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/renameAssociatedType/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-817da562d60e671f",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/renameAssociatedType/Comparison/Feature.swift",
+      "Sources/renameAssociatedType/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/renameAssociatedType/Comparison/Feature.swift",
+      "Sources/renameAssociatedType/Feature.swift"
+    ]
+  },
+  "id": "draft_renameAssociatedType_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "renameAssociatedType"
+}

@@ -1,0 +1,29 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeAsyncSpecifier/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bf7ccb75863bf62f",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeAsyncSpecifier/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeAsyncSpecifier/Feature.swift"
+    ]
+  },
+  "id": "draft_changeAsyncSpecifier_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "syntax_note": "SwiftMiner's parser accepts reasync. The installed compiler rejects this spelling.",
+  "target": "changeAsyncSpecifier"
+}

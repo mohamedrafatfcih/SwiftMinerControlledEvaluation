@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addGetterAccessor/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-215e140ad662b58f",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addGetterAccessor/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addGetterAccessor/Feature.swift"
+    ]
+  },
+  "id": "draft_addGetterAccessor_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "addGetterAccessor"
+}

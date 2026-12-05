@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeParameter/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-373fc46a89ac7fe7",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeParameter/Dispatch/Feature.swift",
+      "Sources/removeParameter/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeParameter/Dispatch/Feature.swift",
+      "Sources/removeParameter/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeParameter_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeParameter"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/moveVariable/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-e8479a668cbd7484",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/moveVariable/Dispatch/Feature.swift",
+      "Sources/moveVariable/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/moveVariable/Dispatch/Feature.swift",
+      "Sources/moveVariable/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_moveVariable_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "moveVariable"
+}

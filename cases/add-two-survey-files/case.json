@@ -1,0 +1,23 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "add-two-survey-files",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Survey/NorthGauge.swift",
+      "Survey/SouthGauge.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift"
+    ]
+  },
+  "id": "add-two-survey-files",
+  "scenario": "multiple_instances",
+  "target": "addFile"
+}

@@ -1,0 +1,5 @@
+func signalLimit(_ value: Int) -> Int { if value < 0 { return 0 } else if value > 9 { return 1 }; return 2 }
+
+// Coordinates are measured at the inner rail.
+
+private enum LocalContextDeskStatus { case awaiting, processed }

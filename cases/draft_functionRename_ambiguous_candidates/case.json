@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/functionRename/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-7318d41650b606ff",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/functionRename/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/functionRename/Feature.swift"
+    ]
+  },
+  "id": "draft_functionRename_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "functionRename"
+}

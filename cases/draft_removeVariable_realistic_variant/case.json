@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeVariable/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-fc01d4774e7bc904",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeVariable/Features/Coast/CoastSettings.swift",
+      "Sources/removeVariable/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeVariable/Features/Coast/CoastSettings.swift",
+      "Sources/removeVariable/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_removeVariable_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "removeVariable"
+}

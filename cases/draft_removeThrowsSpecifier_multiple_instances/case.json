@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeThrowsSpecifier/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-eb04d4727a517118",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeThrowsSpecifier/Dispatch/Feature.swift",
+      "Sources/removeThrowsSpecifier/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeThrowsSpecifier/Dispatch/Feature.swift",
+      "Sources/removeThrowsSpecifier/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeThrowsSpecifier_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeThrowsSpecifier"
+}

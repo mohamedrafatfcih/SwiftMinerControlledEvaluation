@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveEnum/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-0168734d07cc2bdf",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/moveEnum/Components/Registry.swift",
+      "Sources/moveEnum/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/moveEnum/Components/Registry.swift",
+      "Sources/moveEnum/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveEnum_clear_positive",
+  "scenario": "clear_positive",
+  "target": "moveEnum"
+}

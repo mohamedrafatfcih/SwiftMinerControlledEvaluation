@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/addElseIf/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-da21e0b2dac2c3dd",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/addElseIf/Dispatch/Feature.swift",
+      "Sources/addElseIf/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/addElseIf/Dispatch/Feature.swift",
+      "Sources/addElseIf/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_addElseIf_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "addElseIf"
+}

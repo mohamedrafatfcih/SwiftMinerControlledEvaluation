@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/renameParameterLabel/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-2509406742f593dc",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/renameParameterLabel/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/renameParameterLabel/Feature.swift"
+    ]
+  },
+  "id": "draft_renameParameterLabel_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "renameParameterLabel"
+}

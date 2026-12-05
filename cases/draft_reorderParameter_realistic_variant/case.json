@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/reorderParameter/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-9d511db928233926",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/reorderParameter/Features/Coast/CoastSettings.swift",
+      "Sources/reorderParameter/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/reorderParameter/Features/Coast/CoastSettings.swift",
+      "Sources/reorderParameter/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_reorderParameter_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "reorderParameter"
+}

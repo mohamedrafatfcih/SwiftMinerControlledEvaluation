@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeEnumCase/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-6c9090fce81605ab",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeEnumCase/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeEnumCase/Feature.swift"
+    ]
+  },
+  "id": "draft_removeEnumCase_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeEnumCase"
+}

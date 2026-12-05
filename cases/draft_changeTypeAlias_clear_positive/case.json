@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeTypeAlias/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d058d27b593792e8",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeTypeAlias/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeTypeAlias/Feature.swift"
+    ]
+  },
+  "id": "draft_changeTypeAlias_clear_positive",
+  "scenario": "clear_positive",
+  "target": "changeTypeAlias"
+}

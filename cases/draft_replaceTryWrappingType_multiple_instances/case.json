@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/replaceTryWrappingType/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bf33eb9d7ea09e3e",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/replaceTryWrappingType/Dispatch/Feature.swift",
+      "Sources/replaceTryWrappingType/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/replaceTryWrappingType/Dispatch/Feature.swift",
+      "Sources/replaceTryWrappingType/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceTryWrappingType_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "replaceTryWrappingType"
+}

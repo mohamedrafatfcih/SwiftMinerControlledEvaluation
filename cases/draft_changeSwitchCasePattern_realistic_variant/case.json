@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeSwitchCasePattern/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-b99c4903b42ff1af",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeSwitchCasePattern/Features/Coast/CoastSettings.swift",
+      "Sources/changeSwitchCasePattern/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeSwitchCasePattern/Features/Coast/CoastSettings.swift",
+      "Sources/changeSwitchCasePattern/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_changeSwitchCasePattern_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "changeSwitchCasePattern"
+}

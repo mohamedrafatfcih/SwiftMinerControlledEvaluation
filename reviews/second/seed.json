@@ -1,0 +1,1739 @@
+[
+  {
+    "case": "new-anemometer-file",
+    "case_sha256": "87063fd5fe2a1fed51ec0dce4ac8c96c2dc2cf0040a9ea76c863a26d9e6521c6",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Weather/ZephyrReading.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Weather/ZephyrReading.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "add-receipt-formatter-file",
+    "case_sha256": "d4acdc5b7ac2b014e5418baffaac26f36bdb06ff648c1b1e414320a5ddb243ba",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Sales/ReceiptLine.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Sales/ReceiptLine.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "add-neighboring-grade-file",
+    "case_sha256": "b016fbdfe095a19ea2ad84c044306b31bdb389d5e1340d8729fca14735027f56",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Garden/SoilGrade.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Garden/SoilGrade.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "add-two-survey-files",
+    "case_sha256": "29b63d33c14e94b302bba19ee34ca3eb967463802a4601d6f2aecea338e8dd68",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Survey/NorthGauge.swift"
+          }
+        },
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Survey/SouthGauge.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Survey/NorthGauge.swift"
+          }
+        },
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Survey/SouthGauge.swift"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "edit-stay-in-existing-file",
+    "case_sha256": "e1d5f5f0f63f41b589101d2f83bfe58068d4727bf0b65bbd66152b56390e38c6",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "CabinPlacard",
+            "/oldContent/locationInfo/filePath": "Lodge/Placard.swift",
+            "/currentContent/name": "RoomPlacard",
+            "/currentContent/locationInfo/filePath": "Lodge/Placard.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "CabinPlacard",
+            "/oldContent/locationInfo/filePath": "Lodge/Placard.swift",
+            "/currentContent/name": "RoomPlacard",
+            "/currentContent/locationInfo/filePath": "Lodge/Placard.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "CabinPlacard",
+            "/oldContent/locationInfo/filePath": "Lodge/Placard.swift",
+            "/currentContent/name": "RoomPlacard",
+            "/currentContent/locationInfo/filePath": "Lodge/Placard.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "format-existing-file",
+    "case_sha256": "e905873a344bb2abbdfff870d712aa790e63c8ef32bc567f1ddadf5f092f1e39",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-cabin-source-file",
+    "case_sha256": "458312dece3af12802fdbe3cc2bb17641c211c192c548c7b04e8007140a020cb",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Lodge/FrontDesk.swift",
+            "/current_file": "Lodge/CabinPlacard.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Lodge/FrontDesk.swift",
+            "/current_file": "Lodge/CabinPlacard.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "move-receipt-file-across-directories",
+    "case_sha256": "3d1121d64ed0b56b88b930a3dadf1aa0d5cccb865e1f653e821c187a1383c663",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "OldSales/ReceiptLine.swift",
+            "/current_file": "Sales/Printing/ReceiptLine.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "OldSales/ReceiptLine.swift",
+            "/current_file": "Sales/Printing/ReceiptLine.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-one-source-among-siblings",
+    "case_sha256": "1a80886d5c039a8008e7cf7f18c7f3b137efb95bf00970004fcf3028ef8356d1",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Survey/UpperGauge.swift",
+            "/current_file": "Survey/NorthGauge.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Survey/UpperGauge.swift",
+            "/current_file": "Survey/NorthGauge.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "rename-two-source-files",
+    "case_sha256": "f2b4f83a8ed15c84d3725d5930561f3aeb7a9a490c3eb2f732135fa36af8cef2",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Garden/Stale.swift",
+            "/current_file": "Garden/SeedGrade.swift"
+          }
+        },
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "North.swift",
+            "/current_file": "Survey/Gauges.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Garden/Stale.swift",
+            "/current_file": "Garden/SeedGrade.swift"
+          }
+        },
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "North.swift",
+            "/current_file": "Survey/Gauges.swift"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "copy-file-at-a-new-path",
+    "case_sha256": "56b90799759e8be60668b7caf4ef2f38ebab91267937a55fce3c3ab514e991fd",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Archive/Station.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Archive/Station.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Archive/Station.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "unchanged-file-path-and-contents",
+    "case_sha256": "11d5c916869007c1fe335aadc7285f1193ef2a3e600d28fd01cf09c2799658ae",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "delete-outdated-cabin-file",
+    "case_sha256": "6ffbd73b54704c52ef2804f2390cafd0559ca24e2dd1dfbcde16463fdf8f7b8e",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Lodge/Placard.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Lodge/Placard.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "retire-seed-classifier-file",
+    "case_sha256": "92cd058a13feb0fcf656750ee2a7a064c6e50232b87929605bfe0051128d04d5",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Garden/SeedGrade.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Garden/SeedGrade.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "delete-one-of-two-gauges",
+    "case_sha256": "36610a7f39867657e1b90172bb1d157adff11e9a3a5c4afb0e7ede8f0c8a8b8b",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Survey/NorthGauge.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Survey/NorthGauge.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "delete-two-unrelated-files",
+    "case_sha256": "ef825c93e70a38694d4d916d980edd06281b9c5af4462d1c5e4fe4696685f2a6",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Sales/ReceiptLine.swift"
+          }
+        },
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Weather/ZephyrReading.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Sales/ReceiptLine.swift"
+          }
+        },
+        {
+          "type": "removeFile",
+          "origin": "base",
+          "evidence": {
+            "/path": "Weather/ZephyrReading.swift"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "relocate-cabin-file",
+    "case_sha256": "e76b07fd7333b68bb18f564e3e910b96cd5fe9328005269d9dcfb9d82781abac",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Lodge/Placard.swift",
+            "/current_file": "Camp/CabinPlacard.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Lodge/Placard.swift",
+            "/current_file": "Camp/CabinPlacard.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "fileRename",
+          "origin": "base",
+          "evidence": {
+            "/old_file": "Lodge/Placard.swift",
+            "/current_file": "Camp/CabinPlacard.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "comment-receipt-file",
+    "case_sha256": "d828ec0b1388bd66e3866f776dc96eddd564bcd1f9c015e24a5e6c9016176f4e",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-a-ferry-state",
+    "case_sha256": "63e1aaa1b135e1941757193c9ce451e32c0e06b4452d84c733af9ac0bf858c81",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "docking",
+            "/old_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/current_case/name": "approaching",
+            "/current_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/enum/name": "FerryState"
+          }
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "docking",
+            "/old_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/current_case/name": "approaching",
+            "/current_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/enum/name": "FerryState"
+          }
+        }
+      ],
+      "control/ordinary/same_file": [],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "docking",
+            "/old_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/current_case/name": "approaching",
+            "/current_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/enum/name": "FerryState"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "rename-associated-compass-reading",
+    "case_sha256": "43efa5147c5612a64795b8798b2e95c073ca79d0972500fc435fef071a3f158a",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "bearing",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "heading",
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/enum/name": "Position"
+          }
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "bearing",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "heading",
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/enum/name": "Position"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "bearing",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "heading",
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/enum/name": "Position"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-case-with-same-named-neighbor",
+    "case_sha256": "19a84ffb22d75aed975e575698db06edc5997e8d7f7dd8b4b509aa02beaa0dbd",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "sealed",
+            "/old_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/current_case/name": "capped",
+            "/current_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/enum/name": "Tube"
+          }
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "sealed",
+            "/old_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/current_case/name": "capped",
+            "/current_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/enum/name": "Tube"
+          }
+        }
+      ],
+      "control/ordinary/same_file": [],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "sealed",
+            "/old_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/current_case/name": "capped",
+            "/current_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/enum/name": "Tube"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "rename-cases-in-separate-enums",
+    "case_sha256": "1722dc6d84d794e9c44482837d2dd2981f114dfd1b7ccd24b5d16d9fb00aeef9",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "open",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "flowing",
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/enum/name": "Intake"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "tripped",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "active",
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/enum/name": "Overflow"
+          }
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "open",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "flowing",
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/enum/name": "Intake"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "tripped",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "active",
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/enum/name": "Overflow"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Water/Meters.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Water/Meters.swift"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Water/Meters.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Water/Meters.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "open",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "flowing",
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/enum/name": "Intake"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/old_case/name": "tripped",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "active",
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/enum/name": "Overflow"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "add-a-forage-state-without-renaming",
+    "case_sha256": "85cbe96b3ae3cedd560dd572f5b9146f4c64632dac242761b48dd9fba4697965",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/added_case/name": "harvested",
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "Forage"
+          }
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "type": "addEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/added_case/name": "harvested",
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "Forage"
+          }
+        }
+      ],
+      "control/ordinary/same_file": [],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "addEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/added_case/name": "harvested",
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "Forage"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Field/Forage.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Field/Forage.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "addEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/added_case/name": "harvested",
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "Forage"
+          }
+        }
+      ],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addEnumCase",
+          "origin": "base",
+          "evidence": {
+            "/added_case/name": "harvested",
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/enum/name": "Forage"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "comment-observatory-state",
+    "case_sha256": "33bba2b3de838c0561fd6a5b34d7db040070ab9084d110c8c8fb1a5a6e7436f0",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [],
+      "mixed/ordinary/same_file": [],
+      "control/ordinary/same_file": [],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Sky/Dome.swift"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Sky/Dome.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-boarding-slip",
+    "case_sha256": "c9eb7bd9d5b0e9f33f2f202c85bd2b2a6e9d4365ade4831907a2604b66697069",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "BoardingSlip",
+            "/oldContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/currentContent/name": "PlatformTicket",
+            "/currentContent/locationInfo/filePath": "Travel/Slip.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "BoardingSlip",
+            "/oldContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/currentContent/name": "PlatformTicket",
+            "/currentContent/locationInfo/filePath": "Travel/Slip.swift"
+          }
+        }
+      ],
+      "control/ordinary/same_file": [],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "BoardingSlip",
+            "/oldContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/currentContent/name": "PlatformTicket",
+            "/currentContent/locationInfo/filePath": "Travel/Slip.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "rename-nested-wharf-manifest",
+    "case_sha256": "0cf451413c8e22857c36e6c28a97e9b8b87fa7941f27f71ae77e9f9e768d0fda",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "WharfList",
+            "/oldContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/currentContent/name": "WharfManifest",
+            "/currentContent/locationInfo/filePath": "Port/Shipment.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "WharfList",
+            "/oldContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/currentContent/name": "WharfManifest",
+            "/currentContent/locationInfo/filePath": "Port/Shipment.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "WharfList",
+            "/oldContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/currentContent/name": "WharfManifest",
+            "/currentContent/locationInfo/filePath": "Port/Shipment.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-one-of-two-registers",
+    "case_sha256": "a083f934d75bb9809fe5005642754284f58c480be946ad80d3c58bdbd2909e96",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "FrontTill",
+            "/oldContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/currentContent/name": "EntryTill",
+            "/currentContent/locationInfo/filePath": "Shop/Registers.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "FrontTill",
+            "/oldContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/currentContent/name": "EntryTill",
+            "/currentContent/locationInfo/filePath": "Shop/Registers.swift"
+          }
+        }
+      ],
+      "control/ordinary/same_file": [],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "FrontTill",
+            "/oldContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/currentContent/name": "EntryTill",
+            "/currentContent/locationInfo/filePath": "Shop/Registers.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": []
+    }
+  },
+  {
+    "case": "rename-different-tokens",
+    "case_sha256": "d14c68e97c1cacc017d7d8f96f06a18cf1297a2fbed6c77e03b5945fba5ff329",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "TabMarker",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "IndentToken",
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        },
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "RowMarker",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "LineToken",
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "TabMarker",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "IndentToken",
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        },
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "RowMarker",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "LineToken",
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "TabMarker",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "IndentToken",
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        },
+        {
+          "type": "structRename",
+          "origin": "base",
+          "evidence": {
+            "/oldContent/name": "RowMarker",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "LineToken",
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift"
+          }
+        },
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "replaceArguments",
+          "origin": "context",
+          "evidence": {
+            "/oldContent/0/value": "\"staging\"",
+            "/currentContent/0/value": "\"loading\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "add-a-struct-next-to-original",
+    "case_sha256": "96fb2691de8fc5d13a079f1fb8a09f98417436cfa33146933e9a2d213e1c8630",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [
+        {
+          "type": "addStruct",
+          "origin": "base",
+          "evidence": {
+            "/currentContent/name": "RouteLimit",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "type": "addStruct",
+          "origin": "base",
+          "evidence": {
+            "/currentContent/name": "RouteLimit",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        }
+      ],
+      "control/ordinary/same_file": [],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "addStruct",
+          "origin": "base",
+          "evidence": {
+            "/currentContent/name": "RouteLimit",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "type": "addStruct",
+          "origin": "base",
+          "evidence": {
+            "/currentContent/name": "RouteLimit",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        }
+      ],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addStruct",
+          "origin": "base",
+          "evidence": {
+            "/currentContent/name": "RouteLimit",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        },
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "renameEnumCase",
+          "origin": "context",
+          "evidence": {
+            "/old_case/name": "alley",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "BenchAccessRoute"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "comment-map-bounds",
+    "case_sha256": "d29ab9a11e55cf87f1177adb129fdacc317d1cae019ce2185dd45107445a44b8",
+    "reviewer": "independent-ai-reviewer",
+    "conditions": {
+      "isolated": [],
+      "mixed/ordinary/same_file": [],
+      "control/ordinary/same_file": [],
+      "mixed/refactoring/same_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift"
+          }
+        }
+      ],
+      "mixed/ordinary/different_file": [],
+      "control/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ],
+      "control/refactoring/different_file": [
+        {
+          "type": "addImport",
+          "origin": "context",
+          "evidence": {
+            "/currentContent/name": "Dispatch",
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift"
+          }
+        }
+      ]
+    }
+  }
+]

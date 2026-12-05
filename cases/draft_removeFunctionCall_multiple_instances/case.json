@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-7a2732f14ca87573",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeFunctionCall/Dispatch/Feature.swift",
+      "Sources/removeFunctionCall/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeFunctionCall/Dispatch/Feature.swift",
+      "Sources/removeFunctionCall/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeFunctionCall_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeFunctionCall"
+}

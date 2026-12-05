@@ -1,0 +1,32 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-0168734d07cc2bdf",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/moveEnum/Features/Coast/CoastSettings.swift",
+      "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+      "Sources/moveEnum/Features/Coast/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/moveEnum/Features/Coast/CoastSettings.swift",
+      "Sources/moveEnum/Features/Coast/Components/Registry.swift",
+      "Sources/moveEnum/Features/Coast/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveEnum_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "moveEnum"
+}

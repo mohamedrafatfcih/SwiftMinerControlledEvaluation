@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/removeGenericClause/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-31a669c3c4b848d6",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/removeGenericClause/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/removeGenericClause/Feature.swift"
+    ]
+  },
+  "id": "draft_removeGenericClause_clear_positive",
+  "scenario": "clear_positive",
+  "target": "removeGenericClause"
+}

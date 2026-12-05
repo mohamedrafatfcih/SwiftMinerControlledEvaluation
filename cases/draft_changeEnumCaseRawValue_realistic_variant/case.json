@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeEnumCaseRawValue/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-36241da89b5b8548",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeEnumCaseRawValue/Features/Coast/CoastSettings.swift",
+      "Sources/changeEnumCaseRawValue/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeEnumCaseRawValue/Features/Coast/CoastSettings.swift",
+      "Sources/changeEnumCaseRawValue/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_changeEnumCaseRawValue_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "changeEnumCaseRawValue"
+}

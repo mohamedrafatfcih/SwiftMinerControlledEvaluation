@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveAndInlineFunction/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bc9aac47d1799560",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/moveAndInlineFunction/Comparison/Feature.swift",
+      "Sources/moveAndInlineFunction/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/moveAndInlineFunction/Comparison/Feature.swift",
+      "Sources/moveAndInlineFunction/Feature.swift"
+    ]
+  },
+  "id": "draft_moveAndInlineFunction_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "moveAndInlineFunction"
+}

@@ -1,0 +1,24 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "retire-seed-classifier-file",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Garden/Bed.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Garden/Bed.swift",
+      "Garden/SeedGrade.swift"
+    ]
+  },
+  "id": "retire-seed-classifier-file",
+  "scenario": "realistic_variant",
+  "target": "removeFile"
+}

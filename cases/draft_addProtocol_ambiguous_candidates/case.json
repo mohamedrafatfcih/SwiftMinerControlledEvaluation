@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addProtocol/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-2ba54eee879fc995",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addProtocol/Comparison/Feature.swift",
+      "Sources/addProtocol/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addProtocol/Comparison/Feature.swift",
+      "Sources/addProtocol/Feature.swift"
+    ]
+  },
+  "id": "draft_addProtocol_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "addProtocol"
+}

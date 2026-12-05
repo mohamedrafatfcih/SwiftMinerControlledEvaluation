@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceElseIfConditions/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-f1e1652a0e69639d",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceElseIfConditions/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceElseIfConditions/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceElseIfConditions_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceElseIfConditions"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/throwExpr/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-9d9e8aef94f25aa4",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/throwExpr/Dispatch/Feature.swift",
+      "Sources/throwExpr/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/throwExpr/Dispatch/Feature.swift",
+      "Sources/throwExpr/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_throwExpr_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "throwExpr"
+}

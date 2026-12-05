@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/refactorToEnumExtension/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-a6a0e2e04fd1a1fe",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/refactorToEnumExtension/Dispatch/Feature.swift",
+      "Sources/refactorToEnumExtension/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/refactorToEnumExtension/Dispatch/Feature.swift",
+      "Sources/refactorToEnumExtension/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_refactorToEnumExtension_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "refactorToEnumExtension"
+}

@@ -1,0 +1,42 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveEnum/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Sources/moveEnum/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-0168734d07cc2bdf",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/moveEnum/Components/Registry.swift",
+      "Sources/moveEnum/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Context/refactoring.swift",
+      "Sources/moveEnum/Components/Registry.swift",
+      "Sources/moveEnum/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveEnum_near_miss",
+  "scenario": "near_miss",
+  "target": "moveEnum"
+}

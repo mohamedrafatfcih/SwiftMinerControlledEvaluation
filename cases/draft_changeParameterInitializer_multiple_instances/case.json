@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeParameterInitializer/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-80d1dc34f8a76eb2",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeParameterInitializer/Dispatch/Feature.swift",
+      "Sources/changeParameterInitializer/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeParameterInitializer/Dispatch/Feature.swift",
+      "Sources/changeParameterInitializer/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_changeParameterInitializer_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "changeParameterInitializer"
+}

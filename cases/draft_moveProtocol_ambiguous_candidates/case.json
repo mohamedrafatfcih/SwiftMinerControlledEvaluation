@@ -1,0 +1,34 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveProtocol/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bd701052a9969638",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/moveProtocol/Comparison/Components/Registry.swift",
+      "Sources/moveProtocol/Comparison/Legacy/Origin.swift",
+      "Sources/moveProtocol/Components/Registry.swift",
+      "Sources/moveProtocol/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/moveProtocol/Comparison/Components/Registry.swift",
+      "Sources/moveProtocol/Comparison/Legacy/Origin.swift",
+      "Sources/moveProtocol/Components/Registry.swift",
+      "Sources/moveProtocol/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveProtocol_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "moveProtocol"
+}

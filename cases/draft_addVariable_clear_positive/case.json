@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addVariable/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-baf7c6ba40b4b1e2",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addVariable/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addVariable/Feature.swift"
+    ]
+  },
+  "id": "draft_addVariable_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addVariable"
+}

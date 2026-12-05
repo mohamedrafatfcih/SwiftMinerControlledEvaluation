@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/enumRename/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-051f19813e87cef2",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/enumRename/Dispatch/Feature.swift",
+      "Sources/enumRename/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/enumRename/Dispatch/Feature.swift",
+      "Sources/enumRename/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_enumRename_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "enumRename"
+}

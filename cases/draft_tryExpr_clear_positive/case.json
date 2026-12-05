@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/tryExpr/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-c6b2de2d5e9eae2a",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/tryExpr/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/tryExpr/Feature.swift"
+    ]
+  },
+  "id": "draft_tryExpr_clear_positive",
+  "scenario": "clear_positive",
+  "target": "tryExpr"
+}

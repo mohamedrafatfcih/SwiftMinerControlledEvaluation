@@ -1,0 +1,5 @@
+func signalPreview() { print("preview") }
+
+// Coordinates are measured at the inner rail.
+
+private enum LocalContextDeskStatus { case awaiting, processed }

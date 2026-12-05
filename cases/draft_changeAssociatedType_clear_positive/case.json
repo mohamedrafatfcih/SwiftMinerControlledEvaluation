@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeAssociatedType/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d08d7f0b7ac808e5",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeAssociatedType/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeAssociatedType/Feature.swift"
+    ]
+  },
+  "id": "draft_changeAssociatedType_clear_positive",
+  "scenario": "clear_positive",
+  "target": "changeAssociatedType"
+}

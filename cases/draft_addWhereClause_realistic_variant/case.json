@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/addWhereClause/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-5f3aff444f79aad7",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/addWhereClause/Features/Coast/CoastSettings.swift",
+      "Sources/addWhereClause/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/addWhereClause/Features/Coast/CoastSettings.swift",
+      "Sources/addWhereClause/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_addWhereClause_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "addWhereClause"
+}

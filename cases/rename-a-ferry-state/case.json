@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Port/Ferry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "rename-a-ferry-state",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Port/Ferry.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Port/Ferry.swift"
+    ]
+  },
+  "id": "rename-a-ferry-state",
+  "scenario": "clear_positive",
+  "target": "renameEnumCase"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addStatement/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-8341627a66b18762",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addStatement/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addStatement/Feature.swift"
+    ]
+  },
+  "id": "draft_addStatement_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "addStatement"
+}

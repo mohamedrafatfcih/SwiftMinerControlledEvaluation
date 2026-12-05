@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeSwitchSubject/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-297b49de43649588",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeSwitchSubject/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeSwitchSubject/Feature.swift"
+    ]
+  },
+  "id": "draft_changeSwitchSubject_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "changeSwitchSubject"
+}

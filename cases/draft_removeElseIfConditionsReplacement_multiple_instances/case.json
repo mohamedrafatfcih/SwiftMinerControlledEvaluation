@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeElseIfConditionsReplacement/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-364a38771d1d40df",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeElseIfConditionsReplacement/Dispatch/Feature.swift",
+      "Sources/removeElseIfConditionsReplacement/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeElseIfConditionsReplacement/Dispatch/Feature.swift",
+      "Sources/removeElseIfConditionsReplacement/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeElseIfConditionsReplacement_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeElseIfConditionsReplacement"
+}

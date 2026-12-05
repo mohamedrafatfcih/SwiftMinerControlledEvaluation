@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/refactorToEnumExtension/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-a6a0e2e04fd1a1fe",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/refactorToEnumExtension/Features/Coast/CoastSettings.swift",
+      "Sources/refactorToEnumExtension/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/refactorToEnumExtension/Features/Coast/CoastSettings.swift",
+      "Sources/refactorToEnumExtension/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_refactorToEnumExtension_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "refactorToEnumExtension"
+}

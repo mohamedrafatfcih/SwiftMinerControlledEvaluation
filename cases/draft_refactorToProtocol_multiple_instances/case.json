@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/refactorToProtocol/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-c7e80c5d49669c0d",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/refactorToProtocol/Dispatch/Feature.swift",
+      "Sources/refactorToProtocol/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/refactorToProtocol/Dispatch/Feature.swift",
+      "Sources/refactorToProtocol/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_refactorToProtocol_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "refactorToProtocol"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveClass/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d17cc9f95119a52d",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/moveClass/Components/Registry.swift",
+      "Sources/moveClass/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/moveClass/Components/Registry.swift",
+      "Sources/moveClass/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveClass_clear_positive",
+  "scenario": "clear_positive",
+  "target": "moveClass"
+}

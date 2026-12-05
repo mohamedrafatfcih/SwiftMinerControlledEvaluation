@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/functionRename/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-7318d41650b606ff",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/functionRename/Dispatch/Feature.swift",
+      "Sources/functionRename/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/functionRename/Dispatch/Feature.swift",
+      "Sources/functionRename/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_functionRename_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "functionRename"
+}

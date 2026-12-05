@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/moveProtocol/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bd701052a9969638",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/moveProtocol/Components/Registry.swift",
+      "Sources/moveProtocol/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/moveProtocol/Components/Registry.swift",
+      "Sources/moveProtocol/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_moveProtocol_clear_positive",
+  "scenario": "clear_positive",
+  "target": "moveProtocol"
+}

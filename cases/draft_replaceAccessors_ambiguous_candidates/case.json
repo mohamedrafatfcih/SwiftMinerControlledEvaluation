@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceAccessors/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-17be36107cabebfb",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceAccessors/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceAccessors/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceAccessors_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceAccessors"
+}

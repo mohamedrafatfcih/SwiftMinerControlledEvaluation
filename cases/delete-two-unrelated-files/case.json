@@ -1,0 +1,25 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "delete-two-unrelated-files",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Stable/Index.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sales/ReceiptLine.swift",
+      "Stable/Index.swift",
+      "Weather/ZephyrReading.swift"
+    ]
+  },
+  "id": "delete-two-unrelated-files",
+  "scenario": "multiple_instances",
+  "target": "removeFile"
+}

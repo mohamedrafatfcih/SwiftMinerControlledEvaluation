@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeEnum/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-e845a0f62a0bf8a2",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeEnum/Dispatch/Feature.swift",
+      "Sources/removeEnum/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeEnum/Dispatch/Feature.swift",
+      "Sources/removeEnum/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeEnum_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeEnum"
+}

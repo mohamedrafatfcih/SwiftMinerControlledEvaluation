@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/inlineInitializer/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-a8748bdf781212c3",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/inlineInitializer/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/inlineInitializer/Feature.swift"
+    ]
+  },
+  "id": "draft_inlineInitializer_clear_positive",
+  "scenario": "clear_positive",
+  "target": "inlineInitializer"
+}

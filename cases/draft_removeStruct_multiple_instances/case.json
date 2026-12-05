@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeStruct/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-a8237768e81293e2",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeStruct/Dispatch/Feature.swift",
+      "Sources/removeStruct/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeStruct/Dispatch/Feature.swift",
+      "Sources/removeStruct/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeStruct_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeStruct"
+}

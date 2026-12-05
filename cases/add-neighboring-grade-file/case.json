@@ -1,0 +1,24 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "add-neighboring-grade-file",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Garden/SeedGrade.swift",
+      "Garden/SoilGrade.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Garden/SeedGrade.swift"
+    ]
+  },
+  "id": "add-neighboring-grade-file",
+  "scenario": "ambiguous_candidates",
+  "target": "addFile"
+}

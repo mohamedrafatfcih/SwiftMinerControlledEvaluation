@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceDataType/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-68cc67878771f5a6",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceDataType/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceDataType/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceDataType_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceDataType"
+}

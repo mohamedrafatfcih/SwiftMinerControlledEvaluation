@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/pullUpFunction/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-f9774d82f3ed8101",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/pullUpFunction/Comparison/Feature.swift",
+      "Sources/pullUpFunction/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/pullUpFunction/Comparison/Feature.swift",
+      "Sources/pullUpFunction/Feature.swift"
+    ]
+  },
+  "id": "draft_pullUpFunction_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "pullUpFunction"
+}

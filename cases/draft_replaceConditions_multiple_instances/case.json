@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/replaceConditions/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-6fbb1df018180d43",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/replaceConditions/Dispatch/Feature.swift",
+      "Sources/replaceConditions/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/replaceConditions/Dispatch/Feature.swift",
+      "Sources/replaceConditions/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceConditions_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "replaceConditions"
+}

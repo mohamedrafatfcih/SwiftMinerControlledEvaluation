@@ -1,0 +1,3 @@
+func harborWork(_ path: String, open: (String) throws -> Void, verify: (String) throws -> Void) throws { try open(path) }
+
+// Inventory checks happen after unloading.

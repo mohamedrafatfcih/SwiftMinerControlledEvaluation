@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeDirectory/Components/Registry.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-966f2e610a513fbe",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeDirectory/Components/Registry.swift",
+      "Sources/changeDirectory/Legacy/Origin.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeDirectory/Components/Registry.swift",
+      "Sources/changeDirectory/Legacy/Origin.swift"
+    ]
+  },
+  "id": "draft_changeDirectory_clear_positive",
+  "scenario": "clear_positive",
+  "target": "changeDirectory"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "before_path": "Courier/StagingChecklist.swift",
+      "kind": "ordinary",
+      "path": "Dispatch/ParcelChecklist.swift",
+      "placement": "same_file"
+    },
+    {
+      "before_path": "Courier/StagingChecklist.swift",
+      "kind": "refactoring",
+      "path": "Dispatch/ParcelChecklist.swift",
+      "placement": "same_file"
+    }
+  ],
+  "family": "dispatch-shift-checklist",
+  "files": {
+    "after": [
+      "Dispatch/ParcelChecklist.swift"
+    ],
+    "before": [
+      "Courier/StagingChecklist.swift"
+    ]
+  },
+  "id": "relocate-dispatch-checklist-with-context",
+  "scenario": "realistic_variant",
+  "target": "fileRename"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-0624303794861ff5",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeMemberAccess/Dispatch/Feature.swift",
+      "Sources/removeMemberAccess/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeMemberAccess/Dispatch/Feature.swift",
+      "Sources/removeMemberAccess/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_removeMemberAccess_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "removeMemberAccess"
+}

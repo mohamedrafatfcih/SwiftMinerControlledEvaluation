@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/introduceDefer/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-1d0435017241328f",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/introduceDefer/Features/Coast/CoastSettings.swift",
+      "Sources/introduceDefer/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/introduceDefer/Features/Coast/CoastSettings.swift",
+      "Sources/introduceDefer/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_introduceDefer_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "introduceDefer"
+}

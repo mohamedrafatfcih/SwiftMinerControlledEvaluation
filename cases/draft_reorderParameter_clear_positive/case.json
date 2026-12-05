@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/reorderParameter/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-9d511db928233926",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/reorderParameter/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/reorderParameter/Feature.swift"
+    ]
+  },
+  "id": "draft_reorderParameter_clear_positive",
+  "scenario": "clear_positive",
+  "target": "reorderParameter"
+}

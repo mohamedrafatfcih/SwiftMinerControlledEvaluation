@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeAsyncSpecifier/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-5bcfea11f4af5eb5",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeAsyncSpecifier/Features/Coast/CoastSettings.swift",
+      "Sources/removeAsyncSpecifier/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeAsyncSpecifier/Features/Coast/CoastSettings.swift",
+      "Sources/removeAsyncSpecifier/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_removeAsyncSpecifier_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "removeAsyncSpecifier"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/nameFunctionParameter/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-5153332fcc1b529b",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/nameFunctionParameter/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/nameFunctionParameter/Feature.swift"
+    ]
+  },
+  "id": "draft_nameFunctionParameter_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "nameFunctionParameter"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeTryWrappingType/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-2846db66020bcd81",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeTryWrappingType/Features/Coast/CoastSettings.swift",
+      "Sources/removeTryWrappingType/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeTryWrappingType/Features/Coast/CoastSettings.swift",
+      "Sources/removeTryWrappingType/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_removeTryWrappingType_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "removeTryWrappingType"
+}

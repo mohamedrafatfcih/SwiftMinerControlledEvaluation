@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addThrowsSpecifier/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-eb04d4727a517118",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addThrowsSpecifier/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addThrowsSpecifier/Feature.swift"
+    ]
+  },
+  "id": "draft_addThrowsSpecifier_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "addThrowsSpecifier"
+}

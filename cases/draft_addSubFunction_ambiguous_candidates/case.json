@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addSubFunction/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-7d7dbedd9d93d353",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addSubFunction/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addSubFunction/Feature.swift"
+    ]
+  },
+  "id": "draft_addSubFunction_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "addSubFunction"
+}

@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/removeElseIfConditionsReplacement/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-364a38771d1d40df",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/removeElseIfConditionsReplacement/Features/Coast/CoastSettings.swift",
+      "Sources/removeElseIfConditionsReplacement/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/removeElseIfConditionsReplacement/Features/Coast/CoastSettings.swift",
+      "Sources/removeElseIfConditionsReplacement/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_removeElseIfConditionsReplacement_realistic_variant",
+  "scenario": "realistic_variant",
+  "target": "removeElseIfConditionsReplacement"
+}

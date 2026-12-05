@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceFunctionCall/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-412e2dc82010d4e4",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceFunctionCall/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceFunctionCall/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceFunctionCall_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceFunctionCall"
+}

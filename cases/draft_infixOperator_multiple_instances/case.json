@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/infixOperator/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-925f49f409eb0ef3",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/infixOperator/Dispatch/Feature.swift",
+      "Sources/infixOperator/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/infixOperator/Dispatch/Feature.swift",
+      "Sources/infixOperator/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_infixOperator_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "infixOperator"
+}

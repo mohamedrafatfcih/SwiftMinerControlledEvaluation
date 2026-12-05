@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/replaceArguments/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-863144879a3cb47c",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/replaceArguments/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/replaceArguments/Feature.swift"
+    ]
+  },
+  "id": "draft_replaceArguments_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "replaceArguments"
+}

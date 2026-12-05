@@ -1,0 +1,31 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/changeAsyncSpecifier/Features/Coast/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-bf7ccb75863bf62f",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/changeAsyncSpecifier/Features/Coast/CoastSettings.swift",
+      "Sources/changeAsyncSpecifier/Features/Coast/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/changeAsyncSpecifier/Features/Coast/CoastSettings.swift",
+      "Sources/changeAsyncSpecifier/Features/Coast/Feature.swift"
+    ]
+  },
+  "id": "draft_changeAsyncSpecifier_realistic_variant",
+  "scenario": "realistic_variant",
+  "syntax_note": "SwiftMiner's parser accepts reasync. The installed compiler rejects this spelling.",
+  "target": "changeAsyncSpecifier"
+}

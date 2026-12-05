@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/extractSubscript/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-35a7ca0b02aa2475",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/extractSubscript/Dispatch/Feature.swift",
+      "Sources/extractSubscript/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/extractSubscript/Dispatch/Feature.swift",
+      "Sources/extractSubscript/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_extractSubscript_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "extractSubscript"
+}

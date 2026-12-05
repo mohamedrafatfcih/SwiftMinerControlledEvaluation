@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/addFunctionCall/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-7d79dabc95fda52c",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/addFunctionCall/Dispatch/Feature.swift",
+      "Sources/addFunctionCall/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/addFunctionCall/Dispatch/Feature.swift",
+      "Sources/addFunctionCall/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_addFunctionCall_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "addFunctionCall"
+}

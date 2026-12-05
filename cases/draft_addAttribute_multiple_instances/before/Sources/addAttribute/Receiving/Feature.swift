@@ -1,0 +1,2 @@
+func inboundLegacy() {}
+func inboundCurrent() {}

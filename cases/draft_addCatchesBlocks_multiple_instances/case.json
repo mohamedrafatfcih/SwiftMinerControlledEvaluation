@@ -1,0 +1,30 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-06d3ee3076f83b24",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+      "Sources/addCatchesBlocks/Receiving/Feature.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+      "Sources/addCatchesBlocks/Receiving/Feature.swift"
+    ]
+  },
+  "id": "draft_addCatchesBlocks_multiple_instances",
+  "scenario": "multiple_instances",
+  "target": "addCatchesBlocks"
+}

@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/changeParameterInitializer/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-80d1dc34f8a76eb2",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/changeParameterInitializer/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/changeParameterInitializer/Feature.swift"
+    ]
+  },
+  "id": "draft_changeParameterInitializer_clear_positive",
+  "scenario": "clear_positive",
+  "target": "changeParameterInitializer"
+}

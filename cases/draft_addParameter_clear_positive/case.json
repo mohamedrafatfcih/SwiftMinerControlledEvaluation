@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addParameter/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-373fc46a89ac7fe7",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addParameter/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addParameter/Feature.swift"
+    ]
+  },
+  "id": "draft_addParameter_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addParameter"
+}

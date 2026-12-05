@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/introduceDefer/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-1d0435017241328f",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/introduceDefer/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/introduceDefer/Feature.swift"
+    ]
+  },
+  "id": "draft_introduceDefer_ambiguous_candidates",
+  "scenario": "ambiguous_candidates",
+  "target": "introduceDefer"
+}

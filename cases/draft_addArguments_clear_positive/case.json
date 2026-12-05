@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "ordinary",
+      "path": "Sources/addArguments/Feature.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "ordinary",
+      "path": "Context/ordinary.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "draft-d371ba4f995c14b4",
+  "files": {
+    "after": [
+      "Context/ordinary.swift",
+      "Sources/addArguments/Feature.swift"
+    ],
+    "before": [
+      "Context/ordinary.swift",
+      "Sources/addArguments/Feature.swift"
+    ]
+  },
+  "id": "draft_addArguments_clear_positive",
+  "scenario": "clear_positive",
+  "target": "addArguments"
+}

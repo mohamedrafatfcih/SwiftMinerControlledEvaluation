@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "kind": "refactoring",
+      "path": "Water/Meters.swift",
+      "placement": "same_file"
+    },
+    {
+      "kind": "refactoring",
+      "path": "Context/refactoring.swift",
+      "placement": "different_file"
+    }
+  ],
+  "family": "rename-cases-in-separate-enums",
+  "files": {
+    "after": [
+      "Context/refactoring.swift",
+      "Water/Meters.swift"
+    ],
+    "before": [
+      "Context/refactoring.swift",
+      "Water/Meters.swift"
+    ]
+  },
+  "id": "rename-cases-in-separate-enums",
+  "scenario": "multiple_instances",
+  "target": "renameEnumCase"
+}
