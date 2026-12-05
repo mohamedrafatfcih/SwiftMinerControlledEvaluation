@@ -1,0 +1,161 @@
+# Canonical type | observable event. Count named entities individually except an explicit group.
+addFile | A Swift path gains a file without a corresponding prior file.
+removeFile | A Swift path loses a file without a corresponding successor.
+changeExtensionDataType | An extension is retargeted to a different extended type while retaining its purpose and members.
+fileRename | The same Swift file changes path.
+protocolRename | The same protocol declaration changes its name.
+classRename | The same class declaration changes its name.
+structRename | The same struct declaration changes its name.
+enumRename | The same enum declaration changes its name.
+functionRename | The same function declaration changes its base name.
+pullUpFunction | A function moves from a subtype to its supertype.
+pushDownFunction | A function moves from a supertype to a subtype.
+pullUpVariable | A property moves from a subtype to its supertype.
+pushDownVariable | A property moves from a supertype to a subtype.
+moveFunction | A function moves to another owner outside a direct subtype relationship.
+moveVariable | A property moves to another owner outside a direct subtype relationship.
+extractAndMoveFunction | Caller code becomes a new function under another owner and the caller invokes it.
+moveAndInlineFunction | A call to a function under another owner is replaced by its implementation and the source function is removed.
+extractSupertype | A new supertype receives members or requirements from an existing type that adopts it.
+extractSubtype | A new subtype receives responsibilities from an existing type.
+extractType | A separate new type receives responsibilities from an existing type without an inheritance relationship.
+changeDirectory | A group of top-level types moves between the same pair of directories, with one event per directory pair.
+moveClass | The same top-level class moves to a different Swift file.
+moveStruct | The same top-level struct moves to a different Swift file.
+moveEnum | The same top-level enum moves to a different Swift file.
+moveProtocol | The same top-level protocol moves to a different Swift file.
+refactorToProtocol | An existing type adopts a new protocol that captures its existing member contracts.
+refactorToProtocolExtension | An implementation moves from a conforming type to an extension of its protocol.
+refactorToTypeExtension | An implementation moves from a type body to an extension of that type.
+refactorToEnumCasesWithParameters | Data held outside an enum case becomes associated values of that case.
+refactorToEnumExtension | Logic inspecting enum cases becomes a member of an extension of that enum.
+safeUnwrapOptional | A force unwrap is replaced by explicit conditional binding for the same optional value.
+introduceDefer | Cleanup formerly executed directly is scheduled in a defer block.
+nameFunctionParameter | A parameter gains or changes an explicit visible argument label.
+makeParameterNameOptional | A parameter's visible argument label is suppressed with an underscore.
+addConformedType | An inheritance or conformance entry is added to the same declaration.
+removeConformedType | An inheritance or conformance entry is removed from the same declaration.
+addParameter | A declaration gains a parameter.
+removeParameter | A declaration loses a parameter.
+renameParameter | The local binding name of the same parameter changes.
+renameParameterLabel | The external label spelling of the same parameter changes, including explicit versus implicit spelling.
+changeParameterIsVariadic | The same parameter gains or loses its variadic marker.
+changeParameterDataType | The written type of the same parameter changes.
+changeParameterInitializer | The default value of the same parameter is added, removed, or changed.
+reorderParameter | A surviving parameter changes its position among surviving parameters.
+changeReturnType | An explicit result type is replaced with another explicit result type.
+addReturnType | An explicit result type is added to the same declaration.
+removeReturnType | An explicit result type is removed from the same declaration.
+addGenericClause | A declaration gains a generic parameter list.
+removeGenericClause | A declaration loses its generic parameter list.
+changeGenericClause | An existing generic parameter list changes.
+addWhereClause | A declaration gains a generic where clause.
+removeWhereClause | A declaration loses its generic where clause.
+changeWhereClause | An existing generic where clause changes.
+addAsyncSpecifier | The same declaration gains an asynchronous effect specifier.
+removeAsyncSpecifier | The same declaration loses its asynchronous effect specifier.
+changeAsyncSpecifier | The asynchronous effect specifier of the same declaration changes spelling.
+addThrowsSpecifier | The same declaration gains a throwing effect specifier.
+removeThrowsSpecifier | The same declaration loses its throwing effect specifier.
+changeThrowsSpecifier | The throwing effect specifier of the same declaration changes spelling.
+addAttribute | The same declaration or syntax element gains an attribute.
+removeAttribute | The same declaration or syntax element loses an attribute.
+addModifier | The same declaration gains a modifier.
+removeModifier | The same declaration loses a modifier.
+addExtension | A new extension declaration appears.
+removeExtension | An extension declaration disappears.
+addImport | A new import declaration appears.
+removeImport | An import declaration disappears.
+addProtocol | A new protocol declaration appears.
+removeProtocol | A protocol declaration disappears.
+addClass | A new class declaration appears.
+removeClass | A class declaration disappears.
+addStruct | A new struct declaration appears.
+removeStruct | A struct declaration disappears.
+addEnum | A new enum declaration appears.
+removeEnum | An enum declaration disappears.
+addEnumCase | An enum gains a case without a corresponding prior case.
+removeEnumCase | An enum loses a case without a corresponding successor.
+renameEnumCase | The same enum case changes its name.
+changeEnumCaseRawValue | The explicit raw value of the same enum case changes.
+addAssociatedType | A protocol gains an associated type.
+removeAssociatedType | A protocol loses an associated type.
+renameAssociatedType | The same associated type changes its name.
+changeAssociatedType | The same associated type changes its constraints or default.
+addTypeAlias | A new type alias appears.
+removeTypeAlias | A type alias disappears.
+renameTypeAlias | The same type alias changes its name.
+changeTypeAlias | The same type alias changes its assigned type, generics, constraints, or decorations.
+addInitializer | A new initializer declaration appears.
+removeInitializer | An initializer declaration disappears.
+addDeinitializer | A type gains a deinitializer.
+removeDeinitializer | A type loses its deinitializer.
+changeDeinitializer | The same deinitializer changes its implementation or decorations.
+removeSubscript | A subscript declaration disappears.
+addSubscript | A new subscript declaration appears.
+removeFunction | A function declaration disappears from its file or enclosing type.
+addFunction | A new function declaration appears in a file or type.
+addSubFunction | A new local function appears within another declaration body.
+removeSubFunction | A local function disappears from another declaration body.
+addStatement | A code block gains a statement with no corresponding old statement.
+removeStatement | A code block loses a statement with no corresponding new statement.
+addVariable | A new variable or constant binding appears.
+removeVariable | A variable or constant binding disappears.
+replaceConditions | One or more conditions of the same primary branch or guard are replaced.
+removeConditionsReplacement | Conditions are removed from a surviving primary branch or guard.
+addConditionsReplacement | Conditions are added to a surviving primary branch or guard.
+replaceElseIfConditions | One or more conditions of the same else-if branch are replaced.
+removeElseIfConditionsReplacement | Conditions are removed from a surviving else-if branch.
+addElseIfConditionsReplacement | Conditions are added to a surviving else-if branch.
+addElseIf | A surviving if chain gains an else-if branch.
+removeElseIf | A surviving if chain loses an else-if branch.
+changeSwitchSubject | The subject expression of the same switch changes.
+addSwitchCase | A switch gains a case or default branch.
+removeSwitchCase | A switch loses a case or default branch.
+changeSwitchCasePattern | The pattern of a surviving switch branch changes.
+changeSwitchCaseWhereClause | The where guard of a surviving switch branch is added, removed, or changed.
+changeSwitchCaseAttribute | An attribute of a surviving switch branch is added, removed, or changed.
+reorderSwitchCases | The relative order of surviving branches of a switch changes.
+addElse | A surviving if chain gains a final else block.
+removeElse | A surviving if chain loses its final else block.
+nameReplacement | The name of the same variable or constant binding changes.
+replaceDataType | The declared type of the same binding changes between explicit types.
+addDataType | The same binding gains an explicit type.
+removeDataType | The same binding loses its explicit type.
+replaceInitializerClause | The same binding changes an existing initializer.
+addInitializerClause | The same binding gains an initializer.
+removeInitializerClause | The same binding loses its initializer.
+addGetterAccessor | The same binding gains an explicit getter implementation.
+removeGetterAccessor | The same binding loses an explicit getter implementation.
+replaceMultability | The same binding changes between let and var.
+replaceAccessors | An accessor or observer of the same declaration changes.
+addAccessors | An accessor or observer is added to the same declaration.
+removeAccessors | An accessor or observer is removed from the same declaration.
+infixLeftOperand | The left operand of the same binary operation changes.
+infixRightOperand | The right operand of the same binary operation changes.
+infixOperator | The operator of the same binary expression changes.
+returnExpr | The expression of a surviving return statement is added, removed, or changed.
+tryExpr | The operand of a surviving try expression changes.
+awaitExpr | The operand of a surviving await expression changes.
+throwExpr | The operand of a surviving throw statement changes.
+replaceTryWrappingType | The same try expression changes between optional and forced spelling.
+addTryWrappingType | An existing plain try expression gains a question mark or exclamation mark.
+removeTryWrappingType | An existing optional or forced try expression loses its question mark or exclamation mark.
+replaceCatchesBlocks | One or more catch clauses of the same do statement are replaced.
+removeCatchesBlocks | A surviving do statement loses catch clauses.
+addCatchesBlocks | A surviving do statement gains catch clauses.
+callName | An existing call site changes the called name while retaining its role.
+replaceArguments | A surviving call site replaces argument values or labels.
+addArguments | A surviving call site gains arguments.
+removeArguments | A surviving call site loses arguments.
+addMemberAccess | An existing expression gains a member-access component.
+removeMemberAccess | An existing expression loses a member-access component.
+replaceMemberAccess | An existing expression replaces a member-access component.
+addFunctionCall | A new call appears without a corresponding prior call.
+removeFunctionCall | A call disappears without a corresponding successor.
+replaceFunctionCall | A call site changes to a different invocation with corresponding before and after roles.
+extractFunction | Existing code becomes a new function that the original site invokes.
+extractInitializer | Existing code becomes a new initializer that the original site invokes.
+extractSubscript | Existing code becomes a new subscript that the original site uses.
+inlineFunction | A call is replaced by the body of the original function and that function is removed.
+inlineInitializer | An initializer call is replaced by the original implementation and that initializer is removed.

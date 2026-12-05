@@ -1,0 +1,63 @@
+# Independent controlled evaluation of SwiftMiner
+
+This study measures detection precision and recall on a fresh synthetic Swift corpus and measures how unrelated edits change them. The only inputs from the existing miner are its canonical 160 type identifiers, output field definitions, and the public `swift-miner directories` command. Earlier fixtures, evaluations, labels, scoring programs, and results are outside the study.
+
+This repository contains the corpus for all 1,120 scenario cells across the 160 canonical types. The audit reports authored coverage and reviewed coverage separately. The runner requires reviewed coverage of all applicable scenarios before the full-catalog run.
+
+## Coverage and sampling
+
+Use [the matrix](matrix.tsv) and [the event definitions](rubric.txt) to author distinct Swift before-and-after pairs. For each target type, cover a small clear positive, a realistic variation, an ambiguous candidate, multiple target instances in one diff, a near miss, an event-free negative control, and mixed edits. An ambiguous candidate has at least two plausible entities and a source-based reason for the intended matching. A negative control may include whitespace, comments, or an unchanged snapshot. A near miss may contain a different supported event. The matrix records the context placement exception for whole-file additions and removals.
+
+The four positive `changeAsyncSpecifier` cases use `async` → `reasync`. SwiftMiner's bundled parser accepts both spellings. The installed compiler rejects `reasync`, so these cases are marked syntax-only. Separate types cover adding and removing `async`.
+
+Two positives and two near misses provide a basic check. Detecting two out of two positives has observed recall of 100% and a 95% Wilson interval of approximately 34% to 100% for independent observations. Use about 100 independent observations per metric as a starting point for a 95% interval with a 0.10 half-width. Build the corpus around that target and spread cases across applicable cells. Label support is known in advance for recall. Prediction support for precision can be measured after the run. Assign the same family ID to cases derived from a shared template or source example. Give genuinely different cases separate families. The audit reports the number of positive families per type and flags shortfalls. [ACM SIGSOFT Benchmarking Standard](https://www2.sigsoft.org/EmpiricalStandards/docs/standards#benchmarking-of-software-systems) · [NIST guidance on proportion intervals](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)
+
+### Cases and context
+
+Keep cases at the evaluation repository root. Each case has a directory at `cases/<id>/`. Put actual Swift files under its `before/` and `after/` directories, preserving their relative paths. A snapshot can contain several Swift files. An empty file list represents an empty snapshot.
+
+The case directory's `case.json` holds these fields.
+
+| Field | Value |
+| --- | --- |
+| `id`, `family` | Unique case ID and independent source family ID |
+| `target`, `scenario` | Canonical type and a matrix scenario other than `mixed_edits` |
+| `files` | Relative Swift path lists for the isolated `before` and `after` snapshots |
+| `contexts` | Context edits with `kind`, `placement`, and `path`, plus `before_path` for a same-file edit that follows a file rename |
+| `syntax_note` | Compiler compatibility information for a syntax-only case, when applicable |
+
+Store context fragments under `contexts/<kind>/<placement>/old.swift` and `new.swift`. Use `ordinary` for an event-free edit and `refactoring` for a supported event. Place each unrelated edit in the `same_file` or a `different_file` from the target. A context edits exactly one unique fragment present in both snapshots. The mixed comparison starts from the same before snapshot and changes that fragment only in the isolated after snapshot. The context-only comparison applies that change to the before snapshot. Review both. Choose unrelated edits across distinct syntax and placement, including call-argument changes, enum-case renames, and imports. The first two cover a function body and a declaration and have straightforward entity evidence. Balance all applicable context combinations within target type and positive or negative polarity. Use distinct declarations and edit fragments so both edits can be identified independently in the mixed input.
+
+The drafts share a statistical family when derived from the same transformation. Some near misses preserve the old declaration and put the proposed Swift syntax in a comment to exercise lexical lookalikes. Before freezing the corpus, resolve every draft's applicability and labels, and add independent families to support the sample-size target.
+
+### Review and freeze
+
+Two reviewers independently label the cases before viewing predictions or each other's labels. Put their separate JSON arrays in the corpus repository's `reviews/first/` and `reviews/second/`. Then save the reconciled reviews in `reviews/adjudicated/`. Reviewers can compute each case hash with `experiment.label_digest(experiment.load_case(case_directory))`. Every review record contains `case`, `case_sha256`, `reviewer`, and `conditions`. Add a written explanation in `resolutions[condition]` when review records differ. Each condition has an array of labeled events, including an empty array when there are no events. For a context declared as `refactoring/different_file`, use the condition names `isolated`, `mixed/refactoring/different_file`, and `control/refactoring/different_file`.
+
+The corpus also has source-anchored draft annotations under `reviews/drafts/`. They record expected events per comparison and link them to source ranges. The audit counts current drafts separately from adjudicated reviews and flags drafts whose case or conditions changed. Official scoring uses the adjudicated reviews.
+
+Each labeled event has a canonical `type`, an `origin` of `base` or `context`, and `evidence` mapping JSON pointers to exact scalar values in the event's CLI encoding. Use an instance-identifying path, declaration name or source position, and evidence on both sides for surviving entities. For pure additions or removals, use the side where the entity exists. A file rename has `/old_file` and `/current_file`. A grouped event identifies the group and its members. For a list of member names, supply the entire list of strings, which is matched regardless of order.
+
+Count each recognized edit once per affected entity. A declaration wholly introduced, removed, or relocated with its enclosing file or declaration is part of that enclosing event when it has no separate edit. For surviving entities, label every distinct observable edit, including co-occurring edits whose types differ from the case target. Use the written rubric and the source delta to resolve event identity. Read the production encoder for the representation of an entity. Preserve original reviews and document adjudication before opening miner predictions. If a label cannot be encoded unambiguously with available evidence, resolve the rubric or corpus case before freezing it.
+
+## Run and verify
+
+Run these commands from the evaluation repository root on macOS with SwiftPM and Python 3.11 or newer. The runner defaults to this corpus and the sibling `SwiftMiner` checkout. For a different miner checkout, pass `--miner-repo /path/to/SwiftMiner` before the subcommand. To select another corpus, pass `--dataset` after `audit` or `run`.
+
+```sh
+python3 Experiments/RefactoringContext/experiment.py audit
+python3 -B -m unittest discover -s Experiments/RefactoringContext -p 'test_*.py'
+swift build --package-path ../SwiftMiner -c release --product swift-miner
+shasum -a 256 ../SwiftMiner/.build/release/swift-miner
+python3 Experiments/RefactoringContext/experiment.py run \
+  --miner ../SwiftMiner/.build/release/swift-miner --miner-sha256 PINNED_SHA256 \
+  --output results/refactoring-context-run
+```
+
+Use the executable built from the selected SwiftMiner checkout. Replace `PINNED_SHA256` with the build's recorded hash. The executable hash, current source digest and Git revision, Swift version, seed, frozen cases, reconciled labels, review-file hashes, commands, and raw streams are saved with the run. Rerun into a new output directory using the same build, seed, and inputs. Compare `build`, `seed`, `dataset_sha256`, and `study_sha256` in the manifests and `scores_sha256` in the reports. Failures appear in the per-comparison records and produce a nonzero runner exit. A context-only detection error is reported as a finding, even when the command succeeds.
+
+Append `--target changeAsyncSpecifier` to measure recall on only the reviewed cases for that canonical type. The runner requires every case for that target to be reviewed and its matrix and context coverage to be complete. The manifest and report identify the target. Interpret the resulting metrics for that subset.
+
+Each expected event and prediction can match at most once. The report shows raw TP, FP, and FN counts and precision and recall by type and pooled across events. Precision uses all predictions. Recall uses all labeled events. A zero denominator is reported as undefined. Isolated estimates use a Wilson interval when each family contributes at most one observation. Other estimates use 1,000 case-family bootstrap replicates. Mixed comparisons resample the isolated and mixed results together, and the paired report includes a separate recall analysis for the designated target edit. An interval with too few defined bootstrap draws or zero observed bootstrap variation is reported as unavailable. The half-width check is descriptive for the sampled synthetic corpus. Precision depends on its mix of positives, near misses, and ordinary changes.
+
+A complete study requires reviewed coverage across the matrix, traceable results for every comparison, and reproduced score hashes. Report any sample-size shortfalls alongside the per-type results.
