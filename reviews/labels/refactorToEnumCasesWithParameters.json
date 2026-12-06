@@ -1,0 +1,476 @@
+[
+  {
+    "case": "draft_refactorToEnumCasesWithParameters_ambiguous_candidates",
+    "case_sha256": "ac6ba18427f7801cf6e4c7edf8fa878c44e7c97d8890c4fefd891293c92f85a2",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "PrimaryMessage",
+            "/oldContent/name": "PrimaryMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "PrimaryMessage",
+            "/oldContent/name": "PrimaryMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "PrimaryMessage",
+            "/oldContent/name": "PrimaryMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumCasesWithParameters_clear_positive",
+    "case_sha256": "81afa8212979ca4926667109831469c92d93bb522d3a29d129d036f6fdccac2d",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "HarborMessage",
+            "/oldContent/name": "HarborMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "HarborMessage",
+            "/oldContent/name": "HarborMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "HarborMessage",
+            "/oldContent/name": "HarborMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumCasesWithParameters_multiple_instances",
+    "case_sha256": "1b87b1ba774eaaa50e9a0ab946372753785053db6cf5d6e983f96b976c11a519",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "OutboundMessage",
+            "/oldContent/name": "OutboundMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "InboundMessage",
+            "/oldContent/name": "InboundMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "OutboundMessage",
+            "/oldContent/name": "OutboundMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "InboundMessage",
+            "/oldContent/name": "InboundMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "OutboundMessage",
+            "/oldContent/name": "OutboundMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "InboundMessage",
+            "/oldContent/name": "InboundMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumCasesWithParameters_near_miss",
+    "case_sha256": "e5e882df292b815af54215bfc8c036735504063d0172c8f415461dc5ff38de69",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/expression/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/expression/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+          },
+          "origin": "base",
+          "type": "returnExpr"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/expression/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/expression/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+          },
+          "origin": "base",
+          "type": "returnExpr"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/expression/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/expression/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+          },
+          "origin": "base",
+          "type": "returnExpr"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/expression/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/expression/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+          },
+          "origin": "base",
+          "type": "returnExpr"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/expression/other/_0": "(.quote, [\"total\": amount])",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/expression/other/_0": "(.quote, [\"amount\": amount])",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift"
+          },
+          "origin": "base",
+          "type": "returnExpr"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumCasesWithParameters_negative_control",
+    "case_sha256": "36a6b6d5f9367cd2ac5761b90ecad3997a48e054dd274d10063ef3c366941f8c",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/refactorToEnumCasesWithParameters/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumCasesWithParameters_realistic_variant",
+    "case_sha256": "d194220b83f985176389a18a76f7467ba166c1292eb3b376eb8e392d4060f825",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "SurveyMessage",
+            "/oldContent/name": "SurveyMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "SurveyMessage",
+            "/oldContent/name": "SurveyMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/changedCaseNames": [
+              "quote"
+            ],
+            "/currentContent/name": "SurveyMessage",
+            "/oldContent/name": "SurveyMessage"
+          },
+          "origin": "base",
+          "type": "refactorToEnumCasesWithParameters"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  }
+]

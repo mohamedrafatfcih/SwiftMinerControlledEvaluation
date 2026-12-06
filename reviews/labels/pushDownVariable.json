@@ -1,0 +1,430 @@
+[
+  {
+    "case": "draft_pushDownVariable_ambiguous_candidates",
+    "case_sha256": "756dfaa078b9dcf9556f480d16819188a03516d87f663b33ff240347c9a5d561",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryThreshold",
+            "/oldContent/name": "primaryThreshold",
+            "/sourceOwner/classDecl/_0/name": "PrimaryBase",
+            "/targetOwner/classDecl/_0/name": "PrimaryLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryThreshold",
+            "/oldContent/name": "primaryThreshold",
+            "/sourceOwner/classDecl/_0/name": "PrimaryBase",
+            "/targetOwner/classDecl/_0/name": "PrimaryLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryThreshold",
+            "/oldContent/name": "primaryThreshold",
+            "/sourceOwner/classDecl/_0/name": "PrimaryBase",
+            "/targetOwner/classDecl/_0/name": "PrimaryLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pushDownVariable_clear_positive",
+    "case_sha256": "9b92fcf44e993257dc4cbce457a2a878f1c8e30e175cb3401c62a94786836342",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborThreshold",
+            "/oldContent/name": "harborThreshold",
+            "/sourceOwner/classDecl/_0/name": "HarborBase",
+            "/targetOwner/classDecl/_0/name": "HarborLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborThreshold",
+            "/oldContent/name": "harborThreshold",
+            "/sourceOwner/classDecl/_0/name": "HarborBase",
+            "/targetOwner/classDecl/_0/name": "HarborLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborThreshold",
+            "/oldContent/name": "harborThreshold",
+            "/sourceOwner/classDecl/_0/name": "HarborBase",
+            "/targetOwner/classDecl/_0/name": "HarborLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pushDownVariable_multiple_instances",
+    "case_sha256": "4455ad9542ed46847dbbf9a5147dfc3648ab7112d81789a128c08ee363c922a7",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/pushDownVariable/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/pushDownVariable/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundThreshold",
+            "/oldContent/name": "outboundThreshold",
+            "/sourceOwner/classDecl/_0/name": "OutboundBase",
+            "/targetOwner/classDecl/_0/name": "OutboundLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundThreshold",
+            "/oldContent/name": "inboundThreshold",
+            "/sourceOwner/classDecl/_0/name": "InboundBase",
+            "/targetOwner/classDecl/_0/name": "InboundLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundThreshold",
+            "/oldContent/name": "outboundThreshold",
+            "/sourceOwner/classDecl/_0/name": "OutboundBase",
+            "/targetOwner/classDecl/_0/name": "OutboundLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundThreshold",
+            "/oldContent/name": "inboundThreshold",
+            "/sourceOwner/classDecl/_0/name": "InboundBase",
+            "/targetOwner/classDecl/_0/name": "InboundLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundThreshold",
+            "/oldContent/name": "outboundThreshold",
+            "/sourceOwner/classDecl/_0/name": "OutboundBase",
+            "/targetOwner/classDecl/_0/name": "OutboundLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundThreshold",
+            "/oldContent/name": "inboundThreshold",
+            "/sourceOwner/classDecl/_0/name": "InboundBase",
+            "/targetOwner/classDecl/_0/name": "InboundLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/pushDownVariable/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/pushDownVariable/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pushDownVariable_near_miss",
+    "case_sha256": "791a37ef60c064d99cc9d555dd2cb1932f28af021c054d9473b25d4a34d1b005",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pushDownVariable_negative_control",
+    "case_sha256": "84252b49a190fcb444522d55af65d839614dee9aa933c10cc5418962daad8b28",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/pushDownVariable/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pushDownVariable_realistic_variant",
+    "case_sha256": "4ed5ccccb8824af439653891a9cf5ad5a1da64fa5cd14c949aaa0a9aa7c1cc7b",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyThreshold",
+            "/oldContent/name": "surveyThreshold",
+            "/sourceOwner/classDecl/_0/name": "SurveyBase",
+            "/targetOwner/classDecl/_0/name": "SurveyLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyThreshold",
+            "/oldContent/name": "surveyThreshold",
+            "/sourceOwner/classDecl/_0/name": "SurveyBase",
+            "/targetOwner/classDecl/_0/name": "SurveyLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyThreshold",
+            "/oldContent/name": "surveyThreshold",
+            "/sourceOwner/classDecl/_0/name": "SurveyBase",
+            "/targetOwner/classDecl/_0/name": "SurveyLeaf"
+          },
+          "origin": "base",
+          "type": "pushDownVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "case": "draft_addEnumCase_ambiguous_candidates",
+    "case_sha256": "7a596189847023d83f993068b3e8f72c9f7eb0b55afd33d05c0bba526f85d746",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "PrimaryAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "PrimaryAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "PrimaryAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnumCase_clear_positive",
+    "case_sha256": "af2655734308c2100feb6ad555007ed962a1593f70bedaed828be4229a4f3fd8",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "HarborAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "HarborAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "HarborAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnumCase_multiple_instances",
+    "case_sha256": "924be5d158eb6ec984ec37606bab77a20d277b4edefb4609752067e187b1bb1c",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "OutboundAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Receiving/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "InboundAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "OutboundAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Receiving/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "InboundAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "OutboundAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Receiving/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "InboundAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addEnumCase/Dispatch/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnumCase_near_miss",
+    "case_sha256": "69d68908ba5711c1571605767df0c2e7385e892ad0eff6863da534ace7b0369c",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/current_case/name": "hibernating",
+            "/enum/name": "SignalAlarm",
+            "/old_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/old_case/name": "sleeping"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/current_case/name": "hibernating",
+            "/enum/name": "SignalAlarm",
+            "/old_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/old_case/name": "sleeping"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/current_case/name": "hibernating",
+            "/enum/name": "SignalAlarm",
+            "/old_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/old_case/name": "sleeping"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/current_case/name": "hibernating",
+            "/enum/name": "SignalAlarm",
+            "/old_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/old_case/name": "sleeping"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/current_case/name": "hibernating",
+            "/enum/name": "SignalAlarm",
+            "/old_case/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/old_case/name": "sleeping"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnumCase_negative_control",
+    "case_sha256": "aebc57441577d1c0f45e3ec9e65428dbb5c0e5fdd75ba79c98b89b3c91b74327",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addEnumCase/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnumCase_realistic_variant",
+    "case_sha256": "78bec1d5ac8a541a6864a45bfb71593eb2ab1e68f1a68731b2528a8c45c26219",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "SurveyAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "SurveyAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift",
+            "/added_case/name": "triggered",
+            "/enum/name": "SurveyAlarm"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addEnumCase/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

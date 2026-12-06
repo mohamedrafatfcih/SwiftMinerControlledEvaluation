@@ -1,0 +1,408 @@
+[
+  {
+    "case": "draft_removeEnum_ambiguous_candidates",
+    "case_sha256": "d3d4058741f7ea6e90ce3d7742646c010f2ad1081cfaedb7a0040ffb48afa593",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldContent/name": "PrimaryExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldContent/name": "PrimaryExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldContent/name": "PrimaryExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeEnum_clear_positive",
+    "case_sha256": "32cc69a5c8dd07dd76a0534316e30980dbc5f47ec57ad154cc1c35497078de67",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldContent/name": "HarborExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldContent/name": "HarborExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldContent/name": "HarborExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeEnum_multiple_instances",
+    "case_sha256": "f1a53325eca432809ce381bd8894ae058e1d3beff11897b67e9f154c2bb06511",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift",
+            "/oldContent/name": "OutboundExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Receiving/Feature.swift",
+            "/oldContent/name": "InboundExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift",
+            "/oldContent/name": "OutboundExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Receiving/Feature.swift",
+            "/oldContent/name": "InboundExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift",
+            "/oldContent/name": "OutboundExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Receiving/Feature.swift",
+            "/oldContent/name": "InboundExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeEnum/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeEnum_near_miss",
+    "case_sha256": "39ab3f3afb49054516b0908740ffb3ba16a91997c9a8e2cdbef8c20339364476",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeEnum_negative_control",
+    "case_sha256": "f51b9ed9f871b667a3478be3ebb0a5d7c1856d3d58c5903cd70170819ec65261",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeEnum/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeEnum_realistic_variant",
+    "case_sha256": "b6beeede2d639b2dbac2589bbd8f295513a9f6539f65e4431be913b132502ba6",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/oldContent/name": "SurveyExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/oldContent/name": "SurveyExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/oldContent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/oldContent/name": "SurveyExposure"
+          },
+          "origin": "base",
+          "type": "removeEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeEnum/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

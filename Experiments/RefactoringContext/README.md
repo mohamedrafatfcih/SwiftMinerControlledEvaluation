@@ -28,19 +28,17 @@ The case directory's `case.json` holds these fields.
 
 Store context fragments under `contexts/<kind>/<placement>/old.swift` and `new.swift`. Use `ordinary` for an event-free edit and `refactoring` for a supported event. Place each unrelated edit in the `same_file` or a `different_file` from the target. A context edits exactly one unique fragment present in both snapshots. The mixed comparison starts from the same before snapshot and changes that fragment only in the isolated after snapshot. The context-only comparison applies that change to the before snapshot. Review both. Choose unrelated edits across distinct syntax and placement, including call-argument changes, enum-case renames, and imports. The first two cover a function body and a declaration and have straightforward entity evidence. Balance all applicable context combinations within target type and positive or negative polarity. Use distinct declarations and edit fragments so both edits can be identified independently in the mixed input.
 
-The drafts share a statistical family when derived from the same transformation. Some near misses preserve the old declaration and put the proposed Swift syntax in a comment to exercise lexical lookalikes. Before freezing the corpus, resolve every draft's applicability and labels, and add independent families to support the sample-size target.
+Cases share a statistical family when derived from the same transformation. Some near misses preserve the old declaration and put the proposed Swift syntax in a comment to exercise lexical lookalikes. Verify case applicability and labels before scoring. The audit reports how many independent families support the sample-size target.
 
 ### Expected changes and scoring labels
 
-We designed each case around a specific scenario. Its before-and-after Swift files establish the expected changes, including any separate changes in the same comparison. We finalized those expectations before scoring and stored them in `reviews/adjudicated/`. The records in `reviews/first/` and `reviews/second/` document how the labels were checked. When records differ, `resolutions[condition]` records how the expected events were decided.
+We designed each case around a specific scenario. Its before-and-after Swift files establish the expected changes, including any separate changes in the same comparison. We finalized those expectations before scoring. The complete scoring labels are in [`reviews/labels/`](../../reviews/labels/).
 
-Each review record contains `case`, `case_sha256`, `reviewer`, and `conditions`. Compute the case hash with `experiment.label_digest(experiment.load_case(case_directory))`. Each condition lists its expected events, with an empty array for an event-free comparison. For a context declared as `refactoring/different_file`, the condition names are `isolated`, `mixed/refactoring/different_file`, and `control/refactoring/different_file`.
-
-The corpus also has source-anchored draft annotations under `reviews/drafts/`. They record expected events per comparison and link them to source ranges. The audit counts current drafts separately from adjudicated reviews and flags drafts whose case or conditions changed. Official scoring uses the adjudicated reviews.
+Each label record contains `case`, `case_sha256`, and `conditions`. Compute the case hash with `experiment.label_digest(experiment.load_case(case_directory))`. Each condition lists its expected events, with an empty array for an event-free comparison. For a context declared as `refactoring/different_file`, the condition names are `isolated`, `mixed/refactoring/different_file`, and `control/refactoring/different_file`.
 
 Each labeled event has a canonical `type`, an `origin` of `base` or `context`, and `evidence` mapping JSON pointers to exact scalar values in the event's CLI encoding. Use an instance-identifying path, declaration name or source position, and evidence on both sides for surviving entities. For pure additions or removals, use the side where the entity exists. A file rename has `/old_file` and `/current_file`. A grouped event identifies the group and its members. For a list of member names, supply the entire list of strings, which is matched regardless of order.
 
-Count each recognized edit once per affected entity. A declaration wholly introduced, removed, or relocated with its enclosing file or declaration is part of that enclosing event when it has no separate edit. For surviving entities, label every distinct observable edit, including co-occurring edits whose types differ from the case target. Use the written rubric and the source delta to resolve event identity. Read the production encoder for the representation of an entity. Preserve original reviews and document adjudication before opening miner predictions. If a label cannot be encoded unambiguously with available evidence, resolve the rubric or corpus case before freezing it.
+Count each recognized edit once per affected entity. A declaration wholly introduced, removed, or relocated with its enclosing file or declaration is part of that enclosing event when it has no separate edit. For surviving entities, label every distinct observable edit, including co-occurring edits whose types differ from the case target. Use the written rubric and the source delta to resolve event identity. Read the production encoder for the representation of an entity. Document decisions about overlapping expected events before scoring. If a label cannot be encoded unambiguously with available evidence, resolve the rubric or corpus case before freezing it.
 
 ## Run and verify
 
@@ -63,3 +61,16 @@ Append `--target changeAsyncSpecifier` to measure recall on only the reviewed ca
 Each expected event and prediction can match at most once. The report shows raw TP, FP, and FN counts and precision and recall by type and pooled across events. Precision uses all predictions. Recall uses all labeled events. A zero denominator is reported as undefined. Isolated estimates use a Wilson interval when each family contributes at most one observation. Other estimates use 1,000 case-family bootstrap replicates. Mixed comparisons resample the isolated and mixed results together, and the paired report includes a separate recall analysis for the designated target edit. An interval with too few defined bootstrap draws or zero observed bootstrap variation is reported as unavailable. The half-width check is descriptive for the sampled synthetic corpus. Precision depends on its mix of positives, near misses, and ordinary changes.
 
 A complete study requires reviewed coverage across the matrix, traceable results for every comparison, and reproduced score hashes. Report any sample-size shortfalls alongside the per-type results.
+
+### Verify the published scores
+
+Use the recorded corpus commit so the replay loads the exact scoring implementation pinned in the evaluation manifest. The replay reads the saved SwiftMiner outputs.
+
+```sh
+git worktree add --detach ../SwiftMinerEvaluationPinned 21f39d5108ec94bbca5e37a7e8ae2ce90936025a
+python3 -B results/call-detection-4d7817c/finalized-scores/rescore.py \
+  --dataset ../SwiftMinerEvaluationPinned --miner-repo ../SwiftMiner \
+  --run results/call-detection-4d7817c --output results/verification
+```
+
+Compare `scores_sha256` in `results/verification/report.json` with the value in the [published machine-readable scores](../../results/call-detection-4d7817c/finalized-scores/report.json).

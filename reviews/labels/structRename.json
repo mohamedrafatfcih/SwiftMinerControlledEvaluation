@@ -1,0 +1,461 @@
+[
+  {
+    "case": "add-a-struct-next-to-original",
+    "case_sha256": "96fb2691de8fc5d13a079f1fb8a09f98417436cfa33146933e9a2d213e1c8630",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "RouteLimit"
+          },
+          "origin": "base",
+          "type": "addStruct"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "RouteLimit"
+          },
+          "origin": "base",
+          "type": "addStruct"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "RouteLimit"
+          },
+          "origin": "base",
+          "type": "addStruct"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "RouteLimit"
+          },
+          "origin": "base",
+          "type": "addStruct"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "RouteLimit"
+          },
+          "origin": "base",
+          "type": "addStruct"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Map/Bounds.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "comment-map-bounds",
+    "case_sha256": "d29ab9a11e55cf87f1177adb129fdacc317d1cae019ce2185dd45107445a44b8",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Map/Bounds.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-boarding-slip",
+    "case_sha256": "c9eb7bd9d5b0e9f33f2f202c85bd2b2a6e9d4365ade4831907a2604b66697069",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/currentContent/name": "PlatformTicket",
+            "/oldContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/oldContent/name": "BoardingSlip"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/currentContent/name": "PlatformTicket",
+            "/oldContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/oldContent/name": "BoardingSlip"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/currentContent/name": "PlatformTicket",
+            "/oldContent/locationInfo/filePath": "Travel/Slip.swift",
+            "/oldContent/name": "BoardingSlip"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-different-tokens",
+    "case_sha256": "d14c68e97c1cacc017d7d8f96f06a18cf1297a2fbed6c77e03b5945fba5ff329",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Input/Tokens.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "IndentToken",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/name": "TabMarker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "LineToken",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/name": "RowMarker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "IndentToken",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/name": "TabMarker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "LineToken",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/name": "RowMarker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "IndentToken",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/name": "TabMarker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/currentContent/name": "LineToken",
+            "/oldContent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/name": "RowMarker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Input/Tokens.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Input/Tokens.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-nested-wharf-manifest",
+    "case_sha256": "0cf451413c8e22857c36e6c28a97e9b8b87fa7941f27f71ae77e9f9e768d0fda",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/currentContent/name": "WharfManifest",
+            "/oldContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/oldContent/name": "WharfList"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/currentContent/name": "WharfManifest",
+            "/oldContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/oldContent/name": "WharfList"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/currentContent/name": "WharfManifest",
+            "/oldContent/locationInfo/filePath": "Port/Shipment.swift",
+            "/oldContent/name": "WharfList"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Port/Shipment.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-one-of-two-registers",
+    "case_sha256": "a083f934d75bb9809fe5005642754284f58c480be946ad80d3c58bdbd2909e96",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/currentContent/name": "EntryTill",
+            "/oldContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/oldContent/name": "FrontTill"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/currentContent/name": "EntryTill",
+            "/oldContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/oldContent/name": "FrontTill"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/currentContent/name": "EntryTill",
+            "/oldContent/locationInfo/filePath": "Shop/Registers.swift",
+            "/oldContent/name": "FrontTill"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ]
+    }
+  }
+]

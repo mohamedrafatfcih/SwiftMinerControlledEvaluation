@@ -1,0 +1,466 @@
+[
+  {
+    "case": "draft_extractSupertype_ambiguous_candidates",
+    "case_sha256": "72f12fe51b7fff22679bba25bd576cdd7d13b670ee9b6455869025fefaecb7f6",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "PrimaryPlant",
+            "/movedFunctionNames": [
+              "primaryCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "PrimaryReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "PrimaryPlant",
+            "/movedFunctionNames": [
+              "primaryCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "PrimaryReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "PrimaryPlant",
+            "/movedFunctionNames": [
+              "primaryCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "PrimaryReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSupertype_clear_positive",
+    "case_sha256": "e6c80270038302088ee50dc08b8d17928479e9abfbee9a7e2ed5c825dc18d4b3",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "HarborPlant",
+            "/movedFunctionNames": [
+              "harborCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "HarborReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "HarborPlant",
+            "/movedFunctionNames": [
+              "harborCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "HarborReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "HarborPlant",
+            "/movedFunctionNames": [
+              "harborCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "HarborReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSupertype_multiple_instances",
+    "case_sha256": "9cc43c96d02b719bc2592bc97f4bcd6ed45a8c64c36a3fab31f90c75b403e8f6",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "OutboundPlant",
+            "/movedFunctionNames": [
+              "outboundCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "OutboundReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "InboundPlant",
+            "/movedFunctionNames": [
+              "inboundCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "InboundReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "OutboundPlant",
+            "/movedFunctionNames": [
+              "outboundCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "OutboundReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "InboundPlant",
+            "/movedFunctionNames": [
+              "inboundCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "InboundReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "OutboundPlant",
+            "/movedFunctionNames": [
+              "outboundCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "OutboundReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "InboundPlant",
+            "/movedFunctionNames": [
+              "inboundCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "InboundReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSupertype_near_miss",
+    "case_sha256": "45459406cd809dd9d9c9382d031923c9b56670cfd9283d037c6cb561ed57da27",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "6",
+            "/currentParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "6",
+            "/currentParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "6",
+            "/currentParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "6",
+            "/currentParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "6",
+            "/currentParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSupertype_negative_control",
+    "case_sha256": "ae6d6a8eef2263156673f2c9b7827803f9f03b02f03a9aa09d369c1e63a9a3a6",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/extractSupertype/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSupertype_realistic_variant",
+    "case_sha256": "14dc47e3ba1d4578dae307035c6ae0cb47a0b0e81618c574b44d43ba69909ce2",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "SurveyPlant",
+            "/movedFunctionNames": [
+              "surveyCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "SurveyReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "SurveyPlant",
+            "/movedFunctionNames": [
+              "surveyCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "SurveyReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "SurveyPlant",
+            "/movedFunctionNames": [
+              "surveyCapacity"
+            ],
+            "/sourceType/classDecl/_0/name": "SurveyReactor"
+          },
+          "origin": "base",
+          "type": "extractSupertype"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  }
+]

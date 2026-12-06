@@ -1,0 +1,607 @@
+[
+  {
+    "case": "draft_addGenericClause_ambiguous_candidates",
+    "case_sha256": "71881f5ec53180963d6da3453826400eca7a94d4397b1326f970d71c5486f14b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "primaryToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "primaryToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "primaryToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addGenericClause_clear_positive",
+    "case_sha256": "5b1c0de215c72824409533f3e3e54e8a75c876d5f127c8be028ea392a501957c",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "harborToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "harborToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "harborToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addGenericClause_multiple_instances",
+    "case_sha256": "49738b8dfde1331dcbc5bf68fca48952733376d428d5ea53777e34b0ca963cc1",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentContent/name": "outboundToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 3,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Receiving/Feature.swift",
+            "/currentContent/name": "inboundToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Receiving/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentContent/name": "outboundToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 3,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Receiving/Feature.swift",
+            "/currentContent/name": "inboundToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Receiving/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentContent/name": "outboundToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 3,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Receiving/Feature.swift",
+            "/currentContent/name": "inboundToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Receiving/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addGenericClause/Dispatch/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addGenericClause_near_miss",
+    "case_sha256": "7cba88ad36a89867ca4828701c3b3fad5c6653af4845c5983c93ec74df7054df",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addGenericClause_negative_control",
+    "case_sha256": "36109e16870a891f0803dff0818bba16cb0bbdc5d3fbf5967babce44234dee39",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addGenericClause/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addGenericClause_realistic_variant",
+    "case_sha256": "17e6b4c76708b8c206e2202d05c005b0ad1d9c01cd63df7c11e6cf1c3f83b88b",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 6,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 6
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentContent/name": "surveyToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 3,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentContent/name": "surveyToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 3,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/genericClause": "<T>",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentContent/name": "surveyToken"
+          },
+          "origin": "base",
+          "type": "addGenericClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "T.Type",
+            "/currentContent/label": "_",
+            "/currentContent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 3,
+            "/currentContent/name": "value",
+            "/currentContent/order": 0
+          },
+          "origin": "base",
+          "type": "addParameter"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 6,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addGenericClause/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 6
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

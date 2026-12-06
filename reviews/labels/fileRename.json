@@ -1,0 +1,391 @@
+[
+  {
+    "case": "copy-file-at-a-new-path",
+    "case_sha256": "56b90799759e8be60668b7caf4ef2f38ebab91267937a55fce3c3ab514e991fd",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/path": "Archive/Station.swift"
+          },
+          "origin": "base",
+          "type": "addFile"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/path": "Archive/Station.swift"
+          },
+          "origin": "base",
+          "type": "addFile"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/path": "Archive/Station.swift"
+          },
+          "origin": "base",
+          "type": "addFile"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "move-receipt-file-across-directories",
+    "case_sha256": "3d1121d64ed0b56b88b930a3dadf1aa0d5cccb865e1f653e821c187a1383c663",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_file": "Sales/Printing/ReceiptLine.swift",
+            "/old_file": "OldSales/ReceiptLine.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_file": "Sales/Printing/ReceiptLine.swift",
+            "/old_file": "OldSales/ReceiptLine.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "relocate-dispatch-checklist-with-context",
+    "case_sha256": "5aa20e3008f476e40956f59f69b89c7c4488ccb60e0f3f2ae614ba49db2e19c7",
+    "conditions": {
+      "control/ordinary/same_file": [],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Courier/StagingChecklist.swift",
+            "/current_case/name": "morning",
+            "/enum/name": "DispatchShift",
+            "/old_case/locationInfo/filePath": "Courier/StagingChecklist.swift",
+            "/old_case/name": "dawn"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_file": "Dispatch/ParcelChecklist.swift",
+            "/old_file": "Courier/StagingChecklist.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/current_file": "Dispatch/ParcelChecklist.swift",
+            "/old_file": "Courier/StagingChecklist.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_file": "Dispatch/ParcelChecklist.swift",
+            "/old_file": "Courier/StagingChecklist.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Dispatch/ParcelChecklist.swift",
+            "/current_case/name": "morning",
+            "/enum/name": "DispatchShift",
+            "/old_case/locationInfo/filePath": "Courier/StagingChecklist.swift",
+            "/old_case/name": "dawn"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-cabin-source-file",
+    "case_sha256": "458312dece3af12802fdbe3cc2bb17641c211c192c548c7b04e8007140a020cb",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_file": "Lodge/CabinPlacard.swift",
+            "/old_file": "Lodge/FrontDesk.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/current_file": "Lodge/CabinPlacard.swift",
+            "/old_file": "Lodge/FrontDesk.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-one-source-among-siblings",
+    "case_sha256": "1a80886d5c039a8008e7cf7f18c7f3b137efb95bf00970004fcf3028ef8356d1",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_file": "Survey/NorthGauge.swift",
+            "/old_file": "Survey/UpperGauge.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/current_file": "Survey/NorthGauge.swift",
+            "/old_file": "Survey/UpperGauge.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-ski-locker-declaration-in-place",
+    "case_sha256": "61e3f92b9070fff768e9490591c6bfeca3ffe48c527d53679f91d0ae120decdb",
+    "conditions": {
+      "control/ordinary/same_file": [],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"reserved\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/oldContent/0/value": "\"vacant\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Alpine/Locker.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/currentContent/name": "GearLocker",
+            "/oldContent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/oldContent/name": "SkiLocker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/currentContent/name": "GearLocker",
+            "/oldContent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/oldContent/name": "SkiLocker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/currentContent/name": "GearLocker",
+            "/oldContent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/oldContent/name": "SkiLocker"
+          },
+          "origin": "base",
+          "type": "structRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"reserved\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Alpine/Locker.swift",
+            "/oldContent/0/value": "\"vacant\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Alpine/Locker.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-two-source-files",
+    "case_sha256": "f2b4f83a8ed15c84d3725d5930561f3aeb7a9a490c3eb2f732135fa36af8cef2",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_file": "Garden/SeedGrade.swift",
+            "/old_file": "Garden/Stale.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        },
+        {
+          "evidence": {
+            "/current_file": "Survey/Gauges.swift",
+            "/old_file": "North.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_file": "Garden/SeedGrade.swift",
+            "/old_file": "Garden/Stale.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        },
+        {
+          "evidence": {
+            "/current_file": "Survey/Gauges.swift",
+            "/old_file": "North.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "unchanged-file-path-and-contents",
+    "case_sha256": "11d5c916869007c1fe335aadc7285f1193ef2a3e600d28fd01cf09c2799658ae",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ]
+    }
+  }
+]

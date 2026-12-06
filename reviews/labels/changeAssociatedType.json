@@ -1,0 +1,483 @@
+[
+  {
+    "case": "draft_changeAssociatedType_ambiguous_candidates",
+    "case_sha256": "4bd0450cd0d3f3301da97394224505f19c88cc1eff6a292d33b7d48c6a17010b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_changeAssociatedType_clear_positive",
+    "case_sha256": "a42a1af04deaed1760a0703288a1567df26fa24f7798d21af8ccafa1a23db440",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_changeAssociatedType_multiple_instances",
+    "case_sha256": "f5b7d6157f7a98e5981621ae1e3c6ffd06f0fefed801b909b97af4ebbceef619",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Receiving/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Receiving/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Receiving/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Receiving/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Receiving/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Receiving/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/changeAssociatedType/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_changeAssociatedType_near_miss",
+    "case_sha256": "c80a2a81bd66dff1b239522ff775c66154288da727c6813a6bd70e90f2b679db",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_changeAssociatedType_negative_control",
+    "case_sha256": "1421fe73dd4da8288b609484bcaf72a252f7e0a78840921e661cb3d777db64eb",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/changeAssociatedType/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_changeAssociatedType_realistic_variant",
+    "case_sha256": "4039eba644bd7c1274c31603b65904d8bef98f02d5aade5f069185322edb4ba0",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/inheritedTypes/0/name": "Equatable & Sendable",
+            "/currentContent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 1,
+            "/currentContent/name": "Event",
+            "/oldContent/inheritedTypes/0/name": "Equatable",
+            "/oldContent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/oldContent/name": "Event"
+          },
+          "origin": "base",
+          "type": "changeAssociatedType"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/changeAssociatedType/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

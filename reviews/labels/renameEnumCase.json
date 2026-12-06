@@ -1,0 +1,481 @@
+[
+  {
+    "case": "add-a-forage-state-without-renaming",
+    "case_sha256": "85cbe96b3ae3cedd560dd572f5b9146f4c64632dac242761b48dd9fba4697965",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Field/Forage.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Field/Forage.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/added_case/name": "harvested",
+            "/enum/name": "Forage"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/added_case/name": "harvested",
+            "/enum/name": "Forage"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/added_case/name": "harvested",
+            "/enum/name": "Forage"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/added_case/name": "harvested",
+            "/enum/name": "Forage"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/added_case/locationInfo/filePath": "Field/Forage.swift",
+            "/added_case/name": "harvested",
+            "/enum/name": "Forage"
+          },
+          "origin": "base",
+          "type": "addEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Field/Forage.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Field/Forage.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "comment-observatory-state",
+    "case_sha256": "33bba2b3de838c0561fd6a5b34d7db040070ab9084d110c8c8fb1a5a6e7436f0",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sky/Dome.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sky/Dome.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-a-ferry-state",
+    "case_sha256": "63e1aaa1b135e1941757193c9ce451e32c0e06b4452d84c733af9ac0bf858c81",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/current_case/name": "approaching",
+            "/enum/name": "FerryState",
+            "/old_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/old_case/name": "docking"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/current_case/name": "approaching",
+            "/enum/name": "FerryState",
+            "/old_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/old_case/name": "docking"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/current_case/name": "approaching",
+            "/enum/name": "FerryState",
+            "/old_case/locationInfo/filePath": "Port/Ferry.swift",
+            "/old_case/name": "docking"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-associated-compass-reading",
+    "case_sha256": "43efa5147c5612a64795b8798b2e95c073ca79d0972500fc435fef071a3f158a",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "heading",
+            "/enum/name": "Position",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/old_case/name": "bearing"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "heading",
+            "/enum/name": "Position",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/old_case/name": "bearing"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "heading",
+            "/enum/name": "Position",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/old_case/name": "bearing"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Travel/Position.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Travel/Position.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-case-with-same-named-neighbor",
+    "case_sha256": "19a84ffb22d75aed975e575698db06edc5997e8d7f7dd8b4b509aa02beaa0dbd",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/current_case/name": "capped",
+            "/enum/name": "Tube",
+            "/old_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/old_case/name": "sealed"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/current_case/name": "capped",
+            "/enum/name": "Tube",
+            "/old_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/old_case/name": "sealed"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/current_case/name": "capped",
+            "/enum/name": "Tube",
+            "/old_case/locationInfo/filePath": "Lab/Samples.swift",
+            "/old_case/name": "sealed"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "rename-cases-in-separate-enums",
+    "case_sha256": "1722dc6d84d794e9c44482837d2dd2981f114dfd1b7ccd24b5d16d9fb00aeef9",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Water/Meters.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Water/Meters.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "flowing",
+            "/enum/name": "Intake",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/old_case/name": "open"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "active",
+            "/enum/name": "Overflow",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/old_case/name": "tripped"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "flowing",
+            "/enum/name": "Intake",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/old_case/name": "open"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "active",
+            "/enum/name": "Overflow",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/old_case/name": "tripped"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "flowing",
+            "/enum/name": "Intake",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/old_case/name": "open"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Water/Meters.swift",
+            "/current_case/name": "active",
+            "/enum/name": "Overflow",
+            "/old_case/locationInfo/filePath": "Water/Meters.swift",
+            "/old_case/name": "tripped"
+          },
+          "origin": "base",
+          "type": "renameEnumCase"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Water/Meters.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Water/Meters.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

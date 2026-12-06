@@ -1,0 +1,546 @@
+[
+  {
+    "case": "draft_refactorToEnumExtension_ambiguous_candidates",
+    "case_sha256": "75fe1c6576bb91c964c685980343fc61f2dc5e7b6f9e1471223c010e8f6ea3ed",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "primaryIsGo"
+            ],
+            "/currentContent/dataType/name": "PrimarySignal",
+            "/oldContent/name": "PrimarySignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "primaryIsGo"
+            ],
+            "/currentContent/dataType/name": "PrimarySignal",
+            "/oldContent/name": "PrimarySignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "primaryIsGo"
+            ],
+            "/currentContent/dataType/name": "PrimarySignal",
+            "/oldContent/name": "PrimarySignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumExtension_clear_positive",
+    "case_sha256": "88e022243aa1e9997b02f1ee2e464e4ef85a59443c940ebb57ddc215fed49562",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "harborIsGo"
+            ],
+            "/currentContent/dataType/name": "HarborSignal",
+            "/oldContent/name": "HarborSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "harborIsGo"
+            ],
+            "/currentContent/dataType/name": "HarborSignal",
+            "/oldContent/name": "HarborSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "harborIsGo"
+            ],
+            "/currentContent/dataType/name": "HarborSignal",
+            "/oldContent/name": "HarborSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumExtension_multiple_instances",
+    "case_sha256": "a8aa79c25fa2db99f198b3c600850a1fd5ad3c5f3b8fd161fc79e5d1202f7979",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "outboundIsGo"
+            ],
+            "/currentContent/dataType/name": "OutboundSignal",
+            "/oldContent/name": "OutboundSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "inboundIsGo"
+            ],
+            "/currentContent/dataType/name": "InboundSignal",
+            "/oldContent/name": "InboundSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "outboundIsGo"
+            ],
+            "/currentContent/dataType/name": "OutboundSignal",
+            "/oldContent/name": "OutboundSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "inboundIsGo"
+            ],
+            "/currentContent/dataType/name": "InboundSignal",
+            "/oldContent/name": "InboundSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "outboundIsGo"
+            ],
+            "/currentContent/dataType/name": "OutboundSignal",
+            "/oldContent/name": "OutboundSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "inboundIsGo"
+            ],
+            "/currentContent/dataType/name": "InboundSignal",
+            "/oldContent/name": "InboundSignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumExtension_near_miss",
+    "case_sha256": "e31eb868f1864bd55c85949e93b9184a53f601026f57f90f81f50a57e55ee65d",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent": "!=",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent": "==",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "hold",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/reference/name": "go",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent": "!=",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent": "==",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "hold",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/reference/name": "go",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent": "!=",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent": "==",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "hold",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/reference/name": "go",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent": "!=",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent": "==",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "hold",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/reference/name": "go",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent": "!=",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent": "==",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "hold",
+            "/currentParent/expression/infixExpr/_0/leftOperand": "signal",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/reference/name": "go",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumExtension_negative_control",
+    "case_sha256": "6f6d49a10a1a9baecf6648b91a6eaca7c11887e7aa7377c4bf6dea008e91827d",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToEnumExtension_realistic_variant",
+    "case_sha256": "efc35153120918e8ea9119c34a79190fa8c80abe361df93600241ff23658b247",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "surveyIsGo"
+            ],
+            "/currentContent/dataType/name": "SurveySignal",
+            "/oldContent/name": "SurveySignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "surveyIsGo"
+            ],
+            "/currentContent/dataType/name": "SurveySignal",
+            "/oldContent/name": "SurveySignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/addedPropertyNames": [
+              "surveyIsGo"
+            ],
+            "/currentContent/dataType/name": "SurveySignal",
+            "/oldContent/name": "SurveySignal"
+          },
+          "origin": "base",
+          "type": "refactorToEnumExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToEnumExtension/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

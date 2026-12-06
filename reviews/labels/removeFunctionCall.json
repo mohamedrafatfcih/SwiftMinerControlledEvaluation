@@ -1,0 +1,523 @@
+[
+  {
+    "case": "draft_removeFunctionCall_ambiguous_candidates",
+    "case_sha256": "992ef627307f52803c50f50253997d37cf1758a2d5558f4ac2547996d881a8a8",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "primaryAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "primaryAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "primaryAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeFunctionCall_clear_positive",
+    "case_sha256": "ca067df5cf4c0b8435c98b0474fd0faa0f4f71f022d4505655b333da197acf7e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "harborAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "harborAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "harborAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeFunctionCall_multiple_instances",
+    "case_sha256": "f7f3906412d28e69930ba3c44743b5b830a65c8c0d81889bac8bd2f5b23788c9",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 6,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 6
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "outboundAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "inboundAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Receiving/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "outboundAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "inboundAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Receiving/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "outboundAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "inboundAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Receiving/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 6,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 6
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeFunctionCall_near_miss",
+    "case_sha256": "b33b7c908107b0f88adcf5b2221553bcb4a544893b89fd9aab0a10e5867e0173",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "9",
+            "/currentParent/call": "signalAudit",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/value": "7",
+            "/oldParent/call": "signalAudit",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "9",
+            "/currentParent/call": "signalAudit",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/value": "7",
+            "/oldParent/call": "signalAudit",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "9",
+            "/currentParent/call": "signalAudit",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/value": "7",
+            "/oldParent/call": "signalAudit",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "9",
+            "/currentParent/call": "signalAudit",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/value": "7",
+            "/oldParent/call": "signalAudit",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "9",
+            "/currentParent/call": "signalAudit",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/value": "7",
+            "/oldParent/call": "signalAudit",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeFunctionCall_negative_control",
+    "case_sha256": "33c13ed712fb9ccc843769997caece26ec8b052edbefeba9c6ee92354b4b1322",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeFunctionCall_realistic_variant",
+    "case_sha256": "78ce654a2ac05cc4e86a4cee26247c73e5ab2e7454b8f89dc60e93850aca59d9",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "surveyAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "surveyAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/oldContent/arguments/0/value": "7",
+            "/oldContent/call": "surveyAudit",
+            "/oldContent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/oldContent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeFunctionCall"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/removeFunctionCall/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

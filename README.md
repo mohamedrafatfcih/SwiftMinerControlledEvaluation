@@ -6,7 +6,7 @@ Each directory under `cases/` is one case. Its `before/` and `after/` trees hold
 
 The `case.json` manifest records the case ID, type, scenario, family, relative file lists, and context placement. Context replacement fragments are stored as `contexts/<kind>/<placement>/old.swift` and `new.swift`. The runner applies those fragments to the designated Swift file for mixed-edit and context-only comparisons.
 
-Review records in `reviews/` bind their labels to case hashes. Source edits require updated reviews before scoring. A few async-specifier cases are marked syntax-only.
+The scoring labels in `reviews/` bind each case to its exact Swift inputs. Source edits require updated labels before scoring. A few async-specifier cases are marked syntax-only.
 
 With both repositories checked out side by side, audit the dataset from this repository root:
 
@@ -24,4 +24,4 @@ The controlled evaluation covered **962 Swift cases** and **6,042 comparisons** 
 
 We defined the expected changes for all **962 Swift cases** before scoring the controlled evaluation. The labels cover **6,042 comparisons** across **1,120 required scenario cells**. Each comparison lists the expected refactoring types and the affected Swift entities. A comparison with no expected changes has an empty list.
 
-The [scoring labels](reviews/adjudicated/) identify the source evidence for each expected change. The runner checks that each label matches the exact case version and compares SwiftMiner’s predictions with the expected changes to calculate precision and recall. The `audit` command verifies label coverage.
+The [scoring labels](reviews/labels/) identify the source evidence for each expected change. The runner checks that each label matches the exact case version and compares SwiftMiner’s predictions with the expected changes to calculate precision and recall. The `audit` command verifies label coverage.

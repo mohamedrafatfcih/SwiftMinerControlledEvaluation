@@ -1,0 +1,634 @@
+[
+  {
+    "case": "draft_removeMemberAccess_ambiguous_candidates",
+    "case_sha256": "aa973a8a0675c2a164efa502aa3b7c94ce22028b3195baea4ed089a5ad3c5584",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeMemberAccess_clear_positive",
+    "case_sha256": "516713c2515ca66f55444cdf545df32a5228fbbb6d83f013a6694cba0bf2a830",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeMemberAccess_multiple_instances",
+    "case_sha256": "01f9f7b9d8d3ff8fd5cdad105c83d2565abd000afdcc90524422257c36f87053",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeMemberAccess_near_miss",
+    "case_sha256": "c948b2b266501c95cdf68958eec04887f89f68068311166437cecbf4550d6135",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent": [
+              "first"
+            ],
+            "/currentParent/arguments/0/value": "tray.first as Any",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceMemberAccess"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent": [
+              "first"
+            ],
+            "/currentParent/arguments/0/value": "tray.first as Any",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceMemberAccess"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent": [
+              "first"
+            ],
+            "/currentParent/arguments/0/value": "tray.first as Any",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceMemberAccess"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent": [
+              "first"
+            ],
+            "/currentParent/arguments/0/value": "tray.first as Any",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent": [
+              "first"
+            ],
+            "/currentParent/arguments/0/value": "tray.first as Any",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeMemberAccess_negative_control",
+    "case_sha256": "1fbca4c9a07d4cc574c51d9593449322a1a16197d9760dc4004cf24485bbf49f",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 5,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 5
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 7,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 5
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_removeMemberAccess_realistic_variant",
+    "case_sha256": "6538a7cedbd507dbbd91a34037d9ba7fe6dce296aa3ebf9d04f4adf9b241e99f",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentParent/arguments/0/value": "tray",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldContent": [
+              "count"
+            ],
+            "/oldParent/arguments/0/value": "tray.count",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "removeMemberAccess"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/removeMemberAccess/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

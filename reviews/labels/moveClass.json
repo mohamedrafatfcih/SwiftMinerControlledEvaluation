@@ -1,0 +1,430 @@
+[
+  {
+    "case": "draft_moveClass_ambiguous_candidates",
+    "case_sha256": "857cb8781c144c8295763384511d29c733c0524656b35479aeacd0abd58c7d21",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentContent/name": "PrimaryMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Legacy/Origin.swift",
+            "/oldContent/name": "PrimaryMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentContent/name": "PrimaryMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Legacy/Origin.swift",
+            "/oldContent/name": "PrimaryMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentContent/name": "PrimaryMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Legacy/Origin.swift",
+            "/oldContent/name": "PrimaryMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveClass_clear_positive",
+    "case_sha256": "17acbac3f22f104b50956125d6bba6030b07ae8aaa87c76d2c6c3ae3897ab547",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentContent/name": "HarborMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Legacy/Origin.swift",
+            "/oldContent/name": "HarborMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentContent/name": "HarborMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Legacy/Origin.swift",
+            "/oldContent/name": "HarborMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentContent/name": "HarborMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Legacy/Origin.swift",
+            "/oldContent/name": "HarborMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveClass_multiple_instances",
+    "case_sha256": "fdca0d7431be6f8b2978b9e8bf3cf81b301415ec02c1a14cd0bdf0cb6b714e12",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift",
+            "/currentContent/name": "OutboundMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Dispatch/Legacy/Origin.swift",
+            "/oldContent/name": "OutboundMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Receiving/Components/Registry.swift",
+            "/currentContent/name": "InboundMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Receiving/Legacy/Origin.swift",
+            "/oldContent/name": "InboundMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift",
+            "/currentContent/name": "OutboundMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Dispatch/Legacy/Origin.swift",
+            "/oldContent/name": "OutboundMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Receiving/Components/Registry.swift",
+            "/currentContent/name": "InboundMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Receiving/Legacy/Origin.swift",
+            "/oldContent/name": "InboundMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift",
+            "/currentContent/name": "OutboundMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Dispatch/Legacy/Origin.swift",
+            "/oldContent/name": "OutboundMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Receiving/Components/Registry.swift",
+            "/currentContent/name": "InboundMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Receiving/Legacy/Origin.swift",
+            "/oldContent/name": "InboundMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/moveClass/Dispatch/Components/Registry.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveClass_near_miss",
+    "case_sha256": "faa59486dd51a22dff89c82e285de13e3cea724e1d7e28b321806feef5486c35",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveClass_negative_control",
+    "case_sha256": "402368d7925818da4355f3d1b3091d2d33d05bc2363de11ead8795418822224e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/moveClass/Components/Registry.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveClass_realistic_variant",
+    "case_sha256": "230e21a9138024179c057eb32efdef4e2c5dd458dfe96efbc4123ae80b0cd409",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Features/Coast/Components/Registry.swift",
+            "/currentContent/name": "SurveyMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Features/Coast/Legacy/Origin.swift",
+            "/oldContent/name": "SurveyMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Features/Coast/Components/Registry.swift",
+            "/currentContent/name": "SurveyMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Features/Coast/Legacy/Origin.swift",
+            "/oldContent/name": "SurveyMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveClass/Features/Coast/Components/Registry.swift",
+            "/currentContent/name": "SurveyMeter",
+            "/oldContent/locationInfo/filePath": "Sources/moveClass/Features/Coast/Legacy/Origin.swift",
+            "/oldContent/name": "SurveyMeter"
+          },
+          "origin": "base",
+          "type": "moveClass"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,519 @@
+[
+  {
+    "case": "draft_replaceAccessors_ambiguous_candidates",
+    "case_sha256": "efdd816a4a7c51a272835dbff27888d930b41dc7790602ee12083263e9c832a3",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "primaryValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "primaryValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "primaryValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "primaryValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "primaryValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "primaryValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_replaceAccessors_clear_positive",
+    "case_sha256": "bf37b3c914f75eca95dc4a3c44481e4b3169c71c169c7cd871c69a57ee236f15",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "harborValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "harborValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "harborValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "harborValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "harborValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "harborValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_replaceAccessors_multiple_instances",
+    "case_sha256": "b39c4908a565cb18e966ef2918326c5a745d024728d9e3afcf5991d79c9dd02f",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/currentParent/name": "outboundValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/oldParent/name": "outboundValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Receiving/Feature.swift",
+            "/currentParent/name": "inboundValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Receiving/Feature.swift",
+            "/oldParent/name": "inboundValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/currentParent/name": "outboundValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/oldParent/name": "outboundValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Receiving/Feature.swift",
+            "/currentParent/name": "inboundValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Receiving/Feature.swift",
+            "/oldParent/name": "inboundValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/currentParent/name": "outboundValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/oldParent/name": "outboundValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Receiving/Feature.swift",
+            "/currentParent/name": "inboundValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Receiving/Feature.swift",
+            "/oldParent/name": "inboundValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/replaceAccessors/Dispatch/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_replaceAccessors_near_miss",
+    "case_sha256": "1365a90d5e6c4408c9d5c889a9d34d897ab073c7978ff635b7c1fa6b2d618dcb",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "2",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "signalValue",
+            "/oldContent/value/other/_0": "1",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "signalValue"
+          },
+          "origin": "base",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "2",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "signalValue",
+            "/oldContent/value/other/_0": "1",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "signalValue"
+          },
+          "origin": "base",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "2",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "signalValue",
+            "/oldContent/value/other/_0": "1",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "signalValue"
+          },
+          "origin": "base",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "2",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "signalValue",
+            "/oldContent/value/other/_0": "1",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "signalValue"
+          },
+          "origin": "base",
+          "type": "replaceInitializerClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "2",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/currentParent/name": "signalValue",
+            "/oldContent/value/other/_0": "1",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldParent/name": "signalValue"
+          },
+          "origin": "base",
+          "type": "replaceInitializerClause"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_replaceAccessors_negative_control",
+    "case_sha256": "487858a057a71849e8771bf2523656a7e251fdc03362af8d46b376a5d950dee5",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/replaceAccessors/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_replaceAccessors_realistic_variant",
+    "case_sha256": "b3b69a23f87fff7b8d289122edc853839d87784a40ac316b7c266664d3c35a5a",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/currentParent/name": "surveyValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/oldParent/name": "surveyValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/currentParent/name": "surveyValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/oldParent/name": "surveyValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/modifier": "didSet",
+            "/currentParent/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/currentParent/name": "surveyValue",
+            "/oldContent/0/modifier": "willSet",
+            "/oldParent/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/oldParent/name": "surveyValue"
+          },
+          "origin": "base",
+          "type": "replaceAccessors"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/replaceAccessors/Features/Coast/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  }
+]

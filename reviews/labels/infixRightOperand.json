@@ -1,0 +1,487 @@
+[
+  {
+    "case": "draft_infixRightOperand_ambiguous_candidates",
+    "case_sha256": "832326003a79a767b7dfa4499d530921b0d4edb83cffd7afec05a8f572e0eb9e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_infixRightOperand_clear_positive",
+    "case_sha256": "b6c593b61c8d1658eb54feea915303555e242f5d761d602fc8b4094220fc9cdc",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_infixRightOperand_multiple_instances",
+    "case_sha256": "6ed359608700338a558205c8a54f0d6a0564e60062c7c831a8ed9eaae7d677d3",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Receiving/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Receiving/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Receiving/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Receiving/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Receiving/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Receiving/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Dispatch/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_infixRightOperand_near_miss",
+    "case_sha256": "7bc6c86d3069c8ff3d611ba54957bc113c1e75b2e70e4f1b294b1eef09dcc527",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent": "-",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent": "+",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent": "-",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent": "+",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent": "-",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent": "+",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent": "-",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent": "+",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent": "-",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent": "+",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixOperator"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_infixRightOperand_negative_control",
+    "case_sha256": "36096181580e8b9f6afd2acdd0bd73af7f7046e04f442d9653b650efcb7bfcf7",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_infixRightOperand_realistic_variant",
+    "case_sha256": "11ec4002d4bf01354a665eb34da3be34a109977a01a0553b1ca8d5772e05f797",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/reference/name": "c",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift",
+            "/oldContent/reference/name": "b",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/infixRightOperand/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

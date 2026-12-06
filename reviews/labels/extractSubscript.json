@@ -1,0 +1,458 @@
+[
+  {
+    "case": "draft_extractSubscript_ambiguous_candidates",
+    "case_sha256": "cec3452a15383dde058234731403169f0da652ef4261a798162fd8779d2b42ad",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "primaryRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "primaryRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "primaryRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubscript_clear_positive",
+    "case_sha256": "536823915c19fc341ceba304dac39a4a6f3966f65d8f2dc3f540d0dc1c4adf0b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "harborRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "harborRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "harborRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubscript_multiple_instances",
+    "case_sha256": "97ec81f1cb5a03a8b0af5fa208cb6fdbc7dfe2d179bcf3fb71a731de2aaf6dcc",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "outboundRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "inboundRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "outboundRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "inboundRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "outboundRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "inboundRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubscript_near_miss",
+    "case_sha256": "57fae72aedc2bfb2d4c5f2080cc7b63b7ae45a8554dbf342e961c13d45a724cb",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/currentParent/name": "normalized",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldParent/name": "normalized"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/currentParent/name": "normalized",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldParent/name": "normalized"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/currentParent/name": "normalized",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldParent/name": "normalized"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/currentParent/name": "normalized",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldParent/name": "normalized"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/currentParent/name": "normalized",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldParent/name": "normalized"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubscript/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubscript_negative_control",
+    "case_sha256": "73940dfda1610975a42b53a637e827753276580cee6c64be748eda6c10e1576e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/extractSubscript/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubscript_realistic_variant",
+    "case_sha256": "384418ef6fd9fd5393888e9d7c19c3c0aeb9f003c907f261c0c4cef5a11dc8e7",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "surveyRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "surveyRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "subscript",
+            "/extracted_element/parameters/0/name": "day",
+            "/extractionParent/name": "surveyRead"
+          },
+          "origin": "base",
+          "type": "extractSubscript"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  }
+]

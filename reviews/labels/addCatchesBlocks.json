@@ -1,0 +1,566 @@
+[
+  {
+    "case": "draft_addCatchesBlocks_ambiguous_candidates",
+    "case_sha256": "566460873ea41650d1c5e18a5f0cba323e1ded34de4fd9c1bfe50752b18d783a",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "PrimaryFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/0/locationInfo/location/startLine": 2,
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "PrimaryFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/0/locationInfo/location/startLine": 2,
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "PrimaryFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/0/locationInfo/location/startLine": 2,
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addCatchesBlocks_clear_positive",
+    "case_sha256": "af05262b8c64fd7a8b618f4053e2f36f652a8a82e173c3bf847d06725fe8f146",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "HarborFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "HarborFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "HarborFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addCatchesBlocks_multiple_instances",
+    "case_sha256": "29d909e7fbc70914f5b30383fe291f34561089390edd2601a37d0f7325882a91",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 7,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 7
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "OutboundFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 4,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 4
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "InboundFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "OutboundFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 4,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 4
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "InboundFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "OutboundFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 4,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 4
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "InboundFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 7,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 7
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addCatchesBlocks_near_miss",
+    "case_sha256": "3919677c184de8c3b5c3b007fe8843f9dddfac341de44a4f626c49e0792ba4fb",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/arguments/0/value": "\"done\"",
+            "/currentContent/call": "print",
+            "/currentContent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/arguments/0/value": "\"done\"",
+            "/currentContent/call": "print",
+            "/currentContent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/arguments/0/value": "\"done\"",
+            "/currentContent/call": "print",
+            "/currentContent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addFunctionCall"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/arguments/0/value": "\"done\"",
+            "/currentContent/call": "print",
+            "/currentContent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addFunctionCall"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/arguments/0/value": "\"done\"",
+            "/currentContent/call": "print",
+            "/currentContent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentContent/locationInfo/location/startLine": 2
+          },
+          "origin": "base",
+          "type": "addFunctionCall"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addCatchesBlocks_negative_control",
+    "case_sha256": "f1784f2d312ddf8eba723e0c304677c374468a08f9378aca55cddb24b16be754",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addCatchesBlocks_realistic_variant",
+    "case_sha256": "96c0f1c88337c95f111ab324e29c3c5552e192895c070f8e2d806268cfc15966",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "SurveyFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 4,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 4
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "SurveyFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 4,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 4
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/catchPatterns": [
+              "SurveyFault.offline"
+            ],
+            "/currentContent/0/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 4,
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 4
+          },
+          "origin": "base",
+          "type": "addCatchesBlocks"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addCatchesBlocks/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

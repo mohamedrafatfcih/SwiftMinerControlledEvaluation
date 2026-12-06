@@ -1,0 +1,485 @@
+[
+  {
+    "case": "draft_extractAndMoveFunction_ambiguous_candidates",
+    "case_sha256": "67dc4d3b0c16921b2cdb11d0a4221ef3443aed08a261cb9b087f7418824d0a3d",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "primaryRequired",
+            "/extractionParent/name": "primaryPack",
+            "/sourceOwner/structDecl/_0/name": "PrimaryBay",
+            "/targetOwner/structDecl/_0/name": "PrimaryCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "primaryRequired",
+            "/extractionParent/name": "primaryPack",
+            "/sourceOwner/structDecl/_0/name": "PrimaryBay",
+            "/targetOwner/structDecl/_0/name": "PrimaryCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "primaryRequired",
+            "/extractionParent/name": "primaryPack",
+            "/sourceOwner/structDecl/_0/name": "PrimaryBay",
+            "/targetOwner/structDecl/_0/name": "PrimaryCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractAndMoveFunction_clear_positive",
+    "case_sha256": "d293ef27f075742dd476f569d283adcdbf205cf81e883a71ca06f87356118e20",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "harborRequired",
+            "/extractionParent/name": "harborPack",
+            "/sourceOwner/structDecl/_0/name": "HarborBay",
+            "/targetOwner/structDecl/_0/name": "HarborCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "harborRequired",
+            "/extractionParent/name": "harborPack",
+            "/sourceOwner/structDecl/_0/name": "HarborBay",
+            "/targetOwner/structDecl/_0/name": "HarborCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "harborRequired",
+            "/extractionParent/name": "harborPack",
+            "/sourceOwner/structDecl/_0/name": "HarborBay",
+            "/targetOwner/structDecl/_0/name": "HarborCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractAndMoveFunction_multiple_instances",
+    "case_sha256": "4eb58b3d584e48d90aa805600196290104a7d184427ea170d85b11a04a07dc6e",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "outboundRequired",
+            "/extractionParent/name": "outboundPack",
+            "/sourceOwner/structDecl/_0/name": "OutboundBay",
+            "/targetOwner/structDecl/_0/name": "OutboundCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/extractedFunction/name": "inboundRequired",
+            "/extractionParent/name": "inboundPack",
+            "/sourceOwner/structDecl/_0/name": "InboundBay",
+            "/targetOwner/structDecl/_0/name": "InboundCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "outboundRequired",
+            "/extractionParent/name": "outboundPack",
+            "/sourceOwner/structDecl/_0/name": "OutboundBay",
+            "/targetOwner/structDecl/_0/name": "OutboundCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/extractedFunction/name": "inboundRequired",
+            "/extractionParent/name": "inboundPack",
+            "/sourceOwner/structDecl/_0/name": "InboundBay",
+            "/targetOwner/structDecl/_0/name": "InboundCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "outboundRequired",
+            "/extractionParent/name": "outboundPack",
+            "/sourceOwner/structDecl/_0/name": "OutboundBay",
+            "/targetOwner/structDecl/_0/name": "OutboundCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/extractedFunction/name": "inboundRequired",
+            "/extractionParent/name": "inboundPack",
+            "/sourceOwner/structDecl/_0/name": "InboundBay",
+            "/targetOwner/structDecl/_0/name": "InboundCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractAndMoveFunction_near_miss",
+    "case_sha256": "3c0de7077ddcefbf8d4c76996ce20eeb2e85658d4063a4e338fef1bbd2ca41b3",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "5",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "trays",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "trays"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "5",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "trays",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "trays"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "5",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "trays",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "trays"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "5",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "trays",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "trays"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "5",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "trays",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "trays"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractAndMoveFunction_negative_control",
+    "case_sha256": "0e5baf0a00a6b8b582503b48ddab5b6ed031e3612aff1610b9f8232bea38e19a",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractAndMoveFunction/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractAndMoveFunction_realistic_variant",
+    "case_sha256": "c3a2dc05df8a5b52c862fc5e02a3c2996c7b99e1d538489a5be725175a07851a",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "surveyRequired",
+            "/extractionParent/name": "surveyPack",
+            "/sourceOwner/structDecl/_0/name": "SurveyBay",
+            "/targetOwner/structDecl/_0/name": "SurveyCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "surveyRequired",
+            "/extractionParent/name": "surveyPack",
+            "/sourceOwner/structDecl/_0/name": "SurveyBay",
+            "/targetOwner/structDecl/_0/name": "SurveyCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extractedFunction/name": "surveyRequired",
+            "/extractionParent/name": "surveyPack",
+            "/sourceOwner/structDecl/_0/name": "SurveyBay",
+            "/targetOwner/structDecl/_0/name": "SurveyCapacity"
+          },
+          "origin": "base",
+          "type": "extractAndMoveFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

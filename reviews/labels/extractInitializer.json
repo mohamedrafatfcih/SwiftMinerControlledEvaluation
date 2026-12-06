@@ -1,0 +1,466 @@
+[
+  {
+    "case": "draft_extractInitializer_ambiguous_candidates",
+    "case_sha256": "94e1525e6e232864a1f88e30990ac91d3b59bb0cf3d42bd541f9ae50820caf84",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "primaryMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "primaryMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "primaryMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractInitializer_clear_positive",
+    "case_sha256": "1ef766d0b7f57f08fe47ae64368e64b8bdaa866fdaf07b1dc143355b8df77ad6",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "harborMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "harborMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "harborMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractInitializer_multiple_instances",
+    "case_sha256": "3981c73253e41e5dd815dabe0add33cb22559e5a0be63605e348a681ff077334",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "outboundMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "inboundMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "outboundMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "inboundMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "outboundMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "inboundMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractInitializer_near_miss",
+    "case_sha256": "2fd03445d3512ce05894bb7414b749595f056ff117b1a1bafd8bef0b275fd215",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "4",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/currentParent/name": "padded",
+            "/oldContent/other/_0": "2",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldParent/name": "padded"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "4",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/currentParent/name": "padded",
+            "/oldContent/other/_0": "2",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldParent/name": "padded"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "4",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/currentParent/name": "padded",
+            "/oldContent/other/_0": "2",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldParent/name": "padded"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "4",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/currentParent/name": "padded",
+            "/oldContent/other/_0": "2",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldParent/name": "padded"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "4",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/currentParent/name": "padded",
+            "/oldContent/other/_0": "2",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldParent/name": "padded"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractInitializer_negative_control",
+    "case_sha256": "1bdecac4f44b37d448ab2c42a46d5f0d6a23e8e76a41bc1f3d3eff48d8addb64",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractInitializer_realistic_variant",
+    "case_sha256": "47830e3b937e0a2da6258f19d132f458df214f462e801d280ad1e215d353737a",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "surveyMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "surveyMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extracted_element/name": "init",
+            "/extracted_element/parameters/0/name": "units",
+            "/extractionParent/name": "surveyMakeCrate"
+          },
+          "origin": "base",
+          "type": "extractInitializer"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractInitializer/Features/Coast/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractInitializer/Features/Coast/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  }
+]

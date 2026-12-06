@@ -1,0 +1,490 @@
+[
+  {
+    "case": "draft_extractSubtype_ambiguous_candidates",
+    "case_sha256": "80b950415ff4f4cac3008a2cbaf5814657bff8de3c72fcb9617bb9dbce8aff6c",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "PrimaryCargoVessel",
+            "/movedFunctionNames": [
+              "primaryUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "PrimaryVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "PrimaryCargoVessel",
+            "/movedFunctionNames": [
+              "primaryUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "PrimaryVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "PrimaryCargoVessel",
+            "/movedFunctionNames": [
+              "primaryUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "PrimaryVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubtype_clear_positive",
+    "case_sha256": "49bb5e9066055a2bdcbda681b36f1e1933333bdbe631194df5dc5eb138e0b7e0",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "HarborCargoVessel",
+            "/movedFunctionNames": [
+              "harborUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "HarborVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "HarborCargoVessel",
+            "/movedFunctionNames": [
+              "harborUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "HarborVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "HarborCargoVessel",
+            "/movedFunctionNames": [
+              "harborUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "HarborVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubtype_multiple_instances",
+    "case_sha256": "06037a6937d898fbe8d12802b0866a24fb2018561f12c1996622576c8eea5274",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "OutboundCargoVessel",
+            "/movedFunctionNames": [
+              "outboundUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "OutboundVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "InboundCargoVessel",
+            "/movedFunctionNames": [
+              "inboundUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "InboundVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "OutboundCargoVessel",
+            "/movedFunctionNames": [
+              "outboundUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "OutboundVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "InboundCargoVessel",
+            "/movedFunctionNames": [
+              "inboundUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "InboundVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "OutboundCargoVessel",
+            "/movedFunctionNames": [
+              "outboundUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "OutboundVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "InboundCargoVessel",
+            "/movedFunctionNames": [
+              "inboundUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "InboundVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubtype_near_miss",
+    "case_sha256": "833172f00a8765fb248ab79ff0285ac4802d41cb06ba62e7ebdb277b1292016f",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "7",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "7",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "7",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "7",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "7",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldContent/other/_0": "5",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubtype_negative_control",
+    "case_sha256": "10d8c9ca502e156d1eb208f592dcd3a6227b60cb0237af3afdaf957b2181f4b0",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/extractSubtype/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_extractSubtype_realistic_variant",
+    "case_sha256": "df8d6865f5e1ba4e287c0a3e69560e503011df7d4dd5e05e3452e40ed7fb4c78",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "SurveyCargoVessel",
+            "/movedFunctionNames": [
+              "surveyUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "SurveyVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "SurveyCargoVessel",
+            "/movedFunctionNames": [
+              "surveyUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "SurveyVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/extractedType/classDecl/_0/name": "SurveyCargoVessel",
+            "/movedFunctionNames": [
+              "surveyUnload"
+            ],
+            "/sourceType/classDecl/_0/name": "SurveyVessel"
+          },
+          "origin": "base",
+          "type": "extractSubtype"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

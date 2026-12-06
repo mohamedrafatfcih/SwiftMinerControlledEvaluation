@@ -1,0 +1,392 @@
+[
+  {
+    "case": "draft_addEnum_ambiguous_candidates",
+    "case_sha256": "52ed3ffc49e150128598503432a2222797466badf29ca5bc9970fa5d1f67b69a",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "PrimaryExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "PrimaryExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "PrimaryExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnum_clear_positive",
+    "case_sha256": "c1126b4678ba925655eb5d7e6086c3c3ec58302e31a440d4058b1d3c4783c722",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "HarborExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "HarborExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "HarborExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnum_multiple_instances",
+    "case_sha256": "b1c6a32a4eae36f88e9d824e2d8dadfd3eeed372f2c9b2e84a223fa35c4eccbc",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/currentContent/name": "OutboundExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Receiving/Feature.swift",
+            "/currentContent/name": "InboundExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/currentContent/name": "OutboundExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Receiving/Feature.swift",
+            "/currentContent/name": "InboundExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/currentContent/name": "OutboundExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Receiving/Feature.swift",
+            "/currentContent/name": "InboundExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/addEnum/Dispatch/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnum_near_miss",
+    "case_sha256": "c915c775ca8f8ea4b285034571f0f6c56fcc0cc596c85d4a383ea7d7dab3ddde",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnum_negative_control",
+    "case_sha256": "86782afb3a6e5b48ccbbaa41105428023e76ecb29e8ca1dd3a1d486bdc1e61c9",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addEnum/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addEnum_realistic_variant",
+    "case_sha256": "b88665180559eb3bce18303dd7291566e83eb727fcf595c313f751b77722ea83",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/currentContent/name": "SurveyExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/currentContent/name": "SurveyExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/currentContent/name": "SurveyExposure"
+          },
+          "origin": "base",
+          "type": "addEnum"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/addEnum/Features/Coast/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  }
+]

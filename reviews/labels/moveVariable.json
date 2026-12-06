@@ -1,0 +1,406 @@
+[
+  {
+    "case": "draft_moveVariable_ambiguous_candidates",
+    "case_sha256": "78435046c389bab7415cd2bc0330616a1161d3a0c49849b2b1b1ae3dd17143cb",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryThreshold",
+            "/oldContent/name": "primaryThreshold",
+            "/sourceOwner/structDecl/_0/name": "PrimarySatellite",
+            "/targetOwner/structDecl/_0/name": "PrimaryStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryThreshold",
+            "/oldContent/name": "primaryThreshold",
+            "/sourceOwner/structDecl/_0/name": "PrimarySatellite",
+            "/targetOwner/structDecl/_0/name": "PrimaryStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryThreshold",
+            "/oldContent/name": "primaryThreshold",
+            "/sourceOwner/structDecl/_0/name": "PrimarySatellite",
+            "/targetOwner/structDecl/_0/name": "PrimaryStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveVariable_clear_positive",
+    "case_sha256": "930e2f88354233de42ca97d5c1408411e7c91abf9da5d29c6150386cfc1b636b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborThreshold",
+            "/oldContent/name": "harborThreshold",
+            "/sourceOwner/structDecl/_0/name": "HarborSatellite",
+            "/targetOwner/structDecl/_0/name": "HarborStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborThreshold",
+            "/oldContent/name": "harborThreshold",
+            "/sourceOwner/structDecl/_0/name": "HarborSatellite",
+            "/targetOwner/structDecl/_0/name": "HarborStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborThreshold",
+            "/oldContent/name": "harborThreshold",
+            "/sourceOwner/structDecl/_0/name": "HarborSatellite",
+            "/targetOwner/structDecl/_0/name": "HarborStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveVariable_multiple_instances",
+    "case_sha256": "79ab4e93cf21c3a800492bbef278757bca2d96b06aa32e12bf924eacf02bad55",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundThreshold",
+            "/oldContent/name": "outboundThreshold",
+            "/sourceOwner/structDecl/_0/name": "OutboundSatellite",
+            "/targetOwner/structDecl/_0/name": "OutboundStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundThreshold",
+            "/oldContent/name": "inboundThreshold",
+            "/sourceOwner/structDecl/_0/name": "InboundSatellite",
+            "/targetOwner/structDecl/_0/name": "InboundStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundThreshold",
+            "/oldContent/name": "outboundThreshold",
+            "/sourceOwner/structDecl/_0/name": "OutboundSatellite",
+            "/targetOwner/structDecl/_0/name": "OutboundStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundThreshold",
+            "/oldContent/name": "inboundThreshold",
+            "/sourceOwner/structDecl/_0/name": "InboundSatellite",
+            "/targetOwner/structDecl/_0/name": "InboundStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundThreshold",
+            "/oldContent/name": "outboundThreshold",
+            "/sourceOwner/structDecl/_0/name": "OutboundSatellite",
+            "/targetOwner/structDecl/_0/name": "OutboundStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundThreshold",
+            "/oldContent/name": "inboundThreshold",
+            "/sourceOwner/structDecl/_0/name": "InboundSatellite",
+            "/targetOwner/structDecl/_0/name": "InboundStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveVariable_near_miss",
+    "case_sha256": "9a116dec997929bc9774f7fed9b03f4edae8d53b6d803b5f75dbe525e91f1e1b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveVariable_negative_control",
+    "case_sha256": "7536b2ee56fa97fcc8a1c22f97f0d3c1fa3d1446a86c9e86abbd054157c18185",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/moveVariable/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_moveVariable_realistic_variant",
+    "case_sha256": "b6b5b62a5cf4d9723f5f12c6ba53221bfb33525ce4e64ef0bd9a0b0f7b23c56d",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyThreshold",
+            "/oldContent/name": "surveyThreshold",
+            "/sourceOwner/structDecl/_0/name": "SurveySatellite",
+            "/targetOwner/structDecl/_0/name": "SurveyStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyThreshold",
+            "/oldContent/name": "surveyThreshold",
+            "/sourceOwner/structDecl/_0/name": "SurveySatellite",
+            "/targetOwner/structDecl/_0/name": "SurveyStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyThreshold",
+            "/oldContent/name": "surveyThreshold",
+            "/sourceOwner/structDecl/_0/name": "SurveySatellite",
+            "/targetOwner/structDecl/_0/name": "SurveyStation"
+          },
+          "origin": "base",
+          "type": "moveVariable"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  }
+]

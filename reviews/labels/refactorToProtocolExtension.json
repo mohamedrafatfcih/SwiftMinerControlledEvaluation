@@ -1,0 +1,515 @@
+[
+  {
+    "case": "draft_refactorToProtocolExtension_ambiguous_candidates",
+    "case_sha256": "25777f37bc0021584fde76d61f3ef6ad219ef0ac81d32774a92de36577026c37",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "PrimaryAnnounceable",
+            "/movedFunctionNames": [
+              "primarySay"
+            ],
+            "/oldContent/0/name": "primarySay",
+            "/sourceTypes/0/structDecl/_0/name": "PrimaryMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "PrimaryAnnounceable",
+            "/movedFunctionNames": [
+              "primarySay"
+            ],
+            "/oldContent/0/name": "primarySay",
+            "/sourceTypes/0/structDecl/_0/name": "PrimaryMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "PrimaryAnnounceable",
+            "/movedFunctionNames": [
+              "primarySay"
+            ],
+            "/oldContent/0/name": "primarySay",
+            "/sourceTypes/0/structDecl/_0/name": "PrimaryMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToProtocolExtension_clear_positive",
+    "case_sha256": "504bd05ad9379289ce9f522dc50b6d26ea9146d67485ab9cc8293aac76b52525",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "HarborAnnounceable",
+            "/movedFunctionNames": [
+              "harborSay"
+            ],
+            "/oldContent/0/name": "harborSay",
+            "/sourceTypes/0/structDecl/_0/name": "HarborMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "HarborAnnounceable",
+            "/movedFunctionNames": [
+              "harborSay"
+            ],
+            "/oldContent/0/name": "harborSay",
+            "/sourceTypes/0/structDecl/_0/name": "HarborMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "HarborAnnounceable",
+            "/movedFunctionNames": [
+              "harborSay"
+            ],
+            "/oldContent/0/name": "harborSay",
+            "/sourceTypes/0/structDecl/_0/name": "HarborMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToProtocolExtension_multiple_instances",
+    "case_sha256": "7d4a1ad7f1fdcf8ee5b04ab4c74270fbb5812466d0ee6f35ec34c2d3f6b26f50",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "OutboundAnnounceable",
+            "/movedFunctionNames": [
+              "outboundSay"
+            ],
+            "/oldContent/0/name": "outboundSay",
+            "/sourceTypes/0/structDecl/_0/name": "OutboundMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "InboundAnnounceable",
+            "/movedFunctionNames": [
+              "inboundSay"
+            ],
+            "/oldContent/0/name": "inboundSay",
+            "/sourceTypes/0/structDecl/_0/name": "InboundMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "OutboundAnnounceable",
+            "/movedFunctionNames": [
+              "outboundSay"
+            ],
+            "/oldContent/0/name": "outboundSay",
+            "/sourceTypes/0/structDecl/_0/name": "OutboundMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "InboundAnnounceable",
+            "/movedFunctionNames": [
+              "inboundSay"
+            ],
+            "/oldContent/0/name": "inboundSay",
+            "/sourceTypes/0/structDecl/_0/name": "InboundMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "OutboundAnnounceable",
+            "/movedFunctionNames": [
+              "outboundSay"
+            ],
+            "/oldContent/0/name": "outboundSay",
+            "/sourceTypes/0/structDecl/_0/name": "OutboundMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "InboundAnnounceable",
+            "/movedFunctionNames": [
+              "inboundSay"
+            ],
+            "/oldContent/0/name": "inboundSay",
+            "/sourceTypes/0/structDecl/_0/name": "InboundMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToProtocolExtension_near_miss",
+    "case_sha256": "935ed5eba41eb26df2b6cd6061e236ae3f954bda8c008a919f69e0b11de4c57b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"delayed\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldContent/0/value": "\"arriving\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"delayed\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldContent/0/value": "\"arriving\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"delayed\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldContent/0/value": "\"arriving\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"delayed\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldContent/0/value": "\"arriving\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"delayed\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldContent/0/value": "\"arriving\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift"
+          },
+          "origin": "base",
+          "type": "replaceArguments"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToProtocolExtension_negative_control",
+    "case_sha256": "3dc94d4375fefdee162cb8a0136b1e81b7d3563dba1c4025276b0c62524868ae",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/refactorToProtocolExtension/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_refactorToProtocolExtension_realistic_variant",
+    "case_sha256": "aaea4a07a5f81f611b83395b1ada93d7dd5ef68823126a45870e91d4b9dcd897",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "SurveyAnnounceable",
+            "/movedFunctionNames": [
+              "surveySay"
+            ],
+            "/oldContent/0/name": "surveySay",
+            "/sourceTypes/0/structDecl/_0/name": "SurveyMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "SurveyAnnounceable",
+            "/movedFunctionNames": [
+              "surveySay"
+            ],
+            "/oldContent/0/name": "surveySay",
+            "/sourceTypes/0/structDecl/_0/name": "SurveyMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/dataType/name": "SurveyAnnounceable",
+            "/movedFunctionNames": [
+              "surveySay"
+            ],
+            "/oldContent/0/name": "surveySay",
+            "/sourceTypes/0/structDecl/_0/name": "SurveyMessenger"
+          },
+          "origin": "base",
+          "type": "refactorToProtocolExtension"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

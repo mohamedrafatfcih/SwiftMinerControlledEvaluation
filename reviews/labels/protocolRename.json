@@ -1,0 +1,438 @@
+[
+  {
+    "case": "draft_protocolRename_ambiguous_candidates",
+    "case_sha256": "b9b297295a2c75b153a4d20849555c2a347fbdcc9ab5a36e2489caf3bbfb66e8",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentContent/name": "PrimaryIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldContent/name": "PrimaryCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentContent/name": "PrimaryIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldContent/name": "PrimaryCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentContent/name": "PrimaryIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldContent/name": "PrimaryCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_protocolRename_clear_positive",
+    "case_sha256": "3cf3d2fe4937a68cacb36d4c9a7b98ca0504ab6089d4837bc67e412ddaf0c887",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentContent/name": "HarborIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldContent/name": "HarborCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentContent/name": "HarborIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldContent/name": "HarborCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentContent/name": "HarborIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldContent/name": "HarborCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_protocolRename_multiple_instances",
+    "case_sha256": "0c5b014571de3301bfed770eee730dca383b8a0496a2c2a1f00993353032af0f",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/currentContent/name": "OutboundIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/oldContent/name": "OutboundCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Receiving/Feature.swift",
+            "/currentContent/name": "InboundIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Receiving/Feature.swift",
+            "/oldContent/name": "InboundCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/currentContent/name": "OutboundIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/oldContent/name": "OutboundCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Receiving/Feature.swift",
+            "/currentContent/name": "InboundIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Receiving/Feature.swift",
+            "/oldContent/name": "InboundCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/currentContent/name": "OutboundIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/oldContent/name": "OutboundCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Receiving/Feature.swift",
+            "/currentContent/name": "InboundIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Receiving/Feature.swift",
+            "/oldContent/name": "InboundCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/protocolRename/Dispatch/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_protocolRename_near_miss",
+    "case_sha256": "483c34ec8e5b26611add4d9cac539c0a9822448b659ebbf3833e18930232acc7",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_protocolRename_negative_control",
+    "case_sha256": "8fd475ee8f188ba49ebbe2ef7ec3376c9ef71b533877a5c5bc96470dbbd5e681",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/protocolRename/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_protocolRename_realistic_variant",
+    "case_sha256": "a3323659bd2196a513825084ef254269c9458a841638cf0fcb5bd5dd23ae4554",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/currentContent/name": "SurveyIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/oldContent/name": "SurveyCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/currentContent/name": "SurveyIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/oldContent/name": "SurveyCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/currentContent/name": "SurveyIndex",
+            "/oldContent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/oldContent/name": "SurveyCatalog"
+          },
+          "origin": "base",
+          "type": "protocolRename"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/protocolRename/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

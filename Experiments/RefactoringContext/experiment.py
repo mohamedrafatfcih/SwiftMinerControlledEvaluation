@@ -212,25 +212,33 @@ def label_digest(case):
     return hashlib.sha256(data).hexdigest()
 
 
+def checked_label_record(case, conditions, record, types):
+    check(record["case_sha256"] == label_digest(case),
+          f"Labels refer to a different case version: {case['id']}")
+    labels = record["conditions"]
+    check(set(labels) == {item[0] for item in conditions}, f"Label every condition: {case['id']}")
+    for events in labels.values():
+        validate_events(events, types)
+    return labels
+
+
 def reviewed_labels(case, conditions, reviews, types):
     entries = [source.get(case["id"]) for source in reviews]
     if any(entry is None for entry in entries):
         return None
     first, second, final = entries
-    check(all(entry["case_sha256"] == label_digest(case) for entry in entries),
-          f"Labels refer to a different case version: {case['id']}")
     check(first["reviewer"].strip() and second["reviewer"].strip()
           and first["reviewer"] != second["reviewer"], f"Two distinct reviewers required: {case['id']}")
-    expected_conditions = {item[0] for item in conditions}
-    for entry in entries:
-        check(set(entry["conditions"]) == expected_conditions, f"Label every condition: {case['id']}")
-        for events in entry["conditions"].values():
-            validate_events(events, types)
-    result = final["conditions"]
-    for condition, events in result.items():
-        disagreement = len({tuple(stable_events(entry["conditions"][condition])) for entry in entries}) > 1
+    first_labels, second_labels, result = [checked_label_record(case, conditions, entry, types) for entry in entries]
+    for condition in result:
+        disagreement = len({tuple(stable_events(labels[condition])) for labels in (first_labels, second_labels, result)}) > 1
         check(not disagreement or final.get("resolutions", {}).get(condition, "").strip(),
               f"Document the label resolution for {case['id']}/{condition}")
+    return validate_case_labels(case, result)
+
+
+def validate_case_labels(case, result):
+    for condition, events in result.items():
         if condition == "isolated":
             check(all(event["origin"] == "base" for event in events),
                   f"Isolated run contains context labels: {case['id']}")
@@ -263,12 +271,20 @@ def load_study(dataset, miner_repo=DEFAULT_MINER_REPO):
           "Update and review the matrix before authoring cases")
     manifests = sorted((dataset / "cases").glob("*/case.json"))
     check(manifests, f"No case manifests in {dataset}. Pass --dataset with the separate corpus repository.")
-    reviews = [record_set(dataset / "reviews" / role, "case")
-               for role in ("first", "second", "adjudicated")]
-    drafts = record_set(dataset / "reviews" / "drafts", "case")
+    review_directory = dataset / "reviews"
     case_ids = {path.parent.name for path in manifests}
-    check(all(set(review) <= case_ids for review in reviews), "Review references an unknown case")
-    check(drafts.keys() <= case_ids, "Draft label references an unknown case")
+    published_directory = review_directory / "labels"
+    if published_directory.is_dir():
+        published = record_set(published_directory, "case")
+        check(published.keys() <= case_ids, "Scoring labels reference an unknown case")
+        drafts = {}
+    else:
+        published = None
+        reviews = [record_set(review_directory / role, "case")
+                   for role in ("first", "second", "adjudicated")]
+        drafts = record_set(review_directory / "drafts", "case")
+        check(all(set(review) <= case_ids for review in reviews), "Review references an unknown case")
+        check(drafts.keys() <= case_ids, "Draft label references an unknown case")
     prepared = {}
     authored_coverage = defaultdict(set)
     coverage = defaultdict(set)
@@ -285,7 +301,12 @@ def load_study(dataset, miner_repo=DEFAULT_MINER_REPO):
         fingerprint = json.dumps([case["before"], case["after"]], sort_keys=True)
         check(fingerprint not in fingerprints, f"Duplicate before/after snapshots: {identifier}")
         fingerprints.add(fingerprint)
-        labels = reviewed_labels(case, conditions, reviews, types)
+        if published is None:
+            labels = reviewed_labels(case, conditions, reviews, types)
+        elif identifier in published:
+            labels = validate_case_labels(case, checked_label_record(case, conditions, published[identifier], types))
+        else:
+            labels = None
         prepared[identifier] = (case, conditions, labels)
         if labels is None and identifier in drafts:
             draft = drafts[identifier]

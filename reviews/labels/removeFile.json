@@ -1,0 +1,254 @@
+[
+  {
+    "case": "comment-receipt-file",
+    "case_sha256": "d828ec0b1388bd66e3866f776dc96eddd564bcd1f9c015e24a5e6c9016176f4e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "Dispatch"
+          },
+          "origin": "context",
+          "type": "addImport"
+        }
+      ]
+    }
+  },
+  {
+    "case": "delete-one-of-two-gauges",
+    "case_sha256": "36610a7f39867657e1b90172bb1d157adff11e9a3a5c4afb0e7ede8f0c8a8b8b",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/path": "Survey/NorthGauge.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/path": "Survey/NorthGauge.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        }
+      ]
+    }
+  },
+  {
+    "case": "delete-outdated-cabin-file",
+    "case_sha256": "6ffbd73b54704c52ef2804f2390cafd0559ca24e2dd1dfbcde16463fdf8f7b8e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/path": "Lodge/Placard.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/path": "Lodge/Placard.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        }
+      ]
+    }
+  },
+  {
+    "case": "delete-two-unrelated-files",
+    "case_sha256": "ef825c93e70a38694d4d916d980edd06281b9c5af4462d1c5e4fe4696685f2a6",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/path": "Sales/ReceiptLine.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        },
+        {
+          "evidence": {
+            "/path": "Weather/ZephyrReading.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/path": "Sales/ReceiptLine.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        },
+        {
+          "evidence": {
+            "/path": "Weather/ZephyrReading.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"loading\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"staging\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "relocate-cabin-file",
+    "case_sha256": "e76b07fd7333b68bb18f564e3e910b96cd5fe9328005269d9dcfb9d82781abac",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/current_file": "Camp/CabinPlacard.swift",
+            "/old_file": "Lodge/Placard.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/current_file": "Camp/CabinPlacard.swift",
+            "/old_file": "Lodge/Placard.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_file": "Camp/CabinPlacard.swift",
+            "/old_file": "Lodge/Placard.swift"
+          },
+          "origin": "base",
+          "type": "fileRename"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "retire-seed-classifier-file",
+    "case_sha256": "92cd058a13feb0fcf656750ee2a7a064c6e50232b87929605bfe0051128d04d5",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/path": "Garden/SeedGrade.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/path": "Garden/SeedGrade.swift"
+          },
+          "origin": "base",
+          "type": "removeFile"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "walkway",
+            "/enum/name": "BenchAccessRoute",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "alley"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  }
+]

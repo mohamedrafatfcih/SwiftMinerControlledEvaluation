@@ -1,0 +1,528 @@
+[
+  {
+    "case": "draft_addElseIfConditionsReplacement_ambiguous_candidates",
+    "case_sha256": "7a532567dec89826d4dfe6e0e4ecc435279ccc9780dad21796e039c79fe2978e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addElseIfConditionsReplacement_clear_positive",
+    "case_sha256": "085fa2f5da21439ee01d7b33f95c477b219bab16ae7689b53484a95c2241d4e9",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addElseIfConditionsReplacement_multiple_instances",
+    "case_sha256": "8f8f894fdc6508f133ef5cbd94f566dfa439f241de705fe5cad294f29eef3f7e",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 6,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 6
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/locationInfo/location/startLine": 2,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/locationInfo/location/startLine": 2
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Receiving/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Receiving/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 6,
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Dispatch/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 6
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addElseIfConditionsReplacement_near_miss",
+    "case_sha256": "e8823518c636b5f7e4f47254a3cc1743dae68fd7d96ee942af5b23ac9fa8270a",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value > 9",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/conditionValue/comparison/_0/description": "value > 8",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value > 9",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/conditionValue/comparison/_0/description": "value > 8",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value > 9",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/conditionValue/comparison/_0/description": "value > 8",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value > 9",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/conditionValue/comparison/_0/description": "value > 8",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Context/refactoring.swift",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value > 9",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 1,
+            "/oldContent/0/conditionValue/comparison/_0/description": "value > 8",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 1
+          },
+          "origin": "base",
+          "type": "replaceElseIfConditions"
+        },
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addElseIfConditionsReplacement_negative_control",
+    "case_sha256": "076997d9cddac86d99c9e08c5cbd61cd1728e90a4bede59b6049ede85689e250",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_addElseIfConditionsReplacement_realistic_variant",
+    "case_sha256": "562d9f5adaa72f377f4e6fee24b7045d34e94a74376c13bc304ef7df5d775530",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/conditionValue/comparison/_0/description": "value < 16",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/currentParent/locationInfo/location/startLine": 3,
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/oldParent/locationInfo/location/startLine": 3
+          },
+          "origin": "base",
+          "type": "addElseIfConditionsReplacement"
+        },
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/addElseIfConditionsReplacement/Features/Coast/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  }
+]

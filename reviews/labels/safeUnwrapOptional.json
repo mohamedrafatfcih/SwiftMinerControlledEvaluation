@@ -1,0 +1,463 @@
+[
+  {
+    "case": "draft_safeUnwrapOptional_ambiguous_candidates",
+    "case_sha256": "82815115743111776237afcda15da8ef6044fb3342a245a09d79df9c28cae0d6",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "primaryLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "primaryLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "primaryLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "primaryLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "primaryLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "primaryLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_safeUnwrapOptional_clear_positive",
+    "case_sha256": "19471595d0459ea059efac7730375cfa08fcb77914d50cd58bbaddf91b906b73",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "harborLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "harborLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "harborLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "harborLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "harborLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "harborLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_safeUnwrapOptional_multiple_instances",
+    "case_sha256": "e668f07c5883211e6df0dba65c2de8ce7d7f9fbba84558cf7a4706d9832de648",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "outboundLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "outboundLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "inboundLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "inboundLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "outboundLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "outboundLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "inboundLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "inboundLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "outboundLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "outboundLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "inboundLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "inboundLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_safeUnwrapOptional_near_miss",
+    "case_sha256": "17b076b82dbc6e31632a9a7c8e20d7606e4251f9bbca0ba3817d6ec01cbd2dcc",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/other/_0": "8",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "base",
+          "type": "infixRightOperand"
+        },
+        {
+          "evidence": {
+            "/currentContent/0/value": "\"released\"",
+            "/currentParent/call": "print",
+            "/currentParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/oldContent/0/value": "\"holding\"",
+            "/oldParent/call": "print",
+            "/oldParent/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift"
+          },
+          "origin": "context",
+          "type": "replaceArguments"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_safeUnwrapOptional_negative_control",
+    "case_sha256": "805b7521ed3e2846113667a08399dedb2d28cf704f4743aafcefa81c20c95e7f",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Context/refactoring.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/locationInfo/filePath": "Sources/safeUnwrapOptional/Feature.swift",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_safeUnwrapOptional_realistic_variant",
+    "case_sha256": "c23fef7b077f43c9928e4803c315c181d6c915eab709509225fabe080464b324",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "surveyLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "surveyLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "surveyLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "surveyLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/bindingKind": "guard let",
+            "/currentContent/name": "surveyLoad",
+            "/forceUnwrappedExpression": "value",
+            "/oldContent/name": "surveyLoad"
+          },
+          "origin": "base",
+          "type": "safeUnwrapOptional"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  }
+]

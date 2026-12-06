@@ -1,0 +1,406 @@
+[
+  {
+    "case": "draft_pullUpFunction_ambiguous_candidates",
+    "case_sha256": "d873576c1408c0f6428c88522d4a5d10977a93f6839c4f3bc1e83f209fbec7a6",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryEstimate",
+            "/oldContent/name": "primaryEstimate",
+            "/sourceOwner/classDecl/_0/name": "PrimaryLeaf",
+            "/targetOwner/classDecl/_0/name": "PrimaryBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryEstimate",
+            "/oldContent/name": "primaryEstimate",
+            "/sourceOwner/classDecl/_0/name": "PrimaryLeaf",
+            "/targetOwner/classDecl/_0/name": "PrimaryBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "primaryEstimate",
+            "/oldContent/name": "primaryEstimate",
+            "/sourceOwner/classDecl/_0/name": "PrimaryLeaf",
+            "/targetOwner/classDecl/_0/name": "PrimaryBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pullUpFunction_clear_positive",
+    "case_sha256": "b445346a38fdf3c7949ca50ce62ff6187a153ea8625c8a53a0d92882d6a6d83e",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborEstimate",
+            "/oldContent/name": "harborEstimate",
+            "/sourceOwner/classDecl/_0/name": "HarborLeaf",
+            "/targetOwner/classDecl/_0/name": "HarborBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "mixed/ordinary/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborEstimate",
+            "/oldContent/name": "harborEstimate",
+            "/sourceOwner/classDecl/_0/name": "HarborLeaf",
+            "/targetOwner/classDecl/_0/name": "HarborBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "mixed/ordinary/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "harborEstimate",
+            "/oldContent/name": "harborEstimate",
+            "/sourceOwner/classDecl/_0/name": "HarborLeaf",
+            "/targetOwner/classDecl/_0/name": "HarborBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pullUpFunction_multiple_instances",
+    "case_sha256": "764e006336a6e6adf6bd6512ca4463ada85ef10df0fc104d93fe86781c660091",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundEstimate",
+            "/oldContent/name": "outboundEstimate",
+            "/sourceOwner/classDecl/_0/name": "OutboundLeaf",
+            "/targetOwner/classDecl/_0/name": "OutboundBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundEstimate",
+            "/oldContent/name": "inboundEstimate",
+            "/sourceOwner/classDecl/_0/name": "InboundLeaf",
+            "/targetOwner/classDecl/_0/name": "InboundBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundEstimate",
+            "/oldContent/name": "outboundEstimate",
+            "/sourceOwner/classDecl/_0/name": "OutboundLeaf",
+            "/targetOwner/classDecl/_0/name": "OutboundBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundEstimate",
+            "/oldContent/name": "inboundEstimate",
+            "/sourceOwner/classDecl/_0/name": "InboundLeaf",
+            "/targetOwner/classDecl/_0/name": "InboundBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "OtherContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "outboundEstimate",
+            "/oldContent/name": "outboundEstimate",
+            "/sourceOwner/classDecl/_0/name": "OutboundLeaf",
+            "/targetOwner/classDecl/_0/name": "OutboundBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "inboundEstimate",
+            "/oldContent/name": "inboundEstimate",
+            "/sourceOwner/classDecl/_0/name": "InboundLeaf",
+            "/targetOwner/classDecl/_0/name": "InboundBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/current_case/name": "queued",
+            "/enum/name": "LocalContextDeskStatus",
+            "/old_case/name": "awaiting"
+          },
+          "origin": "context",
+          "type": "renameEnumCase"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pullUpFunction_near_miss",
+    "case_sha256": "7289079e521d4fa336d1cfa0d4a54f3256059cdf688dff61a8bd133d2c07d67d",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentParent/name": "otherContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldParent/name": "otherContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/value/other/_0": "12",
+            "/currentParent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/currentParent/name": "localContextDelay",
+            "/oldContent/value/other/_0": "4",
+            "/oldParent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/oldParent/name": "localContextDelay"
+          },
+          "origin": "context",
+          "type": "replaceInitializerClause"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pullUpFunction_negative_control",
+    "case_sha256": "d932c48c4326bb5afa57c6089b8f86754d31eb7b2c6fd96cf1a2f62e2beb8925",
+    "conditions": {
+      "control/ordinary/different_file": [],
+      "control/ordinary/same_file": [],
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [],
+      "mixed/ordinary/different_file": [],
+      "mixed/ordinary/same_file": [],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Context/refactoring.swift",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/locationInfo/filePath": "Sources/pullUpFunction/Feature.swift",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  },
+  {
+    "case": "draft_pullUpFunction_realistic_variant",
+    "case_sha256": "3f16427327f2115deeca94308b1ed7418b013bec7b395ef069bccc69072c4cb3",
+    "conditions": {
+      "control/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "control/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "isolated": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyEstimate",
+            "/oldContent/name": "surveyEstimate",
+            "/sourceOwner/classDecl/_0/name": "SurveyLeaf",
+            "/targetOwner/classDecl/_0/name": "SurveyBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        }
+      ],
+      "mixed/refactoring/different_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyEstimate",
+            "/oldContent/name": "surveyEstimate",
+            "/sourceOwner/classDecl/_0/name": "SurveyLeaf",
+            "/targetOwner/classDecl/_0/name": "SurveyBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "OtherContextReservationSlot",
+            "/oldContent/name": "OtherContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ],
+      "mixed/refactoring/same_file": [
+        {
+          "evidence": {
+            "/currentContent/name": "surveyEstimate",
+            "/oldContent/name": "surveyEstimate",
+            "/sourceOwner/classDecl/_0/name": "SurveyLeaf",
+            "/targetOwner/classDecl/_0/name": "SurveyBase"
+          },
+          "origin": "base",
+          "type": "pullUpFunction"
+        },
+        {
+          "evidence": {
+            "/currentContent/name": "LocalContextReservationSlot",
+            "/oldContent/name": "LocalContextSlot"
+          },
+          "origin": "context",
+          "type": "structRename"
+        }
+      ]
+    }
+  }
+]
