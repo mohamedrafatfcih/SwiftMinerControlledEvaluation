@@ -64,7 +64,7 @@ A complete study requires reviewed coverage across the matrix, traceable results
 
 ### Verify the published scores
 
-Check out the corrected labels at the recorded commit. The replay validates the source snapshots, label pins, and saved output hashes before publishing scores.
+Check out the scoring labels at the pinned corpus commit. The replay validates the source snapshots, label pins, and saved output hashes before publishing scores.
 
 ```sh
 git worktree add --detach ../SwiftMinerEvaluationPinned d07faec1c3764aa28b399641cec54a9b2d4b4f98

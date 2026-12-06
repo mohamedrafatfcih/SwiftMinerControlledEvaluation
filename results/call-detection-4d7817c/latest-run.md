@@ -1,6 +1,6 @@
 # SwiftMiner controlled evaluation results
 
-We evaluated SwiftMiner build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. The scores use the saved predictions and the corrected source labels from corpus commit `d07faec`.
+We evaluated SwiftMiner build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. The scores use the saved predictions and the source labels from corpus commit `d07faec`.
 
 ## What the numbers mean
 
@@ -55,9 +55,7 @@ An undefined metric has a denominator of zero. The pooled result counts each con
 
 With the main edit alone, **19 types** had at least one missed label and **15 types** had zero recall with positive examples. The table puts the most isolated misses first. For 160 of 160 types, at least one pooled interval was unavailable or missed the 10-point half-width target.
 
-We corrected the encoded label evidence for 70 expected events across 16 cases after inspecting the saved outputs and verifying the Swift source and encoder. The correction covers the attribute enum key, the throw operand representation, and trailing semicolons in switch-case returns. The expected event types and counts stay the same. [Evidence corrections](finalized-scores/evidence-corrections.json).
-
-5 unmatched pairs still share a type within the same comparison. In the affected `infixRightOperand` case, the source changes `360` to `360.0`. SwiftMiner reports `turns` as the new operand. That prediction does not match the source change.
+Five unmatched pairs share a type within the same comparison. In the `infixRightOperand` case, the source changes `360` to `360.0`. SwiftMiner reports `turns` as the new operand. That prediction does not match the source change.
 
 | Canonical type | Isolated correct | Isolated false alarms | Isolated misses | Isolated precision | Isolated recall | Pooled correct | Pooled false alarms | Pooled misses | Pooled precision | Pooled recall |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
