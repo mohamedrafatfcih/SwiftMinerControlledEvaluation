@@ -14,11 +14,11 @@ With both repositories checked out side by side, audit the dataset from this rep
 python3 Experiments/RefactoringContext/experiment.py audit
 ```
 
-## Latest evaluation
+## Evaluation results
 
-The latest run tested all 962 cases and 6,042 comparisons across 160 refactoring types. Build `4d7817c` achieved **79.55% precision** and **93.88% recall** across all conditions.
+The controlled evaluation covered **962 Swift cases** and **6,042 comparisons** across 160 refactoring types. SwiftMiner build `4d7817c` achieved **79.55% precision** and **93.88% recall** across all conditions.
 
-[Read the latest evaluation](results/call-detection-4d7817c/latest-run.md) or open the [machine-readable scores](results/call-detection-4d7817c/finalized-scores/report.json). The run includes its manifest, saved predictions, per-comparison scores, and the detector patch.
+[Read the evaluation report](results/call-detection-4d7817c/latest-run.md) or open the [machine-readable scores](results/call-detection-4d7817c/finalized-scores/report.json). The evaluation includes its manifest, saved predictions, per-comparison scores, and the detector patch.
 
 ## Labels
 

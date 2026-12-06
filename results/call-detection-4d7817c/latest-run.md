@@ -1,6 +1,6 @@
-# SwiftMiner evaluation after the enhancement
+# SwiftMiner controlled evaluation results
 
-This report scores **6,042 comparisons across 962 Swift cases** from enhanced build `4d7817c` using finalized labels from corpus commit `21f39d5`. The corpus covers 160 types and 1,120 required scenario cells. SwiftMiner generated fresh predictions for every comparison in this run.
+We evaluated SwiftMiner build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. We scored the predictions against the expected changes recorded in corpus commit `21f39d5`.
 
 ## What the numbers mean
 
