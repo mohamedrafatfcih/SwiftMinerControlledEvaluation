@@ -1,0 +1,24 @@
+{
+  "adjudicated_cases": 962,
+  "authored_cases": 962,
+  "build": {
+    "executable_sha256": "4d7817c5eb47072639329d00585668af4f80c59a1c632c81d4973458f84a670f",
+    "revision": "0420eaf44d602d79bcfa1f44eed3c8cd3c35f145",
+    "source_sha256": "513f84ccc2a7a24977127d7c3c94c0227c0533cf07b1a1849ad915c1df8fd226",
+    "swift": "Apple Swift version 5.9.2 (swiftlang-5.9.2.2.56 clang-1500.1.0.2.5)\nTarget: x86_64-apple-macosx13.0"
+  },
+  "collector_sha256": "303e1afe38df2522c91874f6849b6bdf84253b0f4111b90136a0c5ef1b8e88f8",
+  "corpus_revision": "21f39d5108ec94bbca5e37a7e8ae2ce90936025a",
+  "dataset_sha256": "c5d33ec421499682b7af339eabd3b879b5ea0e531359f618f5d49bb593f234d6",
+  "draft_cases": 0,
+  "full_catalog_review_complete": true,
+  "miner_source_patch": {
+    "file": "miner.patch",
+    "sha256": "25b20e19456863a8406a649ada6ea307f59613bff41d385847968576eee0d836"
+  },
+  "planned_comparisons": 6042,
+  "runner_sha256": "49f8c4e77d6e573cea6764e8a1f05dd10d9a829ba4ab4d79bdf23439132caf19",
+  "scoring_scope": "adjudicated comparisons",
+  "seed": 20261205,
+  "workers": 4
+}

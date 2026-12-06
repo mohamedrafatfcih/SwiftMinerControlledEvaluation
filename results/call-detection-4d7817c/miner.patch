@@ -1,0 +1,322 @@
+diff --git a/Docs/SupportedRefactorings.md b/Docs/SupportedRefactorings.md
+index 1ccdeb7..8716b92 100644
+--- a/Docs/SupportedRefactorings.md
++++ b/Docs/SupportedRefactorings.md
+@@ -188,11 +188,11 @@ An infix pair must retain at least one of its left operand, operator, or right o
+ | `replaceArguments` | Replace function call arguments refactoring | A paired call retains its callee name and has both added and removed arguments. |
+ | `addArguments` | Add function call arguments refactoring | A paired call retains its callee name and has added arguments only. |
+ | `removeArguments` | Remove function call arguments refactoring | A paired call retains its callee name and has removed arguments only. |
+-| `addMemberAccess` | Add member access refactoring | A paired call gains member-access components only. |
+-| `removeMemberAccess` | Remove member access refactoring | A paired call loses member-access components only. |
+-| `replaceMemberAccess` | replace member access refactoring | A paired call has both added and removed member-access components. |
+-| `addFunctionCall` | Add function call refactoring | A matched outer call gains a directly nested call in its receiver chain. |
+-| `removeFunctionCall` | Remove function call refactoring | A matched outer call loses a directly nested call in its receiver chain. |
++| `addMemberAccess` | Add member access refactoring | A paired call gains member-access components in its receiver or in one changed argument with the same base. |
++| `removeMemberAccess` | Remove member access refactoring | A paired call loses member-access components from its receiver or from one changed argument with the same base. |
++| `replaceMemberAccess` | replace member access refactoring | A paired call has both added and removed member-access components in its receiver or in one changed argument with the same base. |
++| `addFunctionCall` | Add function call refactoring | A matched outer call gains a directly nested call in its receiver chain, or an existing body gains a standalone call at its outermost level. |
++| `removeFunctionCall` | Remove function call refactoring | A matched outer call loses a directly nested call in its receiver chain, or an existing body loses a standalone call at its outermost level. |
+ | `replaceFunctionCall` | Replace function call refactoring | A paired call changes both its callee name and its argument diff. |
+ 
+ ## Extraction and inlining (7)
+diff --git a/Sources/SwiftMinerCore/Diffing/Matching/Replacements/FunctionCallArgumentsReplacement.swift b/Sources/SwiftMinerCore/Diffing/Matching/Replacements/FunctionCallArgumentsReplacement.swift
+index 6b64bc4..8fe027a 100644
+--- a/Sources/SwiftMinerCore/Diffing/Matching/Replacements/FunctionCallArgumentsReplacement.swift
++++ b/Sources/SwiftMinerCore/Diffing/Matching/Replacements/FunctionCallArgumentsReplacement.swift
+@@ -11,6 +11,7 @@ struct FuncCallArugmentsReplacement: Replacement {
+     var oldStmtPart: [ArgumentDecl]
+     var currentStmtPart: [ArgumentDecl]
+     var type: ReplacementType
++    var memberAccess: FuncCallMemberAccessReplacement? = nil
+     
+ }
+ 
+@@ -18,15 +19,17 @@ extension FuncCallArugmentsReplacement {
+     func detectRefactorings<OldDecl, CurrentDecl>(using info: StatementRefactoringInfo<OldDecl, CurrentDecl>) -> [any Refactoring] {
+         switch type {
+         case .funcCallReplaceArguments:
+-            return [
+-                FuncCallArgumentsReplacementRefactoring(
+-                    oldContent: oldStmtPart,
+-                    currentContent: currentStmtPart,
+-                    oldParent: info.oldStatement,
+-                    currentParent: info.currentStatement,
+-                    type: .replaceArguments
+-                )
+-            ]
++            let general = FuncCallArgumentsReplacementRefactoring(
++                oldContent: oldStmtPart,
++                currentContent: currentStmtPart,
++                oldParent: info.oldStatement,
++                currentParent: info.currentStatement,
++                type: .replaceArguments
++            )
++            if let specific = memberAccess?.detectRefactorings(using: info).first {
++                return [AlternativeRefactoring(specific: specific, general: general)]
++            }
++            return [general]
+         case .funcCallAddArguments:
+             return [
+                 AddFuncCallArgumentsRefactoring(
+diff --git a/Sources/SwiftMinerCore/Diffing/Matching/Replacers/FunctionCallReplacer.swift b/Sources/SwiftMinerCore/Diffing/Matching/Replacers/FunctionCallReplacer.swift
+index 4854938..b602300 100644
+--- a/Sources/SwiftMinerCore/Diffing/Matching/Replacers/FunctionCallReplacer.swift
++++ b/Sources/SwiftMinerCore/Diffing/Matching/Replacers/FunctionCallReplacer.swift
+@@ -66,10 +66,35 @@ class FunctionCallReplacer: StatementReplacer {
+             FuncCallArugmentsReplacement(
+                 oldStmtPart: callDiff.removedArguments,
+                 currentStmtPart: callDiff.addedArguments,
+-                type: replacementType
++                type: replacementType,
++                memberAccess: callDiff.isCallRefactored ? nil : detectArgumentMemberAccessReplacement()
+             )
+         ]
+     }
++
++    private func detectArgumentMemberAccessReplacement() -> FuncCallMemberAccessReplacement? {
++        guard oldStatement.arguments.count == currentStatement.arguments.count else { return nil }
++        let changes = zip(oldStatement.arguments, currentStatement.arguments).filter { $0 != $1 }
++        guard changes.count == 1, let (old, current) = changes.first,
++              old.label == current.label,
++              let oldPath = old.memberPath, let currentPath = current.memberPath,
++              oldPath.base == currentPath.base else { return nil }
++
++        var removed: [String] = []
++        var added: [String] = []
++        for change in currentPath.components.difference(from: oldPath.components) {
++            switch change {
++            case let .remove(_, name, _): removed.append(name)
++            case let .insert(_, name, _): added.append(name)
++            }
++        }
++        guard !removed.isEmpty || !added.isEmpty else { return nil }
++        let type: ReplacementType = removed.isEmpty ? .addMemberAccess :
++            (added.isEmpty ? .removeMemberAccess : .replaceMemberAccess)
++        return FuncCallMemberAccessReplacement(
++            oldStmtPart: removed.reversed(), currentStmtPart: added, type: type
++        )
++    }
+     
+     func detectMemebersAccessReplacements(using callDiff: FunctionCallDeclDiff) -> [any Replacement] {
+         guard callDiff.areMembersAccessRefactored else {
+diff --git a/Sources/SwiftMinerCore/Diffing/Matching/StatementMatchingHandler.swift b/Sources/SwiftMinerCore/Diffing/Matching/StatementMatchingHandler.swift
+index 3e2383f..2c31a25 100644
+--- a/Sources/SwiftMinerCore/Diffing/Matching/StatementMatchingHandler.swift
++++ b/Sources/SwiftMinerCore/Diffing/Matching/StatementMatchingHandler.swift
+@@ -244,12 +244,19 @@ extension StatementsMatchResult {
+     }
+     
+     func detectRefactoringsForRemainingStmts<DeclType: Encodable>(oldDecl: DeclType, currentDecl: DeclType) -> [any Refactoring] {
+-        unmatchedOldStatements.map {
+-            RemoveStatementRefactoring(oldContent: $0, parent: oldDecl)
+-        } +
+-        unmatchedCurrentStatements.map {
+-            AddStatementRefactoring(currentContent: $0, parent: currentDecl)
++        let removed: [any Refactoring] = unmatchedOldStatements.map { statement in
++            let general = RemoveStatementRefactoring(oldContent: statement, parent: oldDecl)
++            guard let call = statement as? FunctionCallDecl, call.depth == 0 else { return general }
++            let specific = RemoveStatementRefactoring(oldContent: call, parent: oldDecl, type: .removeFunctionCall)
++            return AlternativeRefactoring(specific: specific, general: general)
+         }
++        let added: [any Refactoring] = unmatchedCurrentStatements.map { statement in
++            let general = AddStatementRefactoring(currentContent: statement, parent: currentDecl)
++            guard let call = statement as? FunctionCallDecl, call.depth == 0 else { return general }
++            let specific = AddStatementRefactoring(currentContent: call, parent: currentDecl, type: .addFunctionCall)
++            return AlternativeRefactoring(specific: specific, general: general)
++        }
++        return removed + added
+     }
+ }
+ 
+diff --git a/Sources/SwiftMinerCore/Parsing/Extraction/SyntaxExtensions/FunctionsAndClosures+Extraction.swift b/Sources/SwiftMinerCore/Parsing/Extraction/SyntaxExtensions/FunctionsAndClosures+Extraction.swift
+index d9db596..f13265e 100644
+--- a/Sources/SwiftMinerCore/Parsing/Extraction/SyntaxExtensions/FunctionsAndClosures+Extraction.swift
++++ b/Sources/SwiftMinerCore/Parsing/Extraction/SyntaxExtensions/FunctionsAndClosures+Extraction.swift
+@@ -221,10 +221,11 @@ extension LabeledExprSyntax {
+     func extractArgumentDecl() -> ArgumentDecl {
+         ArgumentDecl(
+             label: label?.text,
+-            value: expression.trimmedDescription
++            value: expression.trimmedDescription,
++            memberPath: expression.argumentMemberPath
+         )
+     }
+- }
++}
+ 
+ extension FunctionCallExprSyntax {
+     var name: String {
+@@ -277,6 +278,21 @@ extension FunctionCallExprSyntax {
+ }
+ 
+ extension ExprSyntax {
++    fileprivate var argumentMemberPath: ArgumentMemberPath? {
++        if let member = self.as(MemberAccessExprSyntax.self),
++           var path = member.base?.argumentMemberPath {
++            path.components.append(member.declName.baseName.text)
++            return path
++        }
++        if let reference = self.as(DeclReferenceExprSyntax.self), reference.argumentNames == nil {
++            return ArgumentMemberPath(base: reference.baseName.text, components: [])
++        }
++        if let cast = self.as(AsExprSyntax.self) {
++            return cast.expression.argumentMemberPath
++        }
++        return nil
++    }
++
+     func extractInternalCalls(path: String) -> [FunctionCallDecl] {
+         let extractor = FunctionCallsDeclExtractor(filePath: path)
+         return extractor.extract(self)
+diff --git a/Sources/SwiftMinerCore/Refactorings/RefactoringDetectionConfiguration.swift b/Sources/SwiftMinerCore/Refactorings/RefactoringDetectionConfiguration.swift
+index 6bfeeeb..2ba77fa 100644
+--- a/Sources/SwiftMinerCore/Refactorings/RefactoringDetectionConfiguration.swift
++++ b/Sources/SwiftMinerCore/Refactorings/RefactoringDetectionConfiguration.swift
+@@ -42,6 +42,24 @@ public struct RefactoringDetectionConfiguration {
+     }
+     
+     public func filter(_ refactorings: [any Refactoring]) -> [any Refactoring] {
+-        refactorings.filter { isEnabled($0.type) }
++        refactorings.compactMap { refactoring in
++            if let alternative = refactoring as? AlternativeRefactoring {
++                if isEnabled(alternative.specific.type) { return alternative.specific }
++                if isEnabled(alternative.general.type) { return alternative.general }
++            }
++            return isEnabled(refactoring.type) ? refactoring : nil
++        }
++    }
++}
++
++/// Two representations of the same edit, with the more specific event preferred.
++struct AlternativeRefactoring: Refactoring {
++    let specific: any Refactoring
++    let general: any Refactoring
++
++    var type: RefactoringType { specific.type }
++
++    func encode(to encoder: any Encoder) throws {
++        try specific.encode(to: encoder)
+     }
+ }
+diff --git a/Sources/SwiftMinerCore/Refactorings/StatementRefactorings.swift b/Sources/SwiftMinerCore/Refactorings/StatementRefactorings.swift
+index 0bf7fd6..a8f80cf 100644
+--- a/Sources/SwiftMinerCore/Refactorings/StatementRefactorings.swift
++++ b/Sources/SwiftMinerCore/Refactorings/StatementRefactorings.swift
+@@ -8,22 +8,24 @@
+ import Foundation
+ 
+ struct AddStatementRefactoring<ParentDecl: Encodable>: AddRefactoring {
+-    let type: RefactoringType = .addStatement
++    let type: RefactoringType
+     var currentContent: AnyStatementDeclaration
+     var parent: ParentDecl
+     
+-    init(currentContent: any StatementDeclaration, parent: ParentDecl) {
++    init(currentContent: any StatementDeclaration, parent: ParentDecl, type: RefactoringType = .addStatement) {
++        self.type = type
+         self.currentContent = currentContent.anyStatementDeclaration
+         self.parent = parent
+     }
+ }
+ 
+ struct RemoveStatementRefactoring<ParentDecl: Encodable>: RemoveRefactoring {
+-    let type: RefactoringType = .removeStatement
++    let type: RefactoringType
+     var oldContent: AnyStatementDeclaration
+     var parent: ParentDecl
+     
+-    init(oldContent: any StatementDeclaration, parent: ParentDecl) {
++    init(oldContent: any StatementDeclaration, parent: ParentDecl, type: RefactoringType = .removeStatement) {
++        self.type = type
+         self.oldContent = oldContent.anyStatementDeclaration
+         self.parent = parent
+     }
+diff --git a/Sources/SwiftMinerCore/SourceModels/Expressions/FunctionCallDecl.swift b/Sources/SwiftMinerCore/SourceModels/Expressions/FunctionCallDecl.swift
+index 6ff88c7..6cd08be 100644
+--- a/Sources/SwiftMinerCore/SourceModels/Expressions/FunctionCallDecl.swift
++++ b/Sources/SwiftMinerCore/SourceModels/Expressions/FunctionCallDecl.swift
+@@ -188,4 +188,18 @@ struct CallToken: Equatable {
+ struct ArgumentDecl: Equatable, Encodable {
+     var label: String? = nil
+     var value: String
++    var memberPath: ArgumentMemberPath? = nil
++
++    enum CodingKeys: String, CodingKey {
++        case label, value
++    }
++
++    static func == (lhs: Self, rhs: Self) -> Bool {
++        lhs.label == rhs.label && lhs.value == rhs.value
++    }
++}
++
++struct ArgumentMemberPath {
++    let base: String
++    var components: [String]
+ }
+diff --git a/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests+ExpressionsAndCalls.swift b/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests+ExpressionsAndCalls.swift
+index 4af248c..824c306 100644
+--- a/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests+ExpressionsAndCalls.swift
++++ b/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests+ExpressionsAndCalls.swift
+@@ -101,6 +101,36 @@ extension RefactoringCatalogTests {
+             reject: [.replaceFunctionCall, .addMemberAccess],
+             reverseExpect: [.removeFunctionCall]
+         ),
++        EdgeCase(
++            "Add a standalone call between surviving statements",
++            "func run() { start(); finish() }",
++            "func run() { start(); record(42); finish() }",
++            expect: [.addFunctionCall],
++            reject: [.addStatement, .removeStatement, .replaceFunctionCall],
++            reverseExpect: [.removeFunctionCall]
++        ),
++        EdgeCase(
++            "Add a member to an argument while retaining the same base expression",
++            "func run(_ items: [Int]) { log(items, enabled: true) }",
++            "func run(_ items: [Int]) { log(items.count, enabled: true) }",
++            expect: [.addMemberAccess],
++            reject: [.replaceArguments, .callName],
++            reverseExpect: [.removeMemberAccess]
++        ),
++        EdgeCase(
++            "Replace a member used in an argument subject to a cast",
++            "func run(_ text: String) { log(text.count) }",
++            "func run(_ text: String) { log(text.first as Any) }",
++            expect: [.replaceMemberAccess],
++            reject: [.replaceArguments, .addMemberAccess, .removeMemberAccess]
++        ),
++        EdgeCase(
++            "Changing the argument base keeps a general argument replacement",
++            "func run(_ first: [Int], _ second: [Int]) { log(first.count) }",
++            "func run(_ first: [Int], _ second: [Int]) { log(second.capacity) }",
++            expect: [.replaceArguments],
++            reject: [.replaceMemberAccess, .addMemberAccess, .removeMemberAccess]
++        ),
+         EdgeCase(
+             "A nested call replacement changes both its name and its arguments",
+             "func run() { consume(load(1)).save() }",
+diff --git a/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests.swift b/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests.swift
+index 0c677bc..870d3fe 100644
+--- a/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests.swift
++++ b/Tests/SwiftMinerServiceTests/RefactoringCatalog/RefactoringCatalogTests.swift
+@@ -27,6 +27,20 @@ final class RefactoringCatalogTests: XCTestCase {
+         XCTAssertEqual(result.refactorings.map(\.type.caseName), ["renameEnumCase"])
+     }
+ 
++    func testGeneralCallEditTypesRemainAvailableWhenSelectedExplicitly() throws {
++        for (type, before, after) in [
++            (RefactoringType.addStatement, "func run() { keep() }", "func run() { keep(); log() }"),
++            (RefactoringType.replaceArguments, "func run() { log(items) }", "func run() { log(items.count) }"),
++        ] {
++            let service = SwiftMinerServiceBuilder.build(using: nil, refactoringTypes: [type])
++            let result = try service.detectRefactorings(
++                before: ["Sources/Feature.swift": before],
++                after: ["Sources/Feature.swift": after]
++            )
++            XCTAssertEqual(result.refactorings.map(\.type), [type])
++        }
++    }
++
+     func check(_ edits: [Edit], edgeCases: [EdgeCase]) throws {
+         let service = SwiftMinerServiceBuilder.build(using: nil)
+         let encoder = JSONEncoder()

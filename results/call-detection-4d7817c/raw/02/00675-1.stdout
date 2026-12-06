@@ -1,0 +1,1 @@
+{"after":"\/var\/folders\/j_\/vxd5h15s1yg8trtrx_yh0kcw0000gn\/T\/swiftminer-corpus-run-350audnu\/after","before":"\/var\/folders\/j_\/vxd5h15s1yg8trtrx_yh0kcw0000gn\/T\/swiftminer-corpus-run-350audnu\/before","refactorings":[{"category":"basic","current_file":"Lodge\/CabinPlacard.swift","old_file":"Lodge\/FrontDesk.swift","type":"Rename File Refactoring"}]}

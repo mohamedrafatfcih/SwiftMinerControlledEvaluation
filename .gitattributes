@@ -1,2 +1,5 @@
 # Preserve the exact source bytes used by reviewed case hashes.
 *.swift -text
+
+# Keep the captured output byte-for-byte for score replay.
+results/** -text

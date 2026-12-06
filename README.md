@@ -1,6 +1,6 @@
-# SwiftMiner evaluation cases
+# SwiftMiner controlled evaluation
 
-This Git repository holds the source pairs, review records, and [experiment runner and protocol](Experiments/RefactoringContext/README.md) for the independent controlled evaluation. The SwiftMiner checkout supplies the canonical refactoring catalog and the miner executable.
+This repository holds the Swift source pairs, review records, and latest results for the controlled evaluation of SwiftMiner. The [experiment runner and protocol](Experiments/RefactoringContext/README.md) describe how the study compares each main edit on its own and alongside an unrelated edit. The SwiftMiner checkout supplies the canonical refactoring catalog and the miner executable.
 
 Each directory under `cases/` is one case. Its `before/` and `after/` trees hold the actual Swift files, preserving their relative paths. A case can contain several Swift files so moves, renames, and cross-file edits retain their original structure. A snapshot with no source files has an empty list in the case manifest.
 
@@ -13,6 +13,12 @@ With both repositories checked out side by side, audit the dataset from this rep
 ```sh
 python3 Experiments/RefactoringContext/experiment.py audit
 ```
+
+## Latest evaluation
+
+The latest run tested all 962 cases and 6,042 comparisons across 160 refactoring types. Build `4d7817c` achieved **79.55% precision** and **93.88% recall** across all conditions.
+
+[Read the latest evaluation](results/call-detection-4d7817c/latest-run.md) or open the [machine-readable scores](results/call-detection-4d7817c/finalized-scores/report.json). The run includes its manifest, saved predictions, per-comparison scores, and the detector patch.
 
 ## Labels
 
