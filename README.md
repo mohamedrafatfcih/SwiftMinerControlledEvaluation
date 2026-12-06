@@ -20,12 +20,8 @@ The controlled evaluation covered **962 Swift cases** and **6,042 comparisons** 
 
 [Read the evaluation report](results/call-detection-4d7817c/latest-run.md) or open the [machine-readable scores](results/call-detection-4d7817c/finalized-scores/report.json). The evaluation includes its manifest, saved predictions, per-comparison scores, and the detector patch.
 
-## Labels
+## Expected changes
 
-Source review covers all 962 cases and 6,042 comparisons across the 1,120 required scenario cells.
+We defined the expected changes for all **962 Swift cases** before scoring the controlled evaluation. The labels cover **6,042 comparisons** across **1,120 required scenario cells**. Each comparison lists the expected refactoring types and the affected Swift entities. A comparison with no expected changes has an empty list.
 
-The 38 initial cases retain their original review records. The additional cases have separate source reviews in `reviews/first/` and `reviews/second/` and reconciled scoring labels in `reviews/adjudicated/`. The new records are named `source-review-round-1.json` in each directory. The comparison labels were prepared from the Swift source and rubric while detector output was withheld. Each isolated, mixed, and context-only comparison has an explicit event list, including an empty list for event-free controls.
-
-Adjudicated events use the canonical event type and the exact encoded fields needed to match its before and after entities. The reconciled records explain any differences between the two reviews. The case hash ties every record to the exact Swift snapshots and context fragments reviewed.
-
-The original annotations for the 924 additional cases remain in `reviews/drafts/<id>.json`. Their evidence uses Swift paths and zero-based UTF-8 byte spans with an exclusive end. The runner uses adjudicated labels for scoring and reports current coverage through `audit`.
+The [scoring labels](reviews/adjudicated/) identify the source evidence for each expected change. The runner checks that each label matches the exact case version and compares SwiftMiner’s predictions with the expected changes to calculate precision and recall. The `audit` command verifies label coverage.
