@@ -36,7 +36,7 @@ We designed each case around a specific scenario. Its before-and-after Swift fil
 
 Each label record contains `case`, `case_sha256`, and `conditions`. Compute the case hash with `experiment.label_digest(experiment.load_case(case_directory))`. Each condition lists its expected events, with an empty array for an event-free comparison. For a context declared as `refactoring/different_file`, the condition names are `isolated`, `mixed/refactoring/different_file`, and `control/refactoring/different_file`.
 
-Each labeled event has a canonical `type`, an `origin` of `base` or `context`, and `evidence` mapping JSON pointers to exact scalar values in the event's CLI encoding. Use an instance-identifying path, declaration name or source position, and evidence on both sides for surviving entities. For pure additions or removals, use the side where the entity exists. A file rename has `/old_file` and `/current_file`. A grouped event identifies the group and its members. For a list of member names, supply the entire list of strings, which is matched regardless of order.
+Each labeled event has a canonical `type`, an `origin` of `base` or `context`, and `evidence` mapping JSON pointers to values in the event's CLI encoding. An enum case without associated values is identified by its key and an empty JSON object. Use an instance-identifying path, declaration name or source position, and evidence on both sides for surviving entities. For pure additions or removals, use the side where the entity exists. A file rename has `/old_file` and `/current_file`. A grouped event identifies the group and its members. For a list of member names, supply the entire list of strings, which is matched regardless of order.
 
 Count each recognized edit once per affected entity. A declaration wholly introduced, removed, or relocated with its enclosing file or declaration is part of that enclosing event when it has no separate edit. For surviving entities, label every distinct observable edit, including co-occurring edits whose types differ from the case target. Use the written rubric and the source delta to resolve event identity. Read the production encoder for the representation of an entity. Document decisions about overlapping expected events before scoring. If a label cannot be encoded unambiguously with available evidence, resolve the rubric or corpus case before freezing it.
 
@@ -64,13 +64,14 @@ A complete study requires reviewed coverage across the matrix, traceable results
 
 ### Verify the published scores
 
-Use the recorded corpus commit so the replay loads the exact scoring implementation pinned in the evaluation manifest. The replay reads the saved SwiftMiner outputs.
+Check out the corrected labels at the recorded commit. The replay validates the source snapshots, label pins, and saved output hashes before publishing scores.
 
 ```sh
-git worktree add --detach ../SwiftMinerEvaluationPinned 21f39d5108ec94bbca5e37a7e8ae2ce90936025a
+git worktree add --detach ../SwiftMinerEvaluationPinned d07faec1c3764aa28b399641cec54a9b2d4b4f98
 python3 -B results/call-detection-4d7817c/finalized-scores/rescore.py \
   --dataset ../SwiftMinerEvaluationPinned --miner-repo ../SwiftMiner \
-  --run results/call-detection-4d7817c --output results/verification
+  --run results/call-detection-4d7817c --output results/verification \
+  --corrections results/call-detection-4d7817c/finalized-scores/evidence-corrections.json
 ```
 
 Compare `scores_sha256` in `results/verification/report.json` with the value in the [published machine-readable scores](../../results/call-detection-4d7817c/finalized-scores/report.json).

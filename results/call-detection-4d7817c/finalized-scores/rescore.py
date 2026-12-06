@@ -19,23 +19,39 @@ def main():
     parser.add_argument("--miner-repo", type=Path, required=True)
     parser.add_argument("--run", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--corrections", type=Path, help="Pinned evidence corrections for saved-output scoring")
     args = parser.parse_args()
     sys.path.insert(0, str(args.dataset / "Experiments" / "RefactoringContext"))
     import experiment as study
 
     manifest = study.read_json(args.run / "manifest.json")
     pins = study.read_json(args.run / "case-pins.json")
+    corrections = study.read_json(args.corrections) if args.corrections else None
+    corpus_revision = revision(args.dataset)
+    scorer_hash = study.sha256(Path(study.__file__))
+    index_hash = study.sha256(args.run / "comparisons.jsonl")
     study.check(study.label_digest(pins) == manifest["dataset_sha256"], "Saved case pins differ from manifest")
-    study.check(study.sha256(Path(study.__file__)) == manifest["runner_sha256"], "Scorer changed since collection")
+    expected_scorer = corrections["scorer_sha256"] if corrections else manifest["runner_sha256"]
+    study.check(scorer_hash == expected_scorer, "Unexpected scorer version")
     types, cases, audit = study.load_study(args.dataset, args.miner_repo)
     study.check(audit["coverage_complete"] and cases.keys() == pins.keys(), "Run and reviewed corpus differ")
+    label_hash = study.label_digest({identifier: item[2] for identifier, item in cases.items()})
+    changed_cases = set()
+    if corrections:
+        study.check(corpus_revision == corrections["label_corpus_revision"], "Unexpected corrected corpus revision")
+        study.check(label_hash == corrections["reviewed_labels_sha256"], "Corrected labels differ from the pin")
+        study.check(index_hash == corrections["source_index_sha256"], "Saved comparison index differs from the pin")
+        changed_cases = set(corrections["affected_cases"])
     wire = {definition["wire"]: name for name, definition in types.items()}
     jobs = []
+    verified_changed_cases = set()
     for identifier, (case, conditions, labels) in cases.items():
         study.check(study.label_digest(case) == pins[identifier]["case_sha256"], f"Source changed for {identifier}")
         if pins[identifier]["review"] == "adjudicated":
-            study.check(study.label_digest(labels) == pins[identifier]["labels_sha256"], f"Original reviews changed for {identifier}")
+            if study.label_digest(labels) != pins[identifier]["labels_sha256"]:
+                verified_changed_cases.add(identifier)
         jobs.extend((identifier, condition) for condition, _, _ in conditions)
+    study.check(verified_changed_cases == changed_cases, "Label changes differ from the documented corrections")
     random.Random(manifest["seed"]).shuffle(jobs)
 
     records = []
@@ -61,8 +77,8 @@ def main():
             raw_hashes[prefix] = hashlib.sha256(raw).hexdigest()
             expected = labels[condition]
             score = study.score(expected, predictions, wire)
-            if "counts" in record:
-                study.check(score["counts"] == record["counts"], f"Original subset counts differ for {identifier}/{condition}")
+            if "counts" in record and identifier not in changed_cases:
+                study.check(score["counts"] == record["counts"], f"Saved counts differ for {identifier}/{condition}")
             matched_labels = {label for label, _ in score["matches"]}
             matched_predictions = {prediction for _, prediction in score["matches"]}
             targets = {i for i, event in enumerate(expected)
@@ -75,6 +91,9 @@ def main():
                 "unmatched_predictions": [i for i in range(len(predictions)) if i not in matched_predictions],
             })
     study.check(len(records) == len(jobs) == manifest["planned_comparisons"], "Missing comparisons")
+    stdout_hash = study.label_digest(raw_hashes)
+    if corrections:
+        study.check(stdout_hash == corrections["stdout_set_sha256"], "Saved predictions differ from the pin")
     records.sort(key=lambda item: (item["case"], item["condition"]))
 
     families = defaultdict(lambda: defaultdict(lambda: study.ZERO))
@@ -109,11 +128,13 @@ def main():
     ]
     provenance = {
         "build": manifest["build"], "run_corpus_revision": manifest["corpus_revision"],
-        "label_corpus_revision": revision(args.dataset), "run_case_pins_sha256": manifest["dataset_sha256"],
-        "reviewed_labels_sha256": study.label_digest({identifier: item[2] for identifier, item in cases.items()}),
-        "source_index_sha256": study.sha256(args.run / "comparisons.jsonl"), "stdout_set_sha256": study.label_digest(raw_hashes),
-        "scorer_sha256": manifest["runner_sha256"], "replay_script_sha256": study.sha256(Path(__file__)), "seed": seed,
+        "label_corpus_revision": corpus_revision, "run_case_pins_sha256": manifest["dataset_sha256"],
+        "reviewed_labels_sha256": label_hash,
+        "source_index_sha256": index_hash, "stdout_set_sha256": stdout_hash,
+        "scorer_sha256": scorer_hash, "replay_script_sha256": study.sha256(Path(__file__)), "seed": seed,
     }
+    if corrections:
+        provenance["evidence_corrections_sha256"] = study.sha256(args.corrections)
     report = {
         "provenance": provenance, "cases": len(cases), "types": len(types), "scored_comparisons": len(records),
         "reviewed_scenario_cells": audit["reviewed_cells"], "execution_failures": 0, "scoring_failures": 0,

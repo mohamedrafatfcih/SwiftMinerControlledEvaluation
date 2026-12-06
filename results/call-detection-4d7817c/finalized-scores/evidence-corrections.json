@@ -1,0 +1,32 @@
+{
+  "affected_cases": [
+    "draft_addAttribute_ambiguous_candidates",
+    "draft_addAttribute_clear_positive",
+    "draft_addAttribute_multiple_instances",
+    "draft_addAttribute_realistic_variant",
+    "draft_changeSwitchCasePattern_near_miss",
+    "draft_changeSwitchCaseWhereClause_near_miss",
+    "draft_changeSwitchSubject_near_miss",
+    "draft_removeAttribute_ambiguous_candidates",
+    "draft_removeAttribute_clear_positive",
+    "draft_removeAttribute_multiple_instances",
+    "draft_removeAttribute_realistic_variant",
+    "draft_reorderSwitchCases_near_miss",
+    "draft_throwExpr_ambiguous_candidates",
+    "draft_throwExpr_clear_positive",
+    "draft_throwExpr_multiple_instances",
+    "draft_throwExpr_realistic_variant"
+  ],
+  "corrected_events": {
+    "addAttribute": 15,
+    "removeAttribute": 15,
+    "returnExpr": 25,
+    "throwExpr": 15
+  },
+  "label_corpus_revision": "d07faec1c3764aa28b399641cec54a9b2d4b4f98",
+  "reviewed_labels_sha256": "6ca703f96fba94ff5c40ec84ae3184857f90f9ec8b195a8fc9f45452fd44a242",
+  "scope": "Source evidence encoding corrections. Case inputs, event types, and expected event counts are identical.",
+  "scorer_sha256": "4ace97917b05afd33c7336eb44da529b5d67b0be5874f36bcc70eeb3a4726461",
+  "source_index_sha256": "fdf6577e479545a5f7d6c7d61c101adf7acf74dc516f480af7015bc0113c4cc3",
+  "stdout_set_sha256": "d87f1e9da8cda97a071960d45b1be50c06fff5fa64a169d88e709806e5dd8d14"
+}

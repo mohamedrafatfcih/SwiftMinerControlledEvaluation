@@ -34,43 +34,43 @@
     },
     "isolated": {
       "comparisons": 962,
-      "fn": 105,
-      "fp": 430,
-      "precision": 0.656,
-      "recall": 0.8864864864864865,
-      "tp": 820
+      "fn": 85,
+      "fp": 410,
+      "precision": 0.672,
+      "recall": 0.9081081081081082,
+      "tp": 840
     },
     "mixed/ordinary/different_file": {
       "comparisons": 640,
-      "fn": 48,
-      "fp": 181,
-      "precision": 0.6738738738738739,
-      "recall": 0.8862559241706162,
-      "tp": 374
+      "fn": 37,
+      "fp": 170,
+      "precision": 0.6936936936936937,
+      "recall": 0.9123222748815166,
+      "tp": 385
     },
     "mixed/ordinary/same_file": {
       "comparisons": 630,
-      "fn": 48,
-      "fp": 181,
-      "precision": 0.6697080291970803,
-      "recall": 0.8843373493975903,
-      "tp": 367
+      "fn": 37,
+      "fp": 170,
+      "precision": 0.6897810218978102,
+      "recall": 0.9108433734939759,
+      "tp": 378
     },
     "mixed/refactoring/different_file": {
       "comparisons": 640,
-      "fn": 67,
-      "fp": 264,
-      "precision": 0.814866760168303,
-      "recall": 0.9454841334418226,
-      "tp": 1162
+      "fn": 53,
+      "fp": 250,
+      "precision": 0.8246844319775596,
+      "recall": 0.9568755085435313,
+      "tp": 1176
     },
     "mixed/refactoring/same_file": {
       "comparisons": 630,
-      "fn": 67,
-      "fp": 264,
-      "precision": 0.8122332859174964,
-      "recall": 0.9445822994210091,
-      "tp": 1142
+      "fn": 53,
+      "fp": 250,
+      "precision": 0.8221906116642959,
+      "recall": 0.9561621174524401,
+      "tp": 1156
     }
   },
   "cases": 962,
@@ -4287,15 +4287,15 @@
       },
       "addAttribute": {
         "families": 1,
-        "fn": 5,
-        "fp": 5,
-        "precision": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
         "precision_interval_95": null,
         "precision_meets_half_width_target": false,
-        "recall": 0.0,
+        "recall": 1.0,
         "recall_interval_95": null,
         "recall_meets_half_width_target": false,
-        "tp": 0
+        "tp": 5
       },
       "addCatchesBlocks": {
         "families": 1,
@@ -5346,21 +5346,21 @@
       },
       "overall": {
         "families": 150,
-        "fn": 105,
-        "fp": 430,
-        "precision": 0.656,
+        "fn": 85,
+        "fp": 410,
+        "precision": 0.672,
         "precision_interval_95": [
-          0.578604187904466,
-          0.739100486223663
+          0.594972911497105,
+          0.7564371034739301
         ],
         "precision_meets_half_width_target": true,
-        "recall": 0.8864864864864865,
+        "recall": 0.9081081081081082,
         "recall_interval_95": [
-          0.8354376277018328,
-          0.9312125252269204
+          0.8594538288288289,
+          0.9506435424433919
         ],
         "recall_meets_half_width_target": true,
-        "tp": 820
+        "tp": 840
       },
       "protocolRename": {
         "families": 1,
@@ -5535,15 +5535,15 @@
       },
       "removeAttribute": {
         "families": 1,
-        "fn": 5,
-        "fp": 5,
-        "precision": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
         "precision_interval_95": null,
         "precision_meets_half_width_target": false,
-        "recall": 0.0,
+        "recall": 1.0,
         "recall_interval_95": null,
         "recall_meets_half_width_target": false,
-        "tp": 0
+        "tp": 5
       },
       "removeCatchesBlocks": {
         "families": 1,
@@ -6207,21 +6207,18 @@
       },
       "returnExpr": {
         "families": 12,
-        "fn": 5,
-        "fp": 21,
-        "precision": 0.3225806451612903,
+        "fn": 0,
+        "fp": 16,
+        "precision": 0.4838709677419355,
         "precision_interval_95": [
-          0.10808397683397683,
-          0.6190476190476191
+          0.24242424242424243,
+          0.7742831541218638
         ],
         "precision_meets_half_width_target": false,
-        "recall": 0.6666666666666666,
-        "recall_interval_95": [
-          0.2857142857142857,
-          0.923076923076923
-        ],
+        "recall": 1.0,
+        "recall_interval_95": null,
         "recall_meets_half_width_target": false,
-        "tp": 10
+        "tp": 15
       },
       "safeUnwrapOptional": {
         "families": 1,
@@ -6249,15 +6246,15 @@
       },
       "throwExpr": {
         "families": 1,
-        "fn": 5,
-        "fp": 5,
-        "precision": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
         "precision_interval_95": null,
         "precision_meets_half_width_target": false,
-        "recall": 0.0,
+        "recall": 1.0,
         "recall_interval_95": null,
         "recall_meets_half_width_target": false,
-        "tp": 0
+        "tp": 5
       },
       "tryExpr": {
         "families": 1,
@@ -6368,18 +6365,18 @@
       "addAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "mixed": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -8277,18 +8274,18 @@
       "overall": {
         "families": 138,
         "isolated": {
-          "fn": 48,
-          "fp": 181,
-          "precision": 0.6738738738738739,
-          "recall": 0.8862559241706162,
-          "tp": 374
+          "fn": 37,
+          "fp": 170,
+          "precision": 0.6936936936936937,
+          "recall": 0.9123222748815166,
+          "tp": 385
         },
         "mixed": {
-          "fn": 48,
-          "fp": 181,
-          "precision": 0.6738738738738739,
-          "recall": 0.8862559241706162,
-          "tp": 374
+          "fn": 37,
+          "fp": 170,
+          "precision": 0.6936936936936937,
+          "recall": 0.9123222748815166,
+          "tp": 385
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -8300,14 +8297,14 @@
       "paired_base_target_recall": {
         "families": 138,
         "isolated": {
-          "fn": 38,
-          "recall": 0.8819875776397516,
-          "tp": 284
+          "fn": 32,
+          "recall": 0.9006211180124224,
+          "tp": 290
         },
         "mixed": {
-          "fn": 38,
-          "recall": 0.8819875776397516,
-          "tp": 284
+          "fn": 32,
+          "recall": 0.9006211180124224,
+          "tp": 290
         },
         "recall_delta": 0.0,
         "recall_interval_95": null,
@@ -8638,18 +8635,18 @@
       "removeAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "mixed": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -9880,18 +9877,18 @@
       "returnExpr": {
         "families": 12,
         "isolated": {
-          "fn": 5,
-          "fp": 12,
-          "precision": 0.3684210526315789,
-          "recall": 0.5833333333333334,
-          "tp": 7
+          "fn": 0,
+          "fp": 7,
+          "precision": 0.631578947368421,
+          "recall": 1.0,
+          "tp": 12
         },
         "mixed": {
-          "fn": 5,
-          "fp": 12,
-          "precision": 0.3684210526315789,
-          "recall": 0.5833333333333334,
-          "tp": 7
+          "fn": 0,
+          "fp": 7,
+          "precision": 0.631578947368421,
+          "recall": 1.0,
+          "tp": 12
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -9949,18 +9946,18 @@
       "throwExpr": {
         "families": 1,
         "isolated": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "mixed": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -10089,18 +10086,18 @@
       "addAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "mixed": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -11998,18 +11995,18 @@
       "overall": {
         "families": 128,
         "isolated": {
-          "fn": 48,
-          "fp": 181,
-          "precision": 0.6697080291970803,
-          "recall": 0.8843373493975903,
-          "tp": 367
+          "fn": 37,
+          "fp": 170,
+          "precision": 0.6897810218978102,
+          "recall": 0.9108433734939759,
+          "tp": 378
         },
         "mixed": {
-          "fn": 48,
-          "fp": 181,
-          "precision": 0.6697080291970803,
-          "recall": 0.8843373493975903,
-          "tp": 367
+          "fn": 37,
+          "fp": 170,
+          "precision": 0.6897810218978102,
+          "recall": 0.9108433734939759,
+          "tp": 378
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -12021,14 +12018,14 @@
       "paired_base_target_recall": {
         "families": 128,
         "isolated": {
-          "fn": 38,
-          "recall": 0.8801261829652997,
-          "tp": 279
+          "fn": 32,
+          "recall": 0.8990536277602523,
+          "tp": 285
         },
         "mixed": {
-          "fn": 38,
-          "recall": 0.8801261829652997,
-          "tp": 279
+          "fn": 32,
+          "recall": 0.8990536277602523,
+          "tp": 285
         },
         "recall_delta": 0.0,
         "recall_interval_95": null,
@@ -12359,18 +12356,18 @@
       "removeAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "mixed": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -13601,18 +13598,18 @@
       "returnExpr": {
         "families": 12,
         "isolated": {
-          "fn": 5,
-          "fp": 12,
-          "precision": 0.3684210526315789,
-          "recall": 0.5833333333333334,
-          "tp": 7
+          "fn": 0,
+          "fp": 7,
+          "precision": 0.631578947368421,
+          "recall": 1.0,
+          "tp": 12
         },
         "mixed": {
-          "fn": 5,
-          "fp": 12,
-          "precision": 0.3684210526315789,
-          "recall": 0.5833333333333334,
-          "tp": 7
+          "fn": 0,
+          "fp": 7,
+          "precision": 0.631578947368421,
+          "recall": 1.0,
+          "tp": 12
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -13670,18 +13667,18 @@
       "throwExpr": {
         "families": 1,
         "isolated": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "mixed": {
-          "fn": 2,
-          "fp": 2,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -13810,18 +13807,18 @@
       "addAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "mixed": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -15719,43 +15716,43 @@
       "overall": {
         "families": 138,
         "isolated": {
-          "fn": 67,
-          "fp": 264,
-          "precision": 0.6641221374045801,
-          "recall": 0.8862478777589134,
-          "tp": 522
+          "fn": 53,
+          "fp": 250,
+          "precision": 0.6819338422391857,
+          "recall": 0.9100169779286927,
+          "tp": 536
         },
         "mixed": {
-          "fn": 67,
-          "fp": 264,
-          "precision": 0.814866760168303,
-          "recall": 0.9454841334418226,
-          "tp": 1162
+          "fn": 53,
+          "fp": 250,
+          "precision": 0.8246844319775596,
+          "recall": 0.9568755085435313,
+          "tp": 1176
         },
-        "precision_delta": 0.1507446227637228,
+        "precision_delta": 0.14275058973837385,
         "precision_interval_95": [
-          0.12132047902238821,
-          0.179466686998696
+          0.11351510126018519,
+          0.1728739250820877
         ],
         "precision_meets_half_width_target": true,
-        "recall_delta": 0.059236255682909134,
+        "recall_delta": 0.04685853061483858,
         "recall_interval_95": [
-          0.036060249376631104,
-          0.08542312056356265
+          0.025205186670156355,
+          0.07217286015422664
         ],
         "recall_meets_half_width_target": true
       },
       "paired_base_target_recall": {
         "families": 138,
         "isolated": {
-          "fn": 57,
-          "recall": 0.8819875776397516,
-          "tp": 426
+          "fn": 48,
+          "recall": 0.9006211180124224,
+          "tp": 435
         },
         "mixed": {
-          "fn": 57,
-          "recall": 0.8819875776397516,
-          "tp": 426
+          "fn": 48,
+          "recall": 0.9006211180124224,
+          "tp": 435
         },
         "recall_delta": 0.0,
         "recall_interval_95": null,
@@ -16086,18 +16083,18 @@
       "removeAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "mixed": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -17331,18 +17328,18 @@
       "returnExpr": {
         "families": 12,
         "isolated": {
-          "fn": 5,
-          "fp": 15,
-          "precision": 0.34782608695652173,
-          "recall": 0.6153846153846154,
-          "tp": 8
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.5652173913043478,
+          "recall": 1.0,
+          "tp": 13
         },
         "mixed": {
-          "fn": 5,
-          "fp": 15,
-          "precision": 0.34782608695652173,
-          "recall": 0.6153846153846154,
-          "tp": 8
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.5652173913043478,
+          "recall": 1.0,
+          "tp": 13
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -17400,18 +17397,18 @@
       "throwExpr": {
         "families": 1,
         "isolated": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "mixed": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -17540,18 +17537,18 @@
       "addAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "mixed": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -19449,43 +19446,43 @@
       "overall": {
         "families": 128,
         "isolated": {
-          "fn": 67,
-          "fp": 264,
-          "precision": 0.6597938144329897,
-          "recall": 0.8842832469775475,
-          "tp": 512
+          "fn": 53,
+          "fp": 250,
+          "precision": 0.6778350515463918,
+          "recall": 0.9084628670120898,
+          "tp": 526
         },
         "mixed": {
-          "fn": 67,
-          "fp": 264,
-          "precision": 0.8122332859174964,
-          "recall": 0.9445822994210091,
-          "tp": 1142
+          "fn": 53,
+          "fp": 250,
+          "precision": 0.8221906116642959,
+          "recall": 0.9561621174524401,
+          "tp": 1156
         },
-        "precision_delta": 0.15243947148450676,
+        "precision_delta": 0.14435556011790407,
         "precision_interval_95": [
-          0.12277371885054884,
-          0.18107296275538215
+          0.11471811981073754,
+          0.17321594400252754
         ],
         "precision_meets_half_width_target": true,
-        "recall_delta": 0.060299052443461676,
+        "recall_delta": 0.04769925044035028,
         "recall_interval_95": [
-          0.038045567524132275,
-          0.08826100690599725
+          0.027109260512685286,
+          0.07379635902723189
         ],
         "recall_meets_half_width_target": true
       },
       "paired_base_target_recall": {
         "families": 128,
         "isolated": {
-          "fn": 57,
-          "recall": 0.88,
-          "tp": 418
+          "fn": 48,
+          "recall": 0.8989473684210526,
+          "tp": 427
         },
         "mixed": {
-          "fn": 57,
-          "recall": 0.88,
-          "tp": 418
+          "fn": 48,
+          "recall": 0.8989473684210526,
+          "tp": 427
         },
         "recall_delta": 0.0,
         "recall_interval_95": null,
@@ -19816,18 +19813,18 @@
       "removeAttribute": {
         "families": 1,
         "isolated": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "mixed": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -21061,18 +21058,18 @@
       "returnExpr": {
         "families": 12,
         "isolated": {
-          "fn": 5,
-          "fp": 15,
-          "precision": 0.34782608695652173,
-          "recall": 0.6153846153846154,
-          "tp": 8
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.5652173913043478,
+          "recall": 1.0,
+          "tp": 13
         },
         "mixed": {
-          "fn": 5,
-          "fp": 15,
-          "precision": 0.34782608695652173,
-          "recall": 0.6153846153846154,
-          "tp": 8
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.5652173913043478,
+          "recall": 1.0,
+          "tp": 13
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -21130,18 +21127,18 @@
       "throwExpr": {
         "families": 1,
         "isolated": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "mixed": {
-          "fn": 3,
-          "fp": 3,
-          "precision": 0.0,
-          "recall": 0.0,
-          "tp": 0
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
         },
         "precision_delta": 0.0,
         "precision_interval_95": null,
@@ -21237,17 +21234,17 @@
     },
     "addAttribute": {
       "families": 1,
-      "fn": 15,
-      "fp": 15,
-      "precision": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
       "precision_interval_95": null,
       "precision_interval_95_half_width": null,
       "precision_meets_half_width_target": false,
-      "recall": 0.0,
+      "recall": 1.0,
       "recall_interval_95": null,
       "recall_interval_95_half_width": null,
       "recall_meets_half_width_target": false,
-      "tp": 0
+      "tp": 15
     },
     "addCatchesBlocks": {
       "families": 1,
@@ -22459,23 +22456,23 @@
     },
     "overall": {
       "families": 150,
-      "fn": 335,
-      "fp": 1320,
-      "precision": 0.7955073586367157,
+      "fn": 265,
+      "fp": 1250,
+      "precision": 0.8063516653756778,
       "precision_interval_95": [
-        0.7427766455289285,
-        0.8498074711478951
+        0.7517033223556414,
+        0.8603437354841141
       ],
-      "precision_interval_95_half_width": 0.0535154128094833,
+      "precision_interval_95_half_width": 0.05432020656423636,
       "precision_meets_half_width_target": true,
-      "recall": 0.9387568555758684,
+      "recall": 0.9515539305301646,
       "recall_interval_95": [
-        0.9123035689335686,
-        0.9613977471329109
+        0.925877133175422,
+        0.9733584151679675
       ],
-      "recall_interval_95_half_width": 0.024547089099671182,
+      "recall_interval_95_half_width": 0.023740640996272766,
       "recall_meets_half_width_target": true,
-      "tp": 5135
+      "tp": 5205
     },
     "protocolRename": {
       "families": 1,
@@ -22678,17 +22675,17 @@
     },
     "removeAttribute": {
       "families": 1,
-      "fn": 15,
-      "fp": 15,
-      "precision": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
       "precision_interval_95": null,
       "precision_interval_95_half_width": null,
       "precision_meets_half_width_target": false,
-      "recall": 0.0,
+      "recall": 1.0,
       "recall_interval_95": null,
       "recall_interval_95_half_width": null,
       "recall_meets_half_width_target": false,
-      "tp": 0
+      "tp": 15
     },
     "removeCatchesBlocks": {
       "families": 1,
@@ -23458,23 +23455,20 @@
     },
     "returnExpr": {
       "families": 12,
-      "fn": 25,
-      "fp": 75,
-      "precision": 0.34782608695652173,
+      "fn": 0,
+      "fp": 50,
+      "precision": 0.5652173913043478,
       "precision_interval_95": [
-        0.1499537037037037,
-        0.5927777777777778
+        0.3330882352941177,
+        0.8262681159420291
       ],
-      "precision_interval_95_half_width": 0.22141203703703707,
+      "precision_interval_95_half_width": 0.2465899403239557,
       "precision_meets_half_width_target": false,
-      "recall": 0.6153846153846154,
-      "recall_interval_95": [
-        0.2727272727272727,
-        0.909090909090909
-      ],
-      "recall_interval_95_half_width": 0.3181818181818181,
+      "recall": 1.0,
+      "recall_interval_95": null,
+      "recall_interval_95_half_width": null,
       "recall_meets_half_width_target": false,
-      "tp": 40
+      "tp": 65
     },
     "safeUnwrapOptional": {
       "families": 1,
@@ -23506,17 +23500,17 @@
     },
     "throwExpr": {
       "families": 1,
-      "fn": 15,
-      "fp": 15,
-      "precision": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
       "precision_interval_95": null,
       "precision_interval_95_half_width": null,
       "precision_meets_half_width_target": false,
-      "recall": 0.0,
+      "recall": 1.0,
       "recall_interval_95": null,
       "recall_interval_95_half_width": null,
       "recall_meets_half_width_target": false,
-      "tp": 0
+      "tp": 15
     },
     "tryExpr": {
       "families": 1,
@@ -23540,12 +23534,13 @@
       "source_sha256": "513f84ccc2a7a24977127d7c3c94c0227c0533cf07b1a1849ad915c1df8fd226",
       "swift": "Apple Swift version 5.9.2 (swiftlang-5.9.2.2.56 clang-1500.1.0.2.5)\nTarget: x86_64-apple-macosx13.0"
     },
-    "label_corpus_revision": "21f39d5108ec94bbca5e37a7e8ae2ce90936025a",
-    "replay_script_sha256": "5c10e681b9091e764a996410c2ff30adf952425d8c13bf88c0d51587dc461d88",
-    "reviewed_labels_sha256": "134f89c7d0500d5a58edadb24377f629d2cdfc78087b9fc4b0bbbbb111543ece",
+    "evidence_corrections_sha256": "610d1e3481a86c139f646adc4280ec9a27fb428e9a266d479be5e7d28d8fd724",
+    "label_corpus_revision": "d07faec1c3764aa28b399641cec54a9b2d4b4f98",
+    "replay_script_sha256": "c56e91698876bb7990ab35894908c58dcaeb9dd90bb0ab9e670f035b24ea52f0",
+    "reviewed_labels_sha256": "6ca703f96fba94ff5c40ec84ae3184857f90f9ec8b195a8fc9f45452fd44a242",
     "run_case_pins_sha256": "c5d33ec421499682b7af339eabd3b879b5ea0e531359f618f5d49bb593f234d6",
     "run_corpus_revision": "21f39d5108ec94bbca5e37a7e8ae2ce90936025a",
-    "scorer_sha256": "49f8c4e77d6e573cea6764e8a1f05dd10d9a829ba4ab4d79bdf23439132caf19",
+    "scorer_sha256": "4ace97917b05afd33c7336eb44da529b5d67b0be5874f36bcc70eeb3a4726461",
     "seed": 20261205,
     "source_index_sha256": "fdf6577e479545a5f7d6c7d61c101adf7acf74dc516f480af7015bc0113c4cc3",
     "stdout_set_sha256": "d87f1e9da8cda97a071960d45b1be50c06fff5fa64a169d88e709806e5dd8d14"
@@ -23553,7 +23548,7 @@
   "retried_comparisons": 0,
   "reviewed_scenario_cells": 1120,
   "scored_comparisons": 6042,
-  "scores_sha256": "ca4a7508b2b0099429ba84f2857ada0c0dd394b7d6abc2eec7d8189bbbbe82f8",
+  "scores_sha256": "787f2e19acebfa563ebdc245680f765763d52e2197882887955ecc09a4adbb88",
   "scoring_failures": 0,
   "types": 160
 }

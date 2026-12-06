@@ -1,15 +1,15 @@
 # SwiftMiner controlled evaluation results
 
-We evaluated SwiftMiner build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. We scored the predictions against the expected changes recorded in corpus commit `21f39d5`.
+We evaluated SwiftMiner build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. The scores use the saved predictions and the corrected source labels from corpus commit `d07faec`.
 
 ## What the numbers mean
 
-- **Precision** was **79.55%**. Of 6,455 changes reported by SwiftMiner, 5,135 matched a reviewed label.
-- **Recall** was **93.88%**. Of 5,470 changes in the reviewed labels, SwiftMiner found 5,135.
-- **False alarms** were the 1,320 reported changes left over after matching. An extra report about the same change also counts as a false alarm.
-- **Misses** were the 335 reviewed changes with no matching prediction.
+- **Precision** was **80.64%**. Of 6,455 changes reported by SwiftMiner, 5,205 matched a reviewed label.
+- **Recall** was **95.16%**. Of 5,470 changes in the reviewed labels, SwiftMiner found 5,205.
+- **False alarms** were the 1,250 reported changes left over after matching. An extra report about the same change also counts as a false alarm.
+- **Misses** were the 265 reviewed changes with no matching prediction.
 
-The pooled 95% intervals were 74.28% to 84.98% for precision and 91.23% to 96.14% for recall. There were 0 execution failures and 0 scoring failures. 0 context-only comparisons had a false alarm or miss.
+The pooled 95% intervals were 75.17% to 86.03% for precision and 92.59% to 97.34% for recall. There were 0 execution failures and 0 scoring failures. 0 context-only comparisons had a false alarm or miss.
 
 ## Enhanced detectors
 
@@ -38,33 +38,31 @@ One review recorded a rename. The other also recorded a parameter-naming event. 
 
 | Condition | Comparisons | Correct | False alarms | Misses | Precision | Recall |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Main edit alone | 962 | 820 | 430 | 105 | 65.60% | 88.65% |
-| Main edit and ordinary edit in another file | 640 | 374 | 181 | 48 | 67.39% | 88.63% |
-| Main edit and ordinary edit in the same file | 630 | 367 | 181 | 48 | 66.97% | 88.43% |
-| Main edit and refactoring in another file | 640 | 1,162 | 264 | 67 | 81.49% | 94.55% |
-| Main edit and refactoring in the same file | 630 | 1,142 | 264 | 67 | 81.22% | 94.46% |
+| Main edit alone | 962 | 840 | 410 | 85 | 67.20% | 90.81% |
+| Main edit and ordinary edit in another file | 640 | 385 | 170 | 37 | 69.37% | 91.23% |
+| Main edit and ordinary edit in the same file | 630 | 378 | 170 | 37 | 68.98% | 91.08% |
+| Main edit and refactoring in another file | 640 | 1,176 | 250 | 53 | 82.47% | 95.69% |
+| Main edit and refactoring in the same file | 630 | 1,156 | 250 | 53 | 82.22% | 95.62% |
 | Ordinary edit alone in another file | 640 | 0 | 0 | 0 | Undefined | Undefined |
 | Ordinary edit alone in the same file | 630 | 0 | 0 | 0 | Undefined | Undefined |
 | Refactoring alone in another file | 640 | 640 | 0 | 0 | 100.00% | 100.00% |
 | Refactoring alone in the same file | 630 | 630 | 0 | 0 | 100.00% | 100.00% |
-| **All conditions** | **6,042** | 5,135 | 1,320 | 335 | 79.55% | 93.88% |
+| **All conditions** | **6,042** | 5,205 | 1,250 | 265 | 80.64% | 95.16% |
 
 An undefined metric has a denominator of zero. The pooled result counts each condition as a separate comparison. Uncertainty uses case families so related comparisons stay together. The [machine-readable report](finalized-scores/report.json) includes paired changes for the same base cases.
 
 ## Results by refactoring type
 
-With the main edit alone, **23 types** had at least one missed label and **18 types** had zero recall with positive examples. The table puts the most isolated misses first. For 160 of 160 types, at least one pooled interval was unavailable or missed the 10-point half-width target.
+With the main edit alone, **19 types** had at least one missed label and **15 types** had zero recall with positive examples. The table puts the most isolated misses first. For 160 of 160 types, at least one pooled interval was unavailable or missed the 10-point half-width target.
 
-Across all comparisons, 75 unmatched label and prediction pairs could be paired by type alone within the same comparison. That check considers type only. Spot checks confirmed evidence-field errors in the frozen labels. For example, an attribute label required `annotation.name`, while the CLI encodes the enum case by key. A throw-expression label required two mutually exclusive representations of the same expression. These errors can count an actual detection as both a false alarm and a miss. The table uses the frozen labels.
+We corrected the encoded label evidence for 70 expected events across 16 cases after inspecting the saved outputs and verifying the Swift source and encoder. The correction covers the attribute enum key, the throw operand representation, and trailing semicolons in switch-case returns. The expected event types and counts stay the same. [Evidence corrections](finalized-scores/evidence-corrections.json).
+
+5 unmatched pairs still share a type within the same comparison. In the affected `infixRightOperand` case, the source changes `360` to `360.0`. SwiftMiner reports `turns` as the new operand. That prediction does not match the source change.
 
 | Canonical type | Isolated correct | Isolated false alarms | Isolated misses | Isolated precision | Isolated recall | Pooled correct | Pooled false alarms | Pooled misses | Pooled precision | Pooled recall |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `returnExpr` | 10 | 21 | 5 | 32.26% | 66.67% | 40 | 75 | 25 | 34.78% | 61.54% |
-| `addAttribute` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
 | `addGetterAccessor` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
-| `removeAttribute` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
 | `removeGetterAccessor` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
-| `throwExpr` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
 | `addTryWrappingType` | 1 | 0 | 5 | 100.00% | 16.67% | 5 | 0 | 15 | 100.00% | 25.00% |
 | `awaitExpr` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
 | `changeDeinitializer` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
@@ -89,6 +87,7 @@ Across all comparisons, 75 unmatched label and prediction pairs could be paired 
 | `removeFunction` | 5 | 25 | 0 | 16.67% | 100.00% | 15 | 75 | 0 | 16.67% | 100.00% |
 | `replaceArguments` | 31 | 22 | 0 | 58.49% | 100.00% | 753 | 70 | 0 | 91.49% | 100.00% |
 | `changeDirectory` | 5 | 20 | 0 | 20.00% | 100.00% | 15 | 60 | 0 | 20.00% | 100.00% |
+| `returnExpr` | 15 | 16 | 0 | 48.39% | 100.00% | 65 | 50 | 0 | 56.52% | 100.00% |
 | `addExtension` | 5 | 15 | 0 | 25.00% | 100.00% | 15 | 45 | 0 | 25.00% | 100.00% |
 | `addConformedType` | 5 | 10 | 0 | 33.33% | 100.00% | 15 | 30 | 0 | 33.33% | 100.00% |
 | `addFunction` | 6 | 10 | 0 | 37.50% | 100.00% | 20 | 30 | 0 | 40.00% | 100.00% |
@@ -111,6 +110,7 @@ Across all comparisons, 75 unmatched label and prediction pairs could be paired 
 | `addArguments` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `addAssociatedType` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `addAsyncSpecifier` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
+| `addAttribute` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `addCatchesBlocks` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `addClass` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `addConditionsReplacement` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
@@ -176,6 +176,7 @@ Across all comparisons, 75 unmatched label and prediction pairs could be paired 
 | `removeArguments` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `removeAssociatedType` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `removeAsyncSpecifier` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
+| `removeAttribute` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `removeCatchesBlocks` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `removeClass` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `removeConditionsReplacement` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
@@ -219,6 +220,7 @@ Across all comparisons, 75 unmatched label and prediction pairs could be paired 
 | `replaceMemberAccess` | 6 | 0 | 0 | 100.00% | 100.00% | 20 | 0 | 0 | 100.00% | 100.00% |
 | `replaceMultability` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 | `structRename` | 7 | 0 | 0 | 100.00% | 100.00% | 645 | 0 | 0 | 100.00% | 100.00% |
+| `throwExpr` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 
 The measurements describe this synthetic benchmark mix. The cases were also used to diagnose the detector changes, so these scores measure performance on this corpus. The corpus includes syntax-only async-specifier cases.
 
@@ -226,4 +228,4 @@ The measurements describe this synthetic benchmark mix. The cases were also used
 
 [Machine-readable metrics and intervals](finalized-scores/report.json) · [Per-comparison scores](finalized-scores/scores.jsonl) · [Raw-output index](comparisons.jsonl) · [Run manifest](manifest.json) · [Detector patch](miner.patch) · [Replay script](finalized-scores/rescore.py)
 
-Score digest `ca4a7508b2b0099429ba84f2857ada0c0dd394b7d6abc2eec7d8189bbbbe82f8`
+Score digest `787f2e19acebfa563ebdc245680f765763d52e2197882887955ecc09a4adbb88`

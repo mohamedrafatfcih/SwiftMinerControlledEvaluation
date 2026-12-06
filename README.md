@@ -16,7 +16,7 @@ python3 Experiments/RefactoringContext/experiment.py audit
 
 ## Evaluation results
 
-The controlled evaluation covered **962 Swift cases** and **6,042 comparisons** across 160 refactoring types. SwiftMiner build `4d7817c` achieved **79.55% precision** and **93.88% recall** across all conditions.
+The controlled evaluation covered **962 Swift cases** and **6,042 comparisons** across 160 refactoring types. SwiftMiner build `4d7817c` achieved **80.64% precision** and **95.16% recall** across all conditions.
 
 [Read the evaluation report](results/call-detection-4d7817c/latest-run.md) or open the [machine-readable scores](results/call-detection-4d7817c/finalized-scores/report.json). The evaluation includes its manifest, saved predictions, per-comparison scores, and the detector patch.
 
