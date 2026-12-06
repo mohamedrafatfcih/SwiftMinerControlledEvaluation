@@ -16,8 +16,10 @@ python3 Experiments/RefactoringContext/experiment.py audit
 
 ## Labels
 
-The 38 adjudicated cases retain their original records in `reviews/adjudicated/`. Each of the other 924 cases has a source-anchored label file at `reviews/drafts/<id>.json`. These drafts record the intended target events and other identified events for each isolated, mixed, and context-only comparison. Each condition has an explicit event list, including an empty list for event-free controls.
+Source review covers all 962 cases and 6,042 comparisons across the 1,120 required scenario cells.
 
-Each event links to an `evidence` entry containing before or after spans. Spans use a Swift path and zero-based UTF-8 byte offsets with an exclusive end. Several related event labels can share a changed source region. The labels carry the case hash so a source edit can be detected before review.
+The 38 initial cases retain their original review records. The additional cases have separate source reviews in `reviews/first/` and `reviews/second/` and reconciled scoring labels in `reviews/adjudicated/`. The new records are named `source-review-round-1.json` in each directory. The comparison labels were prepared from the Swift source and rubric while detector output was withheld. Each isolated, mixed, and context-only comparison has an explicit event list, including an empty list for event-free controls.
 
-Draft labels still need full condition-level review and detector evidence mapping before official scoring. The runner's audit counts current drafts and adjudicated reviews separately.
+Adjudicated events use the canonical event type and the exact encoded fields needed to match its before and after entities. The reconciled records explain any differences between the two reviews. The case hash ties every record to the exact Swift snapshots and context fragments reviewed.
+
+The original annotations for the 924 additional cases remain in `reviews/drafts/<id>.json`. Their evidence uses Swift paths and zero-based UTF-8 byte spans with an exclusive end. The runner uses adjudicated labels for scoring and reports current coverage through `audit`.

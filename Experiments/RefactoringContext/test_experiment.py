@@ -119,7 +119,7 @@ class ExperimentTests(unittest.TestCase):
 
     @unittest.skipUnless((study.DEFAULT_MINER_REPO / study.CATALOG_SOURCE).is_file(),
                          "sibling SwiftMiner checkout is unavailable")
-    def test_drafts_cover_the_matrix_and_official_study_is_gated(self):
+    def test_corpus_covers_the_matrix(self):
         types, prepared, audit = study.load_study(study.DEFAULT_DATASET)
         self.assertEqual(len(types), 160)
         self.assertEqual(audit["authored_cases"], len(prepared))
@@ -136,11 +136,17 @@ class ExperimentTests(unittest.TestCase):
         self.assertEqual(audit["unreviewed_cases"], sorted(case_id for case_id, (_, _, labels) in prepared.items()
                                                          if labels is None))
         self.assertGreater(audit["reviewed_cells"], 0)
-        self.assertFalse(audit["coverage_complete"])
+
+    def test_official_scoring_requires_reviewed_labels(self):
+        target = "returnExpr"
+        types = {target: {}}
+        prepared = {"unreviewed": ({"target": target}, [], None)}
+        audit = {"coverage_complete": False, "unreviewed_cases": ["unreviewed"],
+                 "by_type": {target: {"missing_scenarios": [], "context_balanced": True}}}
         with self.assertRaisesRegex(ValueError, "Official scoring requires"):
             study.run_study(None, types, prepared, audit)
-        with self.assertRaisesRegex(ValueError, "Scoring returnExpr requires reviewed labels"):
-            study.run_study(argparse.Namespace(target="returnExpr"), types, prepared, audit)
+        with self.assertRaisesRegex(ValueError, f"Scoring {target} requires reviewed labels"):
+            study.run_study(argparse.Namespace(target=target), types, prepared, audit)
 
     def test_fake_cli_json_can_be_scored_end_to_end(self):
         with tempfile.TemporaryDirectory() as temp:
