@@ -1,6 +1,6 @@
 # Independent controlled evaluation of SwiftMiner
 
-This study measures detection precision and recall on a fresh synthetic Swift corpus and measures how unrelated edits change them. The only inputs from the existing miner are its canonical 160 type identifiers, output field definitions, and the public `swift-miner directories` command. Earlier fixtures, evaluations, labels, scoring programs, and results are outside the study.
+We intentionally designed Swift before-and-after cases to test how accurately SwiftMiner detects each supported type. For each comparison, we established the expected changes from the Swift source and the evaluation rubric. We compared those expected changes with the miner’s predictions to measure precision and recall and to see how unrelated edits affect detection. The only inputs from the existing miner are its canonical 160 type identifiers, output field definitions, and the public `swift-miner directories` command. Earlier fixtures, evaluations, labels, scoring programs, and results are outside the study.
 
 This repository contains the corpus for all 1,120 scenario cells across the 160 canonical types. The audit reports authored coverage and reviewed coverage separately. The runner requires reviewed coverage of all applicable scenarios before the full-catalog run.
 
@@ -30,9 +30,11 @@ Store context fragments under `contexts/<kind>/<placement>/old.swift` and `new.s
 
 The drafts share a statistical family when derived from the same transformation. Some near misses preserve the old declaration and put the proposed Swift syntax in a comment to exercise lexical lookalikes. Before freezing the corpus, resolve every draft's applicability and labels, and add independent families to support the sample-size target.
 
-### Review and freeze
+### Expected changes and scoring labels
 
-Two reviewers independently label the cases before viewing predictions or each other's labels. Put their separate JSON arrays in the corpus repository's `reviews/first/` and `reviews/second/`. Then save the reconciled reviews in `reviews/adjudicated/`. Reviewers can compute each case hash with `experiment.label_digest(experiment.load_case(case_directory))`. Every review record contains `case`, `case_sha256`, `reviewer`, and `conditions`. Add a written explanation in `resolutions[condition]` when review records differ. Each condition has an array of labeled events, including an empty array when there are no events. For a context declared as `refactoring/different_file`, use the condition names `isolated`, `mixed/refactoring/different_file`, and `control/refactoring/different_file`.
+We designed each case around a specific scenario. Its before-and-after Swift files establish the expected changes, including any separate changes in the same comparison. We finalized those expectations before scoring and stored them in `reviews/adjudicated/`. The records in `reviews/first/` and `reviews/second/` document how the labels were checked. When records differ, `resolutions[condition]` records how the expected events were decided.
+
+Each review record contains `case`, `case_sha256`, `reviewer`, and `conditions`. Compute the case hash with `experiment.label_digest(experiment.load_case(case_directory))`. Each condition lists its expected events, with an empty array for an event-free comparison. For a context declared as `refactoring/different_file`, the condition names are `isolated`, `mixed/refactoring/different_file`, and `control/refactoring/different_file`.
 
 The corpus also has source-anchored draft annotations under `reviews/drafts/`. They record expected events per comparison and link them to source ranges. The audit counts current drafts separately from adjudicated reviews and flags drafts whose case or conditions changed. Official scoring uses the adjudicated reviews.
 

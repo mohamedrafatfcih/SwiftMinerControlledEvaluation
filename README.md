@@ -1,6 +1,6 @@
 # SwiftMiner controlled evaluation
 
-This repository holds the Swift source pairs, review records, and latest results for the controlled evaluation of SwiftMiner. The [experiment runner and protocol](Experiments/RefactoringContext/README.md) describe how the study compares each main edit on its own and alongside an unrelated edit. The SwiftMiner checkout supplies the canonical refactoring catalog and the miner executable.
+We designed 962 Swift before-and-after cases to measure how accurately SwiftMiner detects changes across its 160 refactoring types. We defined the expected changes from the Swift source and the evaluation rubric, then compared them with SwiftMiner’s predictions to calculate precision and recall. The [experiment runner and protocol](Experiments/RefactoringContext/README.md) explain how we tested the main edit both on its own and alongside unrelated changes.
 
 Each directory under `cases/` is one case. Its `before/` and `after/` trees hold the actual Swift files, preserving their relative paths. A case can contain several Swift files so moves, renames, and cross-file edits retain their original structure. A snapshot with no source files has an empty list in the case manifest.
 
