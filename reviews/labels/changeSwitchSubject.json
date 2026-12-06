@@ -268,11 +268,11 @@
       "isolated": [
         {
           "evidence": {
-            "/currentContent/other/_0": "return 9",
+            "/currentContent/other/_0": "return 9;",
             "/currentParent/hasReturnKeyword": true,
             "/currentParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/currentParent/locationInfo/location/startLine": 1,
-            "/oldContent/other/_0": "return 8",
+            "/oldContent/other/_0": "return 8;",
             "/oldParent/hasReturnKeyword": true,
             "/oldParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/oldParent/locationInfo/location/startLine": 1
@@ -284,11 +284,11 @@
       "mixed/ordinary/different_file": [
         {
           "evidence": {
-            "/currentContent/other/_0": "return 9",
+            "/currentContent/other/_0": "return 9;",
             "/currentParent/hasReturnKeyword": true,
             "/currentParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/currentParent/locationInfo/location/startLine": 1,
-            "/oldContent/other/_0": "return 8",
+            "/oldContent/other/_0": "return 8;",
             "/oldParent/hasReturnKeyword": true,
             "/oldParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/oldParent/locationInfo/location/startLine": 1
@@ -300,11 +300,11 @@
       "mixed/ordinary/same_file": [
         {
           "evidence": {
-            "/currentContent/other/_0": "return 9",
+            "/currentContent/other/_0": "return 9;",
             "/currentParent/hasReturnKeyword": true,
             "/currentParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/currentParent/locationInfo/location/startLine": 1,
-            "/oldContent/other/_0": "return 8",
+            "/oldContent/other/_0": "return 8;",
             "/oldParent/hasReturnKeyword": true,
             "/oldParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/oldParent/locationInfo/location/startLine": 1
@@ -316,11 +316,11 @@
       "mixed/refactoring/different_file": [
         {
           "evidence": {
-            "/currentContent/other/_0": "return 9",
+            "/currentContent/other/_0": "return 9;",
             "/currentParent/hasReturnKeyword": true,
             "/currentParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/currentParent/locationInfo/location/startLine": 1,
-            "/oldContent/other/_0": "return 8",
+            "/oldContent/other/_0": "return 8;",
             "/oldParent/hasReturnKeyword": true,
             "/oldParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/oldParent/locationInfo/location/startLine": 1
@@ -342,11 +342,11 @@
       "mixed/refactoring/same_file": [
         {
           "evidence": {
-            "/currentContent/other/_0": "return 9",
+            "/currentContent/other/_0": "return 9;",
             "/currentParent/hasReturnKeyword": true,
             "/currentParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/currentParent/locationInfo/location/startLine": 1,
-            "/oldContent/other/_0": "return 8",
+            "/oldContent/other/_0": "return 8;",
             "/oldParent/hasReturnKeyword": true,
             "/oldParent/locationInfo/filePath": "Sources/changeSwitchSubject/Feature.swift",
             "/oldParent/locationInfo/location/startLine": 1

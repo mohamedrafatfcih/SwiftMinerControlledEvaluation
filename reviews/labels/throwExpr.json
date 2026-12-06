@@ -9,10 +9,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift"
           },
           "origin": "base",
@@ -23,10 +21,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift"
           },
           "origin": "base",
@@ -37,10 +33,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift"
           },
           "origin": "base",
@@ -59,10 +53,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift"
           },
           "origin": "base",
@@ -73,10 +65,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift"
           },
           "origin": "base",
@@ -87,10 +77,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Feature.swift"
           },
           "origin": "base",
@@ -135,10 +123,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Dispatch/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Dispatch/Feature.swift"
           },
           "origin": "base",
@@ -147,10 +133,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Receiving/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Receiving/Feature.swift"
           },
           "origin": "base",
@@ -161,10 +145,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Dispatch/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Dispatch/Feature.swift"
           },
           "origin": "base",
@@ -173,10 +155,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Receiving/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Receiving/Feature.swift"
           },
           "origin": "base",
@@ -199,10 +179,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Dispatch/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Dispatch/Feature.swift"
           },
           "origin": "base",
@@ -211,10 +189,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Receiving/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Receiving/Feature.swift"
           },
           "origin": "base",
@@ -449,10 +425,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Features/Coast/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Features/Coast/Feature.swift"
           },
           "origin": "base",
@@ -463,10 +437,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Features/Coast/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Features/Coast/Feature.swift"
           },
           "origin": "base",
@@ -489,10 +461,8 @@
         {
           "evidence": {
             "/currentContent/other/_0": "second",
-            "/currentContent/reference/name": "second",
             "/currentParent/locationInfo/filePath": "Sources/throwExpr/Features/Coast/Feature.swift",
             "/oldContent/other/_0": "first",
-            "/oldContent/reference/name": "first",
             "/oldParent/locationInfo/filePath": "Sources/throwExpr/Features/Coast/Feature.swift"
           },
           "origin": "base",

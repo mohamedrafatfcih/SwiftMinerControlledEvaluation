@@ -20,6 +20,17 @@ def prediction(old, new, file="Input.swift"):
 
 
 class ExperimentTests(unittest.TestCase):
+    def test_enum_case_evidence_matches_its_exact_encoded_key(self):
+        evidence = {"/currentContent/annotation/available": {}}
+        expected = [{"type": "addAttribute", "origin": "base", "evidence": evidence}]
+        predictions = [
+            {"type": "Add attribute", "currentContent": {"annotation": {"available": {}}}},
+            {"type": "Add attribute", "currentContent": {"annotation": {"escaping": {}}}},
+        ]
+        study.validate_events(expected, {"addAttribute"})
+        self.assertEqual(study.score(expected, predictions, {"Add attribute": "addAttribute"})["counts"],
+                         {"addAttribute": [1, 1, 0]})
+
     def test_one_to_one_evidence_wrong_entity_duplicate_and_miss(self):
         expected = [event("fileRename", "A.swift", "B.swift"), event("fileRename", "D.swift", "E.swift")]
         actual = [prediction("A.swift", "B.swift"), prediction("A.swift", "B.swift"),

@@ -8,7 +8,6 @@
       "isolated": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Feature.swift",
             "/parent/name": "primaryClamp"
@@ -20,7 +19,6 @@
       "mixed/ordinary/different_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Feature.swift",
             "/parent/name": "primaryClamp"
@@ -32,7 +30,6 @@
       "mixed/ordinary/same_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Feature.swift",
             "/parent/name": "primaryClamp"
@@ -52,7 +49,6 @@
       "isolated": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Feature.swift",
             "/parent/name": "harborClamp"
@@ -64,7 +60,6 @@
       "mixed/ordinary/different_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Feature.swift",
             "/parent/name": "harborClamp"
@@ -76,7 +71,6 @@
       "mixed/ordinary/same_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Feature.swift",
             "/parent/name": "harborClamp"
@@ -122,7 +116,6 @@
       "isolated": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Dispatch/Feature.swift",
             "/parent/name": "outboundClamp"
@@ -132,7 +125,6 @@
         },
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Receiving/Feature.swift",
             "/parent/name": "inboundClamp"
@@ -144,7 +136,6 @@
       "mixed/refactoring/different_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Dispatch/Feature.swift",
             "/parent/name": "outboundClamp"
@@ -154,7 +145,6 @@
         },
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Receiving/Feature.swift",
             "/parent/name": "inboundClamp"
@@ -178,7 +168,6 @@
       "mixed/refactoring/same_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Dispatch/Feature.swift",
             "/parent/name": "outboundClamp"
@@ -188,7 +177,6 @@
         },
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Receiving/Feature.swift",
             "/parent/name": "inboundClamp"
@@ -372,7 +360,6 @@
       "isolated": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Features/Coast/Feature.swift",
             "/parent/name": "surveyClamp"
@@ -384,7 +371,6 @@
       "mixed/refactoring/different_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Features/Coast/Feature.swift",
             "/parent/name": "surveyClamp"
@@ -408,7 +394,6 @@
       "mixed/refactoring/same_file": [
         {
           "evidence": {
-            "/oldContent/annotation/name": "inline",
             "/oldContent/annotation/unsupported/_0": "inline",
             "/parent/locationInfo/filePath": "Sources/removeAttribute/Features/Coast/Feature.swift",
             "/parent/name": "surveyClamp"

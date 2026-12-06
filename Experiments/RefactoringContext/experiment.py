@@ -200,8 +200,9 @@ def validate_events(events, types):
         for pointer, value in evidence.items():
             scalar = type(value) in {str, int, bool} and value != ""
             group = isinstance(value, list) and value and all(isinstance(name, str) and name for name in value)
+            enum_case = value == {}
             check(pointer.startswith("/") and pointer.split("/")[1] not in {"", "type", "category"}
-                  and (scalar or group),
+                  and (scalar or group or enum_case),
                   f"Evidence must identify entity fields: {event}")
     identities = [{key: event[key] for key in ("type", "evidence")} for event in events]
     check(len(set(stable_events(identities))) == len(events), "Duplicate ground-truth entity evidence")
