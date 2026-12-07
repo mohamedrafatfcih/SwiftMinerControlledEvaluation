@@ -31,13 +31,13 @@ One review recorded a rename. The other also recorded a parameter-naming event. 
 | Main edit and ordinary edit in the same file | 630 | 378 | 170 | 37 | 68.98% | 91.08% |
 | Main edit and refactoring in another file | 640 | 1,176 | 250 | 53 | 82.47% | 95.69% |
 | Main edit and refactoring in the same file | 630 | 1,156 | 250 | 53 | 82.22% | 95.62% |
-| Ordinary edit alone in another file | 640 | 0 | 0 | 0 | Undefined | Undefined |
-| Ordinary edit alone in the same file | 630 | 0 | 0 | 0 | Undefined | Undefined |
+| Ordinary edit alone in another file | 640 | 0 | 0 | 0 | 0.00%† | 0.00%† |
+| Ordinary edit alone in the same file | 630 | 0 | 0 | 0 | 0.00%† | 0.00%† |
 | Refactoring alone in another file | 640 | 640 | 0 | 0 | 100.00% | 100.00% |
 | Refactoring alone in the same file | 630 | 630 | 0 | 0 | 100.00% | 100.00% |
 | **All conditions** | **6,042** | 5,205 | 1,250 | 265 | 80.64% | 95.16% |
 
-An undefined metric has a denominator of zero. The pooled result counts each condition as a separate comparison. Uncertainty uses case families so related comparisons stay together. The [machine-readable report](finalized-scores/report.json) includes paired changes for the same base cases.
+† marks a zero denominator. The table displays 0.00% for these entries by convention. Precision has a zero denominator when SwiftMiner reports no events, and recall has a zero denominator when the labels contain no expected events. The pooled result counts each condition as a separate comparison. Uncertainty uses case families so related comparisons stay together. The [machine-readable report](finalized-scores/report.json) includes paired changes for the same base cases.
 
 ## Results by refactoring type
 
@@ -50,19 +50,19 @@ Five unmatched pairs share a type within the same comparison. In the `infixRight
 | `addGetterAccessor` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
 | `removeGetterAccessor` | 0 | 5 | 5 | 0.00% | 0.00% | 0 | 15 | 15 | 0.00% | 0.00% |
 | `addTryWrappingType` | 1 | 0 | 5 | 100.00% | 16.67% | 5 | 0 | 15 | 100.00% | 25.00% |
-| `awaitExpr` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `changeDeinitializer` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `extractAndMoveFunction` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `extractFunction` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `extractInitializer` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `extractType` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `inlineFunction` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `inlineInitializer` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `moveAndInlineFunction` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `removeTryWrappingType` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `replaceTryWrappingType` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `safeUnwrapOptional` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
-| `tryExpr` | 0 | 0 | 5 | Undefined | 0.00% | 0 | 0 | 15 | Undefined | 0.00% |
+| `awaitExpr` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `changeDeinitializer` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `extractAndMoveFunction` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `extractFunction` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `extractInitializer` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `extractType` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `inlineFunction` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `inlineInitializer` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `moveAndInlineFunction` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `removeTryWrappingType` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `replaceTryWrappingType` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `safeUnwrapOptional` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
+| `tryExpr` | 0 | 0 | 5 | 0.00%† | 0.00% | 0 | 0 | 15 | 0.00%† | 0.00% |
 | `addFunctionCall` | 22 | 10 | 2 | 68.75% | 91.67% | 90 | 30 | 10 | 75.00% | 90.00% |
 | `infixRightOperand` | 16 | 1 | 2 | 94.12% | 88.89% | 70 | 5 | 10 | 93.33% | 87.50% |
 | `replaceAccessors` | 5 | 0 | 1 | 100.00% | 83.33% | 15 | 0 | 5 | 100.00% | 75.00% |
