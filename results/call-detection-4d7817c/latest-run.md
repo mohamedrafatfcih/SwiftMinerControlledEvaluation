@@ -11,18 +11,6 @@ We evaluated SwiftMiner source commit [8667253](https://github.com/mohamedrafatf
 
 The pooled 95% intervals were 75.17% to 86.03% for precision and 92.59% to 97.34% for recall. There were 0 execution failures and 0 scoring failures. 0 context-only comparisons had a false alarm or miss.
 
-## Enhanced detectors
-
-The call detectors now classify added and removed standalone calls in existing bodies. The member-access detectors also recognize property changes in a call argument when its base stays the same.
-
-| Canonical type | Isolated correct | Isolated false alarms | Isolated misses | Isolated precision | Isolated recall | Pooled correct | Pooled false alarms | Pooled misses | Pooled precision | Pooled recall |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `addFunctionCall` | 22 | 10 | 2 | 68.75% | 91.67% | 90 | 30 | 10 | 75.00% | 90.00% |
-| `removeFunctionCall` | 10 | 5 | 0 | 66.67% | 100.00% | 30 | 15 | 0 | 66.67% | 100.00% |
-| `addMemberAccess` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
-| `removeMemberAccess` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
-| `replaceMemberAccess` | 6 | 0 | 0 | 100.00% | 100.00% | 20 | 0 | 0 | 100.00% | 100.00% |
-
 ## Sample label review
 
 `draft_renameParameterLabel_clear_positive` changes the external label of `harborScale` from `from` to `startingAt`. The parameter is still called `start` inside the function.
@@ -220,10 +208,10 @@ Five unmatched pairs share a type within the same comparison. In the `infixRight
 | `structRename` | 7 | 0 | 0 | 100.00% | 100.00% | 645 | 0 | 0 | 100.00% | 100.00% |
 | `throwExpr` | 5 | 0 | 0 | 100.00% | 100.00% | 15 | 0 | 0 | 100.00% | 100.00% |
 
-The measurements describe this synthetic benchmark mix. The cases were also used to diagnose the detector changes, so these scores measure performance on this corpus. The corpus includes syntax-only async-specifier cases.
+The benchmark cases were used during detector development. The scores describe performance on this synthetic corpus, which includes syntax-only async-specifier cases.
 
 ## Run artifacts
 
-[Machine-readable metrics and intervals](finalized-scores/report.json) · [Per-comparison scores](finalized-scores/scores.jsonl) · [Raw-output index](comparisons.jsonl) · [Run manifest](manifest.json) · [Detector patch](miner.patch) · [Replay script](finalized-scores/rescore.py)
+[Machine-readable metrics and intervals](finalized-scores/report.json) · [Per-comparison scores](finalized-scores/scores.jsonl) · [Raw-output index](comparisons.jsonl) · [Run manifest](manifest.json) · [Evaluated source patch](miner.patch) · [Replay script](finalized-scores/rescore.py)
 
 Score digest `787f2e19acebfa563ebdc245680f765763d52e2197882887955ecc09a4adbb88`
