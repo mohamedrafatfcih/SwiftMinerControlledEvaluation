@@ -6,11 +6,42 @@ This repository contains the corpus for all 1,120 scenario cells across the 160 
 
 ## Coverage and sampling
 
-Use [the matrix](matrix.tsv) and [the event definitions](rubric.txt) to author distinct Swift before-and-after pairs. For each target type, cover a small clear positive, a realistic variation, an ambiguous candidate, multiple target instances in one diff, a near miss, an event-free negative control, and mixed edits. An ambiguous candidate has at least two plausible entities and a source-based reason for the intended matching. A negative control may include whitespace, comments, or an unchanged snapshot. A near miss may contain a different supported event. The matrix records the context placement exception for whole-file additions and removals.
+Each row in [the matrix](matrix.tsv) represents one of SwiftMiner's 160 canonical refactoring types. A cell marked `required` means the corpus must cover that scenario. The [event definitions](rubric.txt) describe the expected edits.
+
+| Scenario | What it tests |
+| --- | --- |
+| `clear_positive` | Can SwiftMiner find a straightforward example of the change? |
+| `realistic_variant` | Can it find the same kind of change in a more realistic Swift example? |
+| `ambiguous_candidates` | Can it identify the right code element when several look similar? |
+| `multiple_instances` | Can it find every occurrence of the same change in one comparison? |
+| `near_miss` | Can it avoid reporting the target refactoring when the code only resembles it? A different supported edit can still be expected. |
+| `negative_control` | Can it stay quiet when there are no expected changes, such as after a comment-only edit? |
+| `mixed_edits` | Can it still find the main change when an unrelated edit is present? |
+
+The seven scenarios across 160 types give **1,120 required coverage cells**. The last two columns, `same_file_context` and `different_file_context`, specify where an unrelated edit can be placed. Same-file context is inapplicable to `addFile` and `removeFile` because the target file exists in only one snapshot.
 
 The four positive `changeAsyncSpecifier` cases use `async` → `reasync`. SwiftMiner's bundled parser accepts both spellings. The installed compiler rejects `reasync`, so these cases are marked syntax-only. Separate types cover adding and removing `async`.
 
 Two positives and two near misses provide a basic check. Detecting two out of two positives has observed recall of 100% and a 95% Wilson interval of approximately 34% to 100% for independent observations. Use about 100 independent observations per metric as a starting point for a 95% interval with a 0.10 half-width. Build the corpus around that target and spread cases across applicable cells. Label support is known in advance for recall. Prediction support for precision can be measured after the run. Assign the same family ID to cases derived from a shared template or source example. Give genuinely different cases separate families. The audit reports the number of positive families per type and flags shortfalls. [ACM SIGSOFT Benchmarking Standard](https://www2.sigsoft.org/EmpiricalStandards/docs/standards#benchmarking-of-software-systems) · [NIST guidance on proportion intervals](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)
+
+### How the counts are calculated
+
+**160 refactoring types** is the number of canonical types in SwiftMiner's catalog. Each type has at least one Swift case for each of the first six scenarios. The `fileRename` type has two extra cases, one realistic variant and one near miss. The mixed scenario uses these same cases with an unrelated edit.
+
+**Swift cases = (160 × 6) + 2 = 962.**
+
+Each Swift case gives one comparison with the main edit alone. Each assigned unrelated edit gives two more comparisons. One combines it with the main edit, and one tests the unrelated edit by itself.
+
+| Assigned unrelated edit | Count |
+| --- | ---: |
+| Ordinary edit in another file | 640 |
+| Refactoring in another file | 640 |
+| Ordinary edit in the same file | 630 |
+| Refactoring in the same file | 630 |
+| **Total** | **2,540** |
+
+**Comparisons = 962 + (2,540 × 2) = 6,042.** A case with two assigned unrelated edits contributes five comparisons. [Results by comparison condition](../../results/call-detection-4d7817c/latest-run.md#results-by-comparison-condition)
+
 
 ### Cases and context
 
