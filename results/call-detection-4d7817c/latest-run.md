@@ -1,6 +1,6 @@
 # SwiftMiner controlled evaluation results
 
-We evaluated SwiftMiner build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. The scores use the saved predictions and the source labels from corpus commit `d07faec`.
+We evaluated SwiftMiner source commit [8667253](https://github.com/mohamedrafatfcih/SwiftMiner/commit/8667253311697eb042091e3e17abd1151fee8e3e) using executable build `4d7817c` on **6,042 comparisons across 962 Swift cases**. The cases cover 160 refactoring types and 1,120 required scenario cells. The scores use the saved predictions and the source labels from corpus commit `d07faec`.
 
 ## What the numbers mean
 

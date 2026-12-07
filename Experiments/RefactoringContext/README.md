@@ -42,9 +42,12 @@ Count each recognized edit once per affected entity. A declaration wholly introd
 
 ## Run and verify
 
+The published evaluation used SwiftMiner source commit [8667253](https://github.com/mohamedrafatfcih/SwiftMiner/commit/8667253311697eb042091e3e17abd1151fee8e3e) and executable build `4d7817c`.
+
 Run these commands from the evaluation repository root on macOS with SwiftPM and Python 3.11 or newer. The runner defaults to this corpus and the sibling `SwiftMiner` checkout. For a different miner checkout, pass `--miner-repo /path/to/SwiftMiner` before the subcommand. To select another corpus, pass `--dataset` after `audit` or `run`.
 
 ```sh
+git -C ../SwiftMiner checkout --detach 8667253311697eb042091e3e17abd1151fee8e3e
 python3 Experiments/RefactoringContext/experiment.py audit
 python3 -B -m unittest discover -s Experiments/RefactoringContext -p 'test_*.py'
 swift build --package-path ../SwiftMiner -c release --product swift-miner
@@ -64,7 +67,7 @@ A complete study requires reviewed coverage across the matrix, traceable results
 
 ### Verify the published scores
 
-Check out the scoring labels at the pinned corpus commit. The replay validates the source snapshots, label pins, and saved output hashes before publishing scores.
+Use SwiftMiner source commit [8667253](https://github.com/mohamedrafatfcih/SwiftMiner/commit/8667253311697eb042091e3e17abd1151fee8e3e) for the catalog and check out the scoring labels at the specified corpus commit. The replay validates the source snapshots, label pins, and saved output hashes.
 
 ```sh
 git worktree add --detach ../SwiftMinerEvaluationPinned d07faec1c3764aa28b399641cec54a9b2d4b4f98
